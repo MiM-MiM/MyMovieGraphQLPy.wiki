@@ -36,15 +36,12 @@ These headers can be set to alter the responses. Many responses are not impacted
 - `x-imdb-user-country`
 - `x-imdb-user-language`
 
-
-
 # Query
 These are able to be called against the above endpoints.
 
 ### accountDataDialog(input: [AccountDataDialogInput!](API-ENUM#accountdatadialoginput))
 
 Returns: [`AccountDataDialogOutput`](API-Object#accountdatadialogoutput)
-
 
 > Retrieves the data for displaying account data access dialogs. The function
 > returns the text to be displayed for REQUEST, CONFIRM
@@ -56,10 +53,10 @@ Returns: [`AccountDataDialogOutput`](API-Object#accountdatadialogoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### advancedNameSearch(after: [String](API-SCALAR#builtin-graphql-scalars), constraints: [AdvancedNameSearchConstraints](API-Object#advancednamesearchconstraints), first: [Int!](API-SCALAR#builtin-graphql-scalars), jumpToPosition: [Int](API-SCALAR#builtin-graphql-scalars), sort: [AdvancedNameSearchSort](API-Object-Sort#advancednamesearchsort))
+
+### advancedNameSearch(after: [String](API-Scalar#builtin-graphql-scalars), constraints: [AdvancedNameSearchConstraints](API-Object-Filter#advancednamesearchconstraints), first: [Int!](API-Scalar#builtin-graphql-scalars), jumpToPosition: [Int](API-Scalar#builtin-graphql-scalars), sort: [AdvancedNameSearchSort](API-Object-Filter#advancednamesearchsort))
 
 Returns: [`AdvancedNameSearchConnection`](API-Object-Connection#advancednamesearchconnection)
-
 
 > Search all IMDb names based on a wide variety of constraints
 > 
@@ -70,10 +67,10 @@ Returns: [`AdvancedNameSearchConnection`](API-Object-Connection#advancednamesear
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### advancedTitleSearch(after: [String](API-SCALAR#builtin-graphql-scalars), constraints: [AdvancedTitleSearchConstraints](API-Object#advancedtitlesearchconstraints), first: [Int!](API-SCALAR#builtin-graphql-scalars), jumpToPosition: [Int](API-SCALAR#builtin-graphql-scalars), sort: [AdvancedTitleSearchSort](API-Object-Sort#advancedtitlesearchsort))
+
+### advancedTitleSearch(after: [String](API-Scalar#builtin-graphql-scalars), constraints: [AdvancedTitleSearchConstraints](API-Object-Filter#advancedtitlesearchconstraints), first: [Int!](API-Scalar#builtin-graphql-scalars), jumpToPosition: [Int](API-Scalar#builtin-graphql-scalars), sort: [AdvancedTitleSearchSort](API-Object-Filter#advancedtitlesearchsort))
 
 Returns: [`AdvancedTitleSearchConnection`](API-Object-Connection#advancedtitlesearchconnection)
-
 
 > Search all IMDb titles based on a wide variety of constraints.
 > 
@@ -91,10 +88,10 @@ Returns: [`AdvancedTitleSearchConnection`](API-Object-Connection#advancedtitlese
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
+
 ### appAdsInfo
 
 Returns: [`AppAdsInfoOutput`](API-Object#appadsinfooutput)
-
 
 > Used to fetch advertising related information for IMDb mobile apps.
 > Returns an object containing eligibility for apps to serve 3p ads and a configuration map for the slots on each page.
@@ -106,10 +103,10 @@ Returns: [`AppAdsInfoOutput`](API-Object#appadsinfooutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
+
 ### appAdsInfoV2
 
 Returns: [`AppAdsInfoOutput`](API-Object#appadsinfooutput)
-
 
 > Used to fetch advertising related information for IMDb mobile apps.
 > Returns an object containing eligibility for apps to serve 3p ads and a configuration map for the slots on each page.
@@ -121,10 +118,10 @@ Returns: [`AppAdsInfoOutput`](API-Object#appadsinfooutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### badgeGuideEntries(first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### badgeGuideEntries(first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`BadgeGuideEntryConnection`](API-Object-Connection#badgeguideentryconnection)
-
 
 > Get all available badge guide help entries in the system which represent one
 > or more badges for providing awarding instructions and context
@@ -143,10 +140,10 @@ Returns: [`BadgeGuideEntryConnection`](API-Object-Connection#badgeguideentryconn
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pwr-public
-### bornToday(first: [Int!](API-SCALAR#builtin-graphql-scalars), today: [MonthDay!](API-Scalar#monthday))
+
+### bornToday(first: [Int!](API-Scalar#builtin-graphql-scalars), today: [MonthDay!](API-Scalar#monthday))
 
 Returns: [`NameSearchConnection`](API-Object-Connection#namesearchconnection)
-
 
 > At most 30 Names born on the given date, ordered by STARmeter, excluding adult and controversial names.
 > 
@@ -157,10 +154,10 @@ Returns: [`NameSearchConnection`](API-Object-Connection#namesearchconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### boxOfficeWeekendChart(limit: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### boxOfficeWeekendChart(limit: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`BoxOfficeWeekendChart`](API-Object#boxofficeweekendchart)
-
 
 > Highest-grossing titles at the domestic box office over the most recent weekend.  At most 10 titles.
 > 
@@ -171,10 +168,10 @@ Returns: [`BoxOfficeWeekendChart`](API-Object#boxofficeweekendchart)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 3600 seconds
 > - Slack Channel: #imdb-coverage-tech
-### callToAction(context: [CallToActionContextInput](API-Object#calltoactioncontextinput))
+
+### callToAction(context: [CallToActionContextInput](API-Object-Filter#calltoactioncontextinput))
 
 Returns: [`CallToAction`](API-Object#calltoaction)
-
 
 > Query used to fetch specified CTAs.
 > Each CTA is defined as an individual field in CallToAction
@@ -186,10 +183,10 @@ Returns: [`CallToAction`](API-Object#calltoaction)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### canClaimNamePage
 
-Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 > True if this customer can claim a name page
 > 
@@ -202,10 +199,10 @@ Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### changeLoginSecurityRedirectURL(input: [ChangeLoginSecurityRedirectURLInput!](API-Object#changeloginsecurityredirecturlinput))
+
+### changeLoginSecurityRedirectURL(input: [ChangeLoginSecurityRedirectURLInput!](API-Object-Filter#changeloginsecurityredirecturlinput))
 
 Returns: [`ChangeLoginSecurityRedirectURLOutput`](API-Object#changeloginsecurityredirecturloutput)
-
 
 > \@maxAuthAge=900
 > Returns a URL to redirect to for user login & security page
@@ -220,11 +217,11 @@ Returns: [`ChangeLoginSecurityRedirectURLOutput`](API-Object#changeloginsecurity
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### chartNames(after: [String](API-SCALAR#builtin-graphql-scalars), chart: [ChartNameOptions!](API-Object#chartnameoptions), filter: [AdvancedNameSearchConstraints](API-Object#advancednamesearchconstraints), first: [Int!](API-SCALAR#builtin-graphql-scalars), sort: [AdvancedNameSearchSort](API-Object-Sort#advancednamesearchsort))
+
+### chartNames(after: [String](API-Scalar#builtin-graphql-scalars), chart: [ChartNameOptions!](API-Object-Filter#chartnameoptions), filter: [AdvancedNameSearchConstraints](API-Object-Filter#advancednamesearchconstraints), first: [Int!](API-Scalar#builtin-graphql-scalars), sort: [AdvancedNameSearchSort](API-Object-Filter#advancednamesearchsort))
 
 Returns: [`ChartNameSearchConnection`](API-Object-Connection#chartnamesearchconnection)
 
-
 > Retrieves data associated with specific ranking chart in ordered ranking by default.
 > It supports all filters and sorts, as needed by the Chart pages.
 > 
@@ -235,11 +232,11 @@ Returns: [`ChartNameSearchConnection`](API-Object-Connection#chartnamesearchconn
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### chartTitles(after: [String](API-SCALAR#builtin-graphql-scalars), chart: [ChartTitleOptions!](API-Object#charttitleoptions), filter: [AdvancedTitleSearchConstraints](API-Object#advancedtitlesearchconstraints), first: [Int!](API-SCALAR#builtin-graphql-scalars), sort: [AdvancedTitleSearchSort](API-Object-Sort#advancedtitlesearchsort))
+
+### chartTitles(after: [String](API-Scalar#builtin-graphql-scalars), chart: [ChartTitleOptions!](API-Object-Filter#charttitleoptions), filter: [AdvancedTitleSearchConstraints](API-Object-Filter#advancedtitlesearchconstraints), first: [Int!](API-Scalar#builtin-graphql-scalars), sort: [AdvancedTitleSearchSort](API-Object-Filter#advancedtitlesearchsort))
 
 Returns: [`ChartTitleSearchConnection`](API-Object-Connection#charttitlesearchconnection)
 
-
 > Retrieves data associated with specific ranking chart in ordered ranking by default.
 > It supports all filters and sorts, as needed by the Chart pages.
 > 
@@ -250,10 +247,10 @@ Returns: [`ChartTitleSearchConnection`](API-Object-Connection#charttitlesearchco
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### cinema(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### cinema(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Cinema`](API-Object#cinema)
-
 
 > Get a Cinema by it's `ci` const.
 >   
@@ -270,10 +267,10 @@ Returns: [`Cinema`](API-Object#cinema)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
+
 ### claimedName
 
 Returns: [`ClaimedName`](API-Object#claimedname)
-
 
 > The requesting customer's claimed name information
 > 
@@ -284,10 +281,10 @@ Returns: [`ClaimedName`](API-Object#claimedname)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### comingSoon(after: [ID](API-SCALAR#builtin-graphql-scalars), comingSoonType: [ComingSoonType!](API-ENUM#comingsoontype), disablePopularityFilter: [Boolean](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), regionOverride: [String](API-SCALAR#builtin-graphql-scalars), releasingOnOrAfter: [Date!](API-Scalar#date), releasingOnOrBefore: [Date](API-Scalar#date), sort: [\[ComingSoonSort\]](API-SCALAR#builtin-graphql-scalars))
+
+### comingSoon(after: [ID](API-Scalar#builtin-graphql-scalars), comingSoonType: [ComingSoonType!](API-ENUM#comingsoontype), disablePopularityFilter: [Boolean](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), regionOverride: [String](API-Scalar#builtin-graphql-scalars), releasingOnOrAfter: [Date!](API-Scalar#date), releasingOnOrBefore: [Date](API-Scalar#date), sort: [\[ComingSoonSort\]](API-Object-Filter#comingsoonsort))
 
 Returns: [`TitleSearchConnection`](API-Object-Connection#titlesearchconnection)
-
 
 > At most 100 titles releasing wide within 45 days of the given Date, ordered by MOVIEmeter, excluding adult titles.
 > NOTE: This will return data for the US no matter what x-imdb-user-country value is passed in.
@@ -300,10 +297,10 @@ Returns: [`TitleSearchConnection`](API-Object-Connection#titlesearchconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### companies(ids: [\[ID\]](API-SCALAR#builtin-graphql-scalars))
+
+### companies(ids: [\[ID\]](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Company]`](API-Object#company)
-
 
 > Output will be in the same order as input, including remapped (returned as
 > mapped id) and non-existent consts (returned with null fields)
@@ -315,10 +312,10 @@ Returns: [`[Company]`](API-Object#company)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### company(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### company(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Company`](API-Object#company)
-
 
 > ---------------------
 > Graphlet Details:
@@ -327,11 +324,11 @@ Returns: [`Company`](API-Object#company)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
+
 ### companyMetadata
 
 Returns: [`CompanyMetadata`](API-Object#companymetadata)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -339,10 +336,10 @@ Returns: [`CompanyMetadata`](API-Object#companymetadata)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
+
 ### contributorLeaderboards
 
 Returns: [`ContributorLeaderboards`](API-Object#contributorleaderboards)
-
 
 > Contributor leaderboard queries
 > 
@@ -353,10 +350,10 @@ Returns: [`ContributorLeaderboards`](API-Object#contributorleaderboards)
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-contributors-tech
-### contributorRankings(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [ContributorRankingsFilter!](API-Object-Filter#contributorrankingsfilter), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### contributorRankings(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [ContributorRankingsFilter!](API-Object-Filter#contributorrankingsfilter), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`ContributorLeaderboardRankConnection`](API-Object-Connection#contributorleaderboardrankconnection)
-
 
 > Return contributor ranking for 1 or more leaderboards in reverse chronological order
 > 
@@ -367,10 +364,10 @@ Returns: [`ContributorLeaderboardRankConnection`](API-Object-Connection#contribu
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-contributors-tech
-### createAccountRedirectURL(input: [CreateAccountRedirectURLInput!](API-Object#createaccountredirecturlinput))
+
+### createAccountRedirectURL(input: [CreateAccountRedirectURLInput!](API-Object-Filter#createaccountredirecturlinput))
 
 Returns: [`CreateAccountRedirectURLOutput`](API-Object#createaccountredirecturloutput)
-
 
 > Returns a URL to redirect to for user account creation
 > Throws GRAPHQL_VALIDATION_FAILED if an invalid association handle is provided.
@@ -383,10 +380,10 @@ Returns: [`CreateAccountRedirectURLOutput`](API-Object#createaccountredirecturlo
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### creditCategory(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### creditCategory(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`CreditCategory`](API-Object#creditcategory)
-
 
 > ---------------------
 > Graphlet Details:
@@ -395,10 +392,10 @@ Returns: [`CreditCategory`](API-Object#creditcategory)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
+
 ### deletionDialog(input: [DeletionDialogInput!](API-ENUM#deletiondialoginput))
 
 Returns: [`DeletionDialogOutput`](API-Object#deletiondialogoutput)
-
 
 > Retrieves the data for displaying deletion dialogs. The function returns the
 > text to be displayed and, if it's for a deletion REQUEST dialog, a requestId as well.
@@ -410,10 +407,10 @@ Returns: [`DeletionDialogOutput`](API-Object#deletiondialogoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### displayAdsForApp(input: [DisplayAdsForAppInput!](API-Object#displayadsforappinput))
+
+### displayAdsForApp(input: [DisplayAdsForAppInput!](API-Object-Filter#displayadsforappinput))
 
 Returns: [`AdSlot`](API-Object#adslot)
-
 
 > Query used to fetch one or more ads for an IMDb app.
 > Returns an array of ad slots and their creative info returned from the AAX call
@@ -425,10 +422,10 @@ Returns: [`AdSlot`](API-Object#adslot)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### displayAdsForAppV2(input: [DisplayAdsForAppInput!](API-Object#displayadsforappinput))
+
+### displayAdsForAppV2(input: [DisplayAdsForAppInput!](API-Object-Filter#displayadsforappinput))
 
 Returns: [`AdSlot`](API-Object#adslot)
-
 
 > Query used to fetch one or more ads for an IMDb app.
 > Returns an array of ad slots and their creative info returned from the AAX call
@@ -440,10 +437,10 @@ Returns: [`AdSlot`](API-Object#adslot)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### displayablePrompt(constId: [ID!](API-SCALAR#builtin-graphql-scalars), promptType: [PromptType!](API-ENUM#prompttype))
+
+### displayablePrompt(constId: [ID!](API-Scalar#builtin-graphql-scalars), promptType: [PromptType!](API-ENUM#prompttype))
 
 Returns: [`DisplayablePrompt`](API-Object#displayableprompt)
-
 
 > Determine if a prompt should be displayed
 > constId: const id of item to determine if prompt should be displayed for
@@ -456,10 +453,10 @@ Returns: [`DisplayablePrompt`](API-Object#displayableprompt)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
+
 ### emailPreferences(domain: [BusinessDomain](API-ENUM#businessdomain))
 
 Returns: [`EmailPreferences`](API-Object#emailpreferences)
-
 
 > Retrieves all email preferences for the authenticated user.
 >   
@@ -476,10 +473,10 @@ Returns: [`EmailPreferences`](API-Object#emailpreferences)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-core-tech
-### eventLiveResults(override: [EventLiveResultsOverrideInput](API-Object#eventliveresultsoverrideinput))
+
+### eventLiveResults(override: [EventLiveResultsOverrideInput](API-Object-Filter#eventliveresultsoverrideinput))
 
 Returns: [`EventLiveResults`](API-Object#eventliveresults)
-
 
 > Data for displaying the live winners for an ongoing award event. If there is no current ongoing event, returns null.
 > Server Cache TTL is 15 minutes when null is returned, 30 seconds when data is returned.
@@ -493,10 +490,10 @@ Returns: [`EventLiveResults`](API-Object#eventliveresults)
 > - Affected by headers: x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
+
 ### eventMetadata
 
 Returns: [`EventMetadata`](API-Object#eventmetadata)
-
 
 > ---------------------
 > Graphlet Details:
@@ -505,10 +502,10 @@ Returns: [`EventMetadata`](API-Object#eventmetadata)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### experimental_webAds(input: [Experimental_WebAdsInput!](API-Object-Experimental#experimental_webadsinput))
+
+### experimental_webAds(input: [Experimental_WebAdsInput!](API-Object-Filter#experimental_webadsinput))
 
 Returns: [`Experimental_WebAdsOutput`](API-Object-Experimental#experimental_webadsoutput)
-
 
 > \@experimental Query used to fetch ads for a specific web page.
 > Returns ad slots and their creative info for the requested slots.
@@ -520,10 +517,10 @@ Returns: [`Experimental_WebAdsOutput`](API-Object-Experimental#experimental_weba
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### experimental_webAdsConfig(input: [Experimental_WebAdsInput!](API-Object-Experimental#experimental_webadsinput))
+
+### experimental_webAdsConfig(input: [Experimental_WebAdsInput!](API-Object-Filter#experimental_webadsinput))
 
 Returns: [`Experimental_WebAdsConfigOutput`](API-Object-Experimental#experimental_webadsconfigoutput)
-
 
 > \@experimental Get configuration information for web ads on a specific page.
 > 
@@ -534,10 +531,10 @@ Returns: [`Experimental_WebAdsConfigOutput`](API-Object-Experimental#experimenta
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### fanPicksTitles(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [FanPicksFilter](API-Object-Filter#fanpicksfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### fanPicksTitles(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [FanPicksFilter](API-Object-Filter#fanpicksfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`FanPicksConnection`](API-Object-Connection#fanpicksconnection)
-
 
 > Retrieves Fan Picks titles. Max batch size is 100 titles.
 >   
@@ -551,10 +548,10 @@ Returns: [`FanPicksConnection`](API-Object-Connection#fanpicksconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
+
 ### featureAccess
 
 Returns: [`FeatureAccess`](API-Object#featureaccess)
-
 
 > Query used to determine if a customer has access to a given feature.
 > 
@@ -573,10 +570,10 @@ Returns: [`FeatureAccess`](API-Object#featureaccess)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### followedEntities(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [FollowFilter](API-Object-Filter#followfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), sort: [FollowSort](API-Object-Sort#followsort))
+
+### followedEntities(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [FollowFilter](API-Object-Filter#followfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), sort: [FollowSort](API-Object-Filter#followsort))
 
 Returns: [`FollowedEntitiesConnection`](API-Object-Connection#followedentitiesconnection)
-
 
 > Returns a paginated list of the requesting a logged in customer's followed
 > entities. By default, the list is sorted by last updated date.
@@ -597,10 +594,10 @@ Returns: [`FollowedEntitiesConnection`](API-Object-Connection#followedentitiesco
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### forgotPasswordRedirectURL(input: [ForgotPasswordRedirectURLInput!](API-Object#forgotpasswordredirecturlinput))
+
+### forgotPasswordRedirectURL(input: [ForgotPasswordRedirectURLInput!](API-Object-Filter#forgotpasswordredirecturlinput))
 
 Returns: [`ForgotPasswordRedirectURLOutput`](API-Object#forgotpasswordredirecturloutput)
-
 
 > Returns a URL to redirect to for user account forgot password flow
 > Throws GRAPHQL_VALIDATION_FAILED if an invalid association handle is provided.
@@ -612,10 +609,10 @@ Returns: [`ForgotPasswordRedirectURLOutput`](API-Object#forgotpasswordredirectur
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### getExports(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [ExportFilterByInput](API-Object#exportfilterbyinput), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [GetExportsInput!](API-Object#getexportsinput), sort: [ExportSortByInput](API-Object#exportsortbyinput))
+
+### getExports(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [ExportFilterByInput](API-Object-Filter#exportfilterbyinput), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [GetExportsInput!](API-Object-Filter#getexportsinput), sort: [ExportSortByInput](API-Object-Filter#exportsortbyinput))
 
 Returns: [`ExportDetailConnection`](API-Object-Connection#exportdetailconnection)
-
 
 > Retrieves the details of all exports based on the provided input. The identity
 > of the owner of the exports is determined by the x-amzn-sessionid header for
@@ -633,10 +630,10 @@ Returns: [`ExportDetailConnection`](API-Object-Connection#exportdetailconnection
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### getLatestUIWorkflow(input: [GetLatestUIWorkflowInput!](API-Object#getlatestuiworkflowinput))
+
+### getLatestUIWorkflow(input: [GetLatestUIWorkflowInput!](API-Object-Filter#getlatestuiworkflowinput))
 
 Returns: [`GetLatestUIWorkflowOutput`](API-Object#getlatestuiworkflowoutput)
-
 
 > Provide a way for a client to re-fetch the last UI workflow model for a given
 > workflow execution, to support recovery from an error, or debugging tools.
@@ -651,10 +648,10 @@ Returns: [`GetLatestUIWorkflowOutput`](API-Object#getlatestuiworkflowoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-sdui
-### guildMembershipDetail(companyId: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### guildMembershipDetail(companyId: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`GuildMembershipDetail`](API-Object#guildmembershipdetail)
-
 
 > Retrieve guild membership detail for the currently logged in customer for the 
 > input companyId. Returns null if the guild membership detail record does not exist
@@ -669,11 +666,11 @@ Returns: [`GuildMembershipDetail`](API-Object#guildmembershipdetail)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### image(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### image(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Image`](API-Object#image)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -681,11 +678,11 @@ Returns: [`Image`](API-Object#image)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### imageGalleries(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### imageGalleries(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[ImageGallery]`](API-Object#imagegallery)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -693,11 +690,11 @@ Returns: [`[ImageGallery]`](API-Object#imagegallery)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### imageGallery(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### imageGallery(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`ImageGallery`](API-Object#imagegallery)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -705,11 +702,11 @@ Returns: [`ImageGallery`](API-Object#imagegallery)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### images(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### images(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Image]`](API-Object#image)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -717,10 +714,10 @@ Returns: [`[Image]`](API-Object#image)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### interest(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### interest(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Interest`](API-Object#interest)
-
 
 > Metadata about a single interest.
 > 
@@ -731,10 +728,10 @@ Returns: [`Interest`](API-Object#interest)
 > - Affected by headers: x-imdb-client-name, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 600 seconds
 > - Slack Channel: #imdb-pwr-public
-### interestCategories(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [InterestCategoriesFilter](API-Object-Filter#interestcategoriesfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### interestCategories(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [InterestCategoriesFilter](API-Object-Filter#interestcategoriesfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`InterestCategoryConnection`](API-Object-Connection#interestcategoryconnection)
-
 
 > A paginated list of all available interest categories, sorted alphabetically. Supports page size of at most 250.
 > Requesting a page size larger than the maximum supported will result in the maximum size being returned.
@@ -746,10 +743,10 @@ Returns: [`InterestCategoryConnection`](API-Object-Connection#interestcategoryco
 > - Affected by headers: x-imdb-client-name, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 600 seconds
 > - Slack Channel: #imdb-pwr-public
-### interests(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### interests(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Interest]`](API-Object#interest)
-
 
 > Metadata about an array of interests.
 > 
@@ -760,10 +757,10 @@ Returns: [`[Interest]`](API-Object#interest)
 > - Affected by headers: x-imdb-client-name, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 600 seconds
 > - Slack Channel: #imdb-pwr-public
-### invalidAuthProviderInterstitial(input: [InvalidAuthProviderInterstitialInput!](API-Object#invalidauthproviderinterstitialinput))
+
+### invalidAuthProviderInterstitial(input: [InvalidAuthProviderInterstitialInput!](API-Object-Filter#invalidauthproviderinterstitialinput))
 
 Returns: [`InvalidAuthProviderInterstitialOutput`](API-Object#invalidauthproviderinterstitialoutput)
-
 
 > Throws GRAPHQL_VALIDATION_FAILED if an invalid provider is provided.
 > If a user with an existing linkage reaches this page, they will have to try login again.
@@ -776,10 +773,10 @@ Returns: [`InvalidAuthProviderInterstitialOutput`](API-Object#invalidauthprovide
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### keyword(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### keyword(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Keyword`](API-Object#keyword)
-
 
 > ---------------------
 > Graphlet Details:
@@ -788,11 +785,11 @@ Returns: [`Keyword`](API-Object#keyword)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
+
 ### keywordMetadata
 
 Returns: [`KeywordMetadata`](API-Object#keywordmetadata)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -800,11 +797,11 @@ Returns: [`KeywordMetadata`](API-Object#keywordmetadata)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### keywords(ids: [\[ID\]](API-SCALAR#builtin-graphql-scalars))
+
+### keywords(ids: [\[ID\]](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Keyword]`](API-Object#keyword)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -812,10 +809,10 @@ Returns: [`[Keyword]`](API-Object#keyword)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### latestNameToTitleAttachments(after: [String](API-SCALAR#builtin-graphql-scalars), attachmentConstraint: [AttachmentSearchConstraint](API-Object-Constraint#attachmentsearchconstraint), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### latestNameToTitleAttachments(after: [String](API-Scalar#builtin-graphql-scalars), attachmentConstraint: [AttachmentSearchConstraint](API-Object-Filter#attachmentsearchconstraint), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NameToTitleAttachmentConnection`](API-Object-Connection#nametotitleattachmentconnection)
-
 
 > Paginated list of latest attachments sorted by attachment time (most recent first).
 > 
@@ -835,10 +832,10 @@ Returns: [`NameToTitleAttachmentConnection`](API-Object-Connection#nametotitleat
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### list(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### list(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`List`](API-Object#list)
-
 
 > Return single list.
 > 
@@ -849,10 +846,10 @@ Returns: [`List`](API-Object#list)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### listFieldAttributeMetadata
 
 Returns: [`ListFieldAttributeMetadata`](API-Object#listfieldattributemetadata)
-
 
 > Returns attribute metadata about the different fields of a list, allowing for users to determine the proper
 > structure/standards for these fields (i.e. what is the maximum number of characters that a list name could be)
@@ -864,10 +861,10 @@ Returns: [`ListFieldAttributeMetadata`](API-Object#listfieldattributemetadata)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### lists(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [ListFilter!](API-Object-Filter#listfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), listOwnerUserId: [ID](API-SCALAR#builtin-graphql-scalars), sort: [ListSort](API-Object-Sort#listsort))
+
+### lists(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [ListFilter!](API-Object-Filter#listfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), listOwnerUserId: [ID](API-Scalar#builtin-graphql-scalars), sort: [ListSort](API-Object-Filter#listsort))
 
 Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnection)
-
 
 > Returns lists for the requested user filtered on provided input.
 > The requested user is in the optional input listOwnerUserId if provided.
@@ -891,10 +888,10 @@ Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### logoutRedirectURL(input: [LogoutRedirectURLInput!](API-Object#logoutredirecturlinput))
+
+### logoutRedirectURL(input: [LogoutRedirectURLInput!](API-Object-Filter#logoutredirecturlinput))
 
 Returns: [`LogoutRedirectURLOutput`](API-Object#logoutredirecturloutput)
-
 
 > Returns a URL to redirect to for user account log out
 > Throws GRAPHQL_VALIDATION_FAILED if an invalid association handle is provided.
@@ -907,10 +904,10 @@ Returns: [`LogoutRedirectURLOutput`](API-Object#logoutredirecturloutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### mainSearch(after: [String](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), options: [MainSearchOptions!](API-Object#mainsearchoptions))
+
+### mainSearch(after: [String](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), options: [MainSearchOptions!](API-Object-Filter#mainsearchoptions))
 
 Returns: [`MainSearchConnection`](API-Object-Connection#mainsearchconnection)
-
 
 > Main search, searches one or multiple data types to find a mixed result set of answers.
 > 
@@ -926,10 +923,10 @@ Returns: [`MainSearchConnection`](API-Object-Connection#mainsearchconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### name(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### name(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Name`](API-Object#name)
-
 
 > ---------------------
 > Graphlet Details:
@@ -938,10 +935,10 @@ Returns: [`Name`](API-Object#name)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nameChartRankings(first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [NameChartRankingsInput!](API-Object#namechartrankingsinput))
+
+### nameChartRankings(first: [Int!](API-Scalar#builtin-graphql-scalars), input: [NameChartRankingsInput!](API-Object-Filter#namechartrankingsinput))
 
 Returns: [`NameChartRankingsConnection`](API-Object-Connection#namechartrankingsconnection)
-
 
 > Retrieves data associated with a specifc ranking chart in ordered ranking
 > first: number of rankings to return for that chart. max is 250.
@@ -954,10 +951,10 @@ Returns: [`NameChartRankingsConnection`](API-Object-Connection#namechartrankings
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### nameManagingPermissionRequest(id: [ID!](API-SCALAR#builtin-graphql-scalars), token: [String!](API-SCALAR#builtin-graphql-scalars))
+
+### nameManagingPermissionRequest(id: [ID!](API-Scalar#builtin-graphql-scalars), token: [String!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NameManagingPermissionRequestResponse`](API-Object#namemanagingpermissionrequestresponse)
-
 
 > Details of a request to be a manager of a name page, identified by id and token
 > 
@@ -968,10 +965,10 @@ Returns: [`NameManagingPermissionRequestResponse`](API-Object#namemanagingpermis
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
+
 ### nameMetadata
 
 Returns: [`NameMetadata`](API-Object#namemetadata)
-
 
 > ---------------------
 > Graphlet Details:
@@ -980,10 +977,10 @@ Returns: [`NameMetadata`](API-Object#namemetadata)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
+
 ### nameRecommendations
 
 Returns: [`NameRecommendations`](API-Object#namerecommendations)
-
 
 > Names recommended to the customer based on titles/names/other signals that the customer has shown interest in.
 >   
@@ -1000,10 +997,10 @@ Returns: [`NameRecommendations`](API-Object#namerecommendations)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### names(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### names(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Name]`](API-Object#name)
-
 
 > Output will be in the same order as input, including remapped (returned as
 > mapped id) and non-existent consts (returned with null fields)
@@ -1015,10 +1012,10 @@ Returns: [`[Name]`](API-Object#name)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nearbyCinemas(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [NearbyCinemasFilter!](API-Object-Filter#nearbycinemasfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### nearbyCinemas(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [NearbyCinemasFilter!](API-Object-Filter#nearbycinemasfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`CinemaConnection`](API-Object-Connection#cinemaconnection)
-
 
 > Get cinemas in ascending distance from the request location.
 >   
@@ -1044,10 +1041,10 @@ Returns: [`CinemaConnection`](API-Object-Connection#cinemaconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-### news(after: [String](API-SCALAR#builtin-graphql-scalars), category: [NewsCategory!](API-ENUM#newscategory), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### news(after: [String](API-Scalar#builtin-graphql-scalars), category: [NewsCategory!](API-ENUM#newscategory), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NewsConnection`](API-Object-Connection#newsconnection)
-
 
 > Paginated list of latest news articles.
 > Supports both Consumer and Pro news categories.
@@ -1059,10 +1056,10 @@ Returns: [`NewsConnection`](API-Object-Connection#newsconnection)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 900 seconds
 > - Slack Channel: #imdb-coverage-tech
-### newsArticle(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### newsArticle(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`News`](API-Object#news)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1071,10 +1068,10 @@ Returns: [`News`](API-Object#news)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 900 seconds
 > - Slack Channel: #imdb-coverage-tech
-### newsCategories(constraints: [NewsCategoryConstraints](API-Object#newscategoryconstraints))
+
+### newsCategories(constraints: [NewsCategoryConstraints](API-Object-Filter#newscategoryconstraints))
 
 Returns: [`NewsCategoryMetadata`](API-Object#newscategorymetadata)
-
 
 > List of news categories along with additional metadata.
 > 
@@ -1087,10 +1084,10 @@ Returns: [`NewsCategoryMetadata`](API-Object#newscategorymetadata)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 900 seconds
 > - Slack Channel: #imdb-coverage-tech
-### newsSource(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### newsSource(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NewsSource`](API-Object#newssource)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1099,11 +1096,11 @@ Returns: [`NewsSource`](API-Object#newssource)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 900 seconds
 > - Slack Channel: #imdb-coverage-tech
-### nomination(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### nomination(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Nomination`](API-Object#nomination)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1111,11 +1108,11 @@ Returns: [`Nomination`](API-Object#nomination)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nominationEvent(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### nominationEvent(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NominationEvent`](API-Object#nominationevent)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1123,11 +1120,11 @@ Returns: [`NominationEvent`](API-Object#nominationevent)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nominationEventEdition(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### nominationEventEdition(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NominationEventEdition`](API-Object#nominationeventedition)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1135,11 +1132,11 @@ Returns: [`NominationEventEdition`](API-Object#nominationeventedition)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nominationEventEditions(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### nominationEventEditions(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[NominationEventEdition]`](API-Object#nominationeventedition)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1147,11 +1144,11 @@ Returns: [`[NominationEventEdition]`](API-Object#nominationeventedition)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nominationEvents(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### nominationEvents(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[NominationEvent]`](API-Object#nominationevent)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1159,11 +1156,11 @@ Returns: [`[NominationEvent]`](API-Object#nominationevent)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### nominations(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### nominations(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Nomination]`](API-Object#nomination)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -1171,10 +1168,10 @@ Returns: [`[Nomination]`](API-Object#nomination)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### notifications(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), sort: [UserNotificationsSortOrder](API-Object#usernotificationssortorder))
+
+### notifications(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), sort: [UserNotificationsSortOrder](API-Object-Filter#usernotificationssortorder))
 
 Returns: [`UserNotificationConnection`](API-Object-Connection#usernotificationconnection)
-
 
 > Returns a paginated list of the requesting customer's notifications. By default, the list is sorted by last updated time.
 > 
@@ -1190,10 +1187,10 @@ Returns: [`UserNotificationConnection`](API-Object-Connection#usernotificationco
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language, x-imdb-client-name, x-imdb-client-ip, user-agent
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### outstreamVideoAdApp(input: [OutstreamAdParametersApp!](API-Object#outstreamadparametersapp))
+
+### outstreamVideoAdApp(input: [OutstreamAdParametersApp!](API-Object-Filter#outstreamadparametersapp))
 
 Returns: [`URL`](API-Scalar#url)
-
 
 > Query used to fetch a video ad that plays as outstream on an IMDb app
 > Outstream video definition: Video ad not directly tied to IMDb video content (no related viconst)
@@ -1205,10 +1202,10 @@ Returns: [`URL`](API-Scalar#url)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
+
 ### personalDetails
 
 Returns: [`PersonalDetailsOutput`](API-Object#personaldetailsoutput)
-
 
 > \@maxAuthAge=900 
 > Returns current settings for user's personal details.
@@ -1221,10 +1218,10 @@ Returns: [`PersonalDetailsOutput`](API-Object#personaldetailsoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### poll(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### poll(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Poll`](API-Object#poll)
-
 
 > Returns the detail of a poll.
 > 
@@ -1235,10 +1232,10 @@ Returns: [`Poll`](API-Object#poll)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### pollAdminActivities(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), useEntitlement: [Boolean](API-SCALAR#builtin-graphql-scalars))
+
+### pollAdminActivities(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), useEntitlement: [Boolean](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`PollAdminActivityConnection`](API-Object-Connection#polladminactivityconnection)
-
 
 > Returns the list of poll admin activities (poll created/synced), from latest to earliest.
 > Customer needs to have POLL_ADMIN entitlement to call this.
@@ -1253,10 +1250,10 @@ Returns: [`PollAdminActivityConnection`](API-Object-Connection#polladminactivity
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### polls(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [PollFilter](API-Object-Filter#pollfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), jumpToPosition: [Int](API-SCALAR#builtin-graphql-scalars), sort: [PollSort](API-Object-Sort#pollsort))
+
+### polls(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [PollFilter](API-Object-Filter#pollfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), jumpToPosition: [Int](API-Scalar#builtin-graphql-scalars), sort: [PollSort](API-Object-Filter#pollsort))
 
 Returns: [`PollsConnection`](API-Object-Connection#pollsconnection)
-
 
 > Returns a paginated list of the polls on IMDb. By default, the list is sorted by create time in descending order.
 > Supports page size of at most 250. Requesting a page size larger than the maximum supported will result in the maximum size being returned.
@@ -1268,10 +1265,10 @@ Returns: [`PollsConnection`](API-Object-Connection#pollsconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### popularInterests(after: [String](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### popularInterests(after: [String](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`InterestSearchConnection`](API-Object-Connection#interestsearchconnection)
-
 
 > Paginated list of most popular interests.
 > Supports page size of at most 250. Requesting a page size larger than the
@@ -1284,10 +1281,10 @@ Returns: [`InterestSearchConnection`](API-Object-Connection#interestsearchconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### popularTitles(limit: [Int!](API-SCALAR#builtin-graphql-scalars), paginationToken: [String](API-SCALAR#builtin-graphql-scalars), queryFilter: [PopularTitlesQueryFilter](API-Object-Filter#populartitlesqueryfilter))
+
+### popularTitles(limit: [Int!](API-Scalar#builtin-graphql-scalars), paginationToken: [String](API-Scalar#builtin-graphql-scalars), queryFilter: [PopularTitlesQueryFilter](API-Object-Filter#populartitlesqueryfilter))
 
 Returns: [`PaginatedTitles`](API-Object#paginatedtitles)
-
 
 > The most popular released movie or TV series titles, as determined by the movie meter ranking.
 > If the specified limit is over the query's page limit (100), the limit will be capped at the query's limit
@@ -1300,10 +1297,10 @@ Returns: [`PaginatedTitles`](API-Object#paginatedtitles)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### predefinedList(classType: [ListClassId!](API-ENUM#listclassid), userId: [ID](API-SCALAR#builtin-graphql-scalars))
+
+### predefinedList(classType: [ListClassId!](API-ENUM#listclassid), userId: [ID](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`List`](API-Object#list)
-
 
 > Retrieve predefined user lists. Predefined User Lists have a ListClass of CHECK_INS, FAVORITE_ACTORS,
 > FAVORITE_THEATRES, NOT_INTERESTED, RESEARCH_NOTES, SEEN, or WATCH_LIST. They are automatically created for a user,
@@ -1319,10 +1316,10 @@ Returns: [`List`](API-Object#list)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### privacyDirectives
 
 Returns: [`PrivacyDirectivesOutput`](API-Object#privacydirectivesoutput)
-
 
 > Gets the privacy directives that must be enforced for the user
 > Relevant headers: 'x-amzn-sessionid', 'x-imdb-customer-id', 'x-imdb-client-ip', 'x-imdb-client-name'
@@ -1334,10 +1331,10 @@ Returns: [`PrivacyDirectivesOutput`](API-Object#privacydirectivesoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### privacyPrompt(input: [PrivacyPromptInput!](API-Object#privacypromptinput))
+
+### privacyPrompt(input: [PrivacyPromptInput!](API-Object-Filter#privacypromptinput))
 
 Returns: [`PrivacyPromptOutput`](API-Object#privacypromptoutput)
-
 
 > If applicable, fetch the privacy prompt information that must be displayed to the user
 > Relevant headers: 'x-amzn-sessionid', 'x-imdb-customer-id', 'x-imdb-client-ip', 'x-imdb-client-name'
@@ -1349,10 +1346,10 @@ Returns: [`PrivacyPromptOutput`](API-Object#privacypromptoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### profession(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### profession(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NameProfession`](API-Object#nameprofession)
-
 
 > Query used to fetch profession detail
 > 
@@ -1363,10 +1360,10 @@ Returns: [`NameProfession`](API-Object#nameprofession)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### professionCategories(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### professionCategories(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[ProfessionCategory]`](API-Object#professioncategory)
-
 
 > Query used to fetch profession Category detail.
 > Output will be in the same order as input with non-existent consts being removed from response
@@ -1378,10 +1375,10 @@ Returns: [`[ProfessionCategory]`](API-Object#professioncategory)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### professionCategory(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### professionCategory(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`ProfessionCategory`](API-Object#professioncategory)
-
 
 > Query used to fetch profession Category detail
 > 
@@ -1392,10 +1389,10 @@ Returns: [`ProfessionCategory`](API-Object#professioncategory)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### professionNameTrackRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object#trackrecommendationsinput))
+
+### professionNameTrackRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object-Filter#trackrecommendationsinput))
 
 Returns: [`NameTrackRecommendationsConnection`](API-Object-Connection#nametrackrecommendationsconnection)
-
 
 > Names people in a particular profession tend to track
 > 
@@ -1409,10 +1406,10 @@ Returns: [`NameTrackRecommendationsConnection`](API-Object-Connection#nametrackr
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### professionTitleTrackRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object#trackrecommendationsinput))
+
+### professionTitleTrackRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object-Filter#trackrecommendationsinput))
 
 Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrackrecommendationsconnection)
-
 
 > Titles people in a particular profession tend to track
 > Throws UNAUTHENTICATED if logged out
@@ -1425,10 +1422,10 @@ Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrac
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### professions(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### professions(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[NameProfession]`](API-Object#nameprofession)
-
 
 > Query used to fetch profession detail.
 > Output will be in the same order as input with non-existent consts being removed from response
@@ -1440,10 +1437,10 @@ Returns: [`[NameProfession]`](API-Object#nameprofession)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### promotedVideoAd(input: [PromotedVideoAdParameters!](API-Object#promotedvideoadparameters))
+
+### promotedVideoAd(input: [PromotedVideoAdParameters!](API-Object-Filter#promotedvideoadparameters))
 
 Returns: [`PromotedVideoAd`](API-Object#promotedvideoad)
-
 
 > This query is used to fetch the Promoted Video Ad if one exists for the client
 > If there is an adOverrideCreativeId or x-imdb-adsystem-overrides, it will instead fetch that Promoted Video Ad
@@ -1456,10 +1453,10 @@ Returns: [`PromotedVideoAd`](API-Object#promotedvideoad)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### promotedVideoAdV2(input: [PromotedVideoAdParameters!](API-Object#promotedvideoadparameters))
+
+### promotedVideoAdV2(input: [PromotedVideoAdParameters!](API-Object-Filter#promotedvideoadparameters))
 
 Returns: [`PromotedVideoAd`](API-Object#promotedvideoad)
-
 
 > This query is used to fetch the Promoted Video Ad if one exists for the client
 > If there is an adOverrideCreativeId or x-imdb-adsystem-overrides, it will instead fetch that Promoted Video Ad
@@ -1472,10 +1469,10 @@ Returns: [`PromotedVideoAd`](API-Object#promotedvideoad)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
+
 ### pushNotificationUserSettings
 
 Returns: [`PushNotificationUserSettings`](API-Object#pushnotificationusersettings)
-
 
 > Field exposing push notification information for authenticated users. 
 > Does not expose any param.
@@ -1488,10 +1485,10 @@ Returns: [`PushNotificationUserSettings`](API-Object#pushnotificationusersetting
 > - Affected by headers: x-imdb-customer-id
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-core-tech
-### recentVideos(limit: [Int!](API-SCALAR#builtin-graphql-scalars), paginationToken: [String](API-SCALAR#builtin-graphql-scalars), queryFilter: [RecentVideosQueryFilter](API-Object-Filter#recentvideosqueryfilter))
+
+### recentVideos(limit: [Int!](API-Scalar#builtin-graphql-scalars), paginationToken: [String](API-Scalar#builtin-graphql-scalars), queryFilter: [RecentVideosQueryFilter](API-Object-Filter#recentvideosqueryfilter))
 
 Returns: [`PaginatedVideos`](API-Object#paginatedvideos)
-
 
 > Retrieves the latest videos that has been added to the video catalog.
 >   
@@ -1506,10 +1503,10 @@ Returns: [`PaginatedVideos`](API-Object#paginatedvideos)
 > - Affected by headers: x-imdb-detected-country, x-imdb-adsystem-overrides, x-imdb-user-language, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### recentlyViewedItems(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [RecentlyViewedItemsFilter](API-Object-Filter#recentlyvieweditemsfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### recentlyViewedItems(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [RecentlyViewedItemsFilter](API-Object-Filter#recentlyvieweditemsfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`RecentlyViewedConnection`](API-Object-Connection#recentlyviewedconnection)
-
 
 > Retrieves RecentlyViewed items.
 > Can query views for specific site (default is Consumer site).
@@ -1531,10 +1528,10 @@ Returns: [`RecentlyViewedConnection`](API-Object-Connection#recentlyviewedconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### relatedNews(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### relatedNews(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`RelatedNews`](API-Object#relatednews)
-
 
 > Returns news articles related to names, titles, and/or companies
 > mentioned in the article.
@@ -1553,10 +1550,10 @@ Returns: [`RelatedNews`](API-Object#relatednews)
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 900 seconds
 > - Slack Channel: #imdb-coverage-tech
-### renderedMarkdown(markdownString: [String!](API-SCALAR#builtin-graphql-scalars))
+
+### renderedMarkdown(markdownString: [String!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Markdown`](API-Object#markdown)
-
 
 > Accepts any markdown string to be rendered
 > 
@@ -1567,10 +1564,10 @@ Returns: [`Markdown`](API-Object#markdown)
 > - Affected by headers: x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-### retrieveAccountData(input: [RetrieveAccountDataInput!](API-Object#retrieveaccountdatainput))
+
+### retrieveAccountData(input: [RetrieveAccountDataInput!](API-Object-Filter#retrieveaccountdatainput))
 
 Returns: [`RetrieveAccountDataOutput`](API-Object#retrieveaccountdataoutput)
-
 
 > \@maxAuthAge=900
 > Retrieves the requested account data after data processing triggered by `confirmAccountDataRequest` mutation is complete.
@@ -1591,10 +1588,10 @@ Returns: [`RetrieveAccountDataOutput`](API-Object#retrieveaccountdataoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### review(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### review(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Review`](API-Object#review)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1603,10 +1600,10 @@ Returns: [`Review`](API-Object#review)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### savedSearchFilters(after: [String](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), type: [SavedSearchFilterType!](API-ENUM#savedsearchfiltertype))
+
+### savedSearchFilters(after: [String](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), type: [SavedSearchFilterType!](API-ENUM#savedsearchfiltertype))
 
 Returns: [`SavedSearchFiltersConnection`](API-Object-Connection#savedsearchfiltersconnection)
-
 
 > Get paginated saved search filters, of a given input SavedSearchFilterType, for a customerId.
 > Sorted by updatedTimestamp, descending.
@@ -1626,10 +1623,10 @@ Returns: [`SavedSearchFiltersConnection`](API-Object-Connection#savedsearchfilte
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
+
 ### searchMetadata
 
 Returns: [`SearchMetadata`](API-Object#searchmetadata)
-
 
 > Data that can be useful for crafting search queries.
 > 
@@ -1640,10 +1637,10 @@ Returns: [`SearchMetadata`](API-Object#searchmetadata)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
+
 ### selfVerifiedNameMetadata
 
 Returns: [`SelfVerifiedNameMetadata`](API-Object#selfverifiednamemetadata)
-
 
 > Metadata for some self-verified name data attributes
 > 
@@ -1654,10 +1651,10 @@ Returns: [`SelfVerifiedNameMetadata`](API-Object#selfverifiednamemetadata)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### showtimesTitles(first: [Int!](API-SCALAR#builtin-graphql-scalars), location: [ShowtimesLocation!](API-Object#showtimeslocation), queryMetadata: [ShowtimesTitlesQueryMetadata!](API-Object#showtimestitlesquerymetadata))
+
+### showtimesTitles(first: [Int!](API-Scalar#builtin-graphql-scalars), location: [ShowtimesLocation!](API-Object-Filter#showtimeslocation), queryMetadata: [ShowtimesTitlesQueryMetadata!](API-Object-Filter#showtimestitlesquerymetadata))
 
 Returns: [`ShowtimesTitleConnection`](API-Object-Connection#showtimestitleconnection)
-
 
 > Retrieves Showtimes titles. Max batch size is 100 titles. We currently do not support pagination in existing
 > showtimes API but hope to in the future.
@@ -1671,10 +1668,10 @@ Returns: [`ShowtimesTitleConnection`](API-Object-Connection#showtimestitleconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-### showtimesTitlesByCinemas(cinemasMetadata: [ShowtimesTitlesCinemasMetadata!](API-Object#showtimestitlescinemasmetadata), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### showtimesTitlesByCinemas(cinemasMetadata: [ShowtimesTitlesCinemasMetadata!](API-Object-Filter#showtimestitlescinemasmetadata), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`ShowtimesTitleConnection`](API-Object-Connection#showtimestitleconnection)
-
 
 > Retrieves titles currently showing in the specified cinemas.
 >   
@@ -1697,10 +1694,10 @@ Returns: [`ShowtimesTitleConnection`](API-Object-Connection#showtimestitleconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-### signInOptionRedirectURL(input: [SignInOptionRedirectURLInput!](API-Object#signinoptionredirecturlinput))
+
+### signInOptionRedirectURL(input: [SignInOptionRedirectURLInput!](API-Object-Filter#signinoptionredirecturlinput))
 
 Returns: [`SignInOptionRedirectURLOutput`](API-Object#signinoptionredirecturloutput)
-
 
 > Returns a single sign in option redirect URL based on association handle from login context
 > The associationHandle in the input will affect the single sign in option returned
@@ -1717,10 +1714,10 @@ Returns: [`SignInOptionRedirectURLOutput`](API-Object#signinoptionredirecturlout
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### signInOptionsRedirectURLs(input: [SignInOptionsRedirectURLsInput!](API-Object#signinoptionsredirecturlsinput))
+
+### signInOptionsRedirectURLs(input: [SignInOptionsRedirectURLsInput!](API-Object-Filter#signinoptionsredirecturlsinput))
 
 Returns: [`SignInOptionsRedirectURLsOutput`](API-Object#signinoptionsredirecturlsoutput)
-
 
 > Returns sign in options redirect URLs based on association handle from login context
 > The associationHandle in the input will only affect the 1P IMDb sign in option, all of the other 3P logins will be configured with their own association handles
@@ -1734,10 +1731,10 @@ Returns: [`SignInOptionsRedirectURLsOutput`](API-Object#signinoptionsredirecturl
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### similarNameTrackRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### similarNameTrackRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NameTrackRecommendationsConnection`](API-Object-Connection#nametrackrecommendationsconnection)
-
 
 > Names people that tend to track similar pages track
 > Throws UNAUTHENTICATED if logged out
@@ -1750,10 +1747,10 @@ Returns: [`NameTrackRecommendationsConnection`](API-Object-Connection#nametrackr
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### similarTitleTrackRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### similarTitleTrackRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrackrecommendationsconnection)
-
 
 > Titles people that tend to track similar pages track
 > Throws UNAUTHENTICATED if logged out
@@ -1766,10 +1763,10 @@ Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrac
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
+
 ### staticSchemaTest
 
 Returns: [`Test`](API-Object#test)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1778,10 +1775,10 @@ Returns: [`Test`](API-Object#test)
 > - Affected by headers: x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### streamingTitles(filter: [StreamingTitlesFilter](API-Object-Filter#streamingtitlesfilter))
 
 Returns: [`StreamingTitles`](API-Object#streamingtitles)
-
 
 > Gets the StreamingTitles for the providers applicable for this user/territory
 > Since this is a personalized selection it will always be a finite size (typically
@@ -1797,10 +1794,10 @@ Returns: [`StreamingTitles`](API-Object#streamingtitles)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
+
 ### stubQuery
 
 Returns: [`QueryStubs`](API-Object#querystubs)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1809,10 +1806,10 @@ Returns: [`QueryStubs`](API-Object#querystubs)
 > - Affected by headers: None
 > - Cache TTL: 300 seconds
 > - Slack Channel: #imdb-api-gateway-external
-### suggestionSearch(filter: [SuggestionSearchFilter](API-Object-Filter#suggestionsearchfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), options: [SuggestionSearchOptions](API-Object#suggestionsearchoptions), searchTerm: [String!](API-SCALAR#builtin-graphql-scalars), shouldShowOriginalTitles: [Boolean](API-SCALAR#builtin-graphql-scalars))
+
+### suggestionSearch(filter: [SuggestionSearchFilter](API-Object-Filter#suggestionsearchfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), options: [SuggestionSearchOptions](API-Object-Filter#suggestionsearchoptions), searchTerm: [String!](API-Scalar#builtin-graphql-scalars), shouldShowOriginalTitles: [Boolean](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`SuggestionSearchConnection`](API-Object-Connection#suggestionsearchconnection)
-
 
 > Top search suggestions
 > 
@@ -1826,10 +1823,10 @@ Returns: [`SuggestionSearchConnection`](API-Object-Connection#suggestionsearchco
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### symphonyPlacements(cached: [Boolean](API-SCALAR#builtin-graphql-scalars), input: [GetPlacementsInput!](API-Object#getplacementsinput))
+
+### symphonyPlacements(cached: [Boolean](API-Scalar#builtin-graphql-scalars), input: [GetPlacementsInput!](API-Object-Filter#getplacementsinput))
 
 Returns: [`SymphonyPlacement`](API-Object#symphonyplacement)
-
 
 > Retrieves a list of placements from Content Symphony.
 >   
@@ -1845,10 +1842,10 @@ Returns: [`SymphonyPlacement`](API-Object#symphonyplacement)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-detected-country, x-imdb-client-name, x-imdb-client-ip, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-foundation-web-platform-office-hours
+
 ### test
 
 Returns: [`Test`](API-Object#test)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1857,10 +1854,10 @@ Returns: [`Test`](API-Object#test)
 > - Affected by headers: x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testAuth
 
 Returns: [`TestAuth`](API-Object#testauth)
-
 
 > ---------------------
 > Graphlet Details:
@@ -1869,10 +1866,10 @@ Returns: [`TestAuth`](API-Object#testauth)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testAuthTimer
 
 Returns: [`TestAuthTimer`](API-Object#testauthtimer)
-
 
 > \@maxAuthAge=120
 > 
@@ -1883,10 +1880,10 @@ Returns: [`TestAuthTimer`](API-Object#testauthtimer)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testCombinedEntitlement
 
-Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 > True if granted entitlement
 > \@entitlement(PREMIUM_OR_NAME_OWNER)
@@ -1898,10 +1895,10 @@ Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-### testContextEntitlement(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
 
-Returns: [`[Boolean]`](API-SCALAR#builtin-graphql-scalars)
+### testContextEntitlement(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
+Returns: [`[Boolean]`](API-Scalar#builtin-graphql-scalars)
 
 > Each entry responds to input array, true if granted entitlement
 > \@entitlement(NAME_OWNER)
@@ -1913,10 +1910,10 @@ Returns: [`[Boolean]`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testEntitlement
 
-Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 > True if granted entitlement
 > \@entitlement(PRO_PREMIUM)
@@ -1928,10 +1925,10 @@ Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-### testEntitlementWithOptIn(id: [String!](API-SCALAR#builtin-graphql-scalars), useEntitlement: [Boolean](API-SCALAR#builtin-graphql-scalars))
 
-Returns: [`String`](API-SCALAR#builtin-graphql-scalars)
+### testEntitlementWithOptIn(id: [String!](API-Scalar#builtin-graphql-scalars), useEntitlement: [Boolean](API-Scalar#builtin-graphql-scalars))
 
+Returns: [`String`](API-Scalar#builtin-graphql-scalars)
 
 > Test field with useEntitlement defaulting to false (query author can opt in)
 > \@entitlement(PRO_PREMIUM)
@@ -1943,10 +1940,10 @@ Returns: [`String`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-### testEntitlementWithOptOut(id: [String!](API-SCALAR#builtin-graphql-scalars), useEntitlement: [Boolean](API-SCALAR#builtin-graphql-scalars))
 
-Returns: [`String`](API-SCALAR#builtin-graphql-scalars)
+### testEntitlementWithOptOut(id: [String!](API-Scalar#builtin-graphql-scalars), useEntitlement: [Boolean](API-Scalar#builtin-graphql-scalars))
 
+Returns: [`String`](API-Scalar#builtin-graphql-scalars)
 
 > Test field with useEntitlement defaulting to true (query author can opt out)
 > \@entitlement(PRO_PREMIUM)
@@ -1958,10 +1955,10 @@ Returns: [`String`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testEntitlements
 
 Returns: [`TestEntitlement`](API-Object#testentitlement)
-
 
 > All received entitlements.
 > \@entitlement(NAME_OWNER,PRO_ANY_TIER,PRO_PREMIUM,PREMIUM_OR_NAME_OWNER)
@@ -1973,10 +1970,10 @@ Returns: [`TestEntitlement`](API-Object#testentitlement)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testProAnyTierEntitlement
 
-Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 > True if granted entitlement
 > \@entitlement(PRO_ANY_TIER)
@@ -1988,10 +1985,10 @@ Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
+
 ### testProPremiumEntitlement
 
-Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 > True if granted entitlement
 > \@entitlement(PRO_PREMIUM)
@@ -2003,10 +2000,10 @@ Returns: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-ip, x-imdb-detected-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-### title(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### title(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Title`](API-Object#title)
-
 
 > ---------------------
 > Graphlet Details:
@@ -2015,10 +2012,10 @@ Returns: [`Title`](API-Object#title)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### titleChartRankings(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [TitleChartRankingsInput!](API-Object#titlechartrankingsinput))
+
+### titleChartRankings(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [TitleChartRankingsInput!](API-Object-Filter#titlechartrankingsinput))
 
 Returns: [`TitleChartRankingsConnection`](API-Object-Connection#titlechartrankingsconnection)
-
 
 > Retrieves data associated with a specifc ranking chart in ordered ranking
 > first: number of rankings to return for that chart
@@ -2032,10 +2029,10 @@ Returns: [`TitleChartRankingsConnection`](API-Object-Connection#titlechartrankin
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### titleGenreRecommendations
 
 Returns: [`TitleGenreRecommendation`](API-Object#titlegenrerecommendation)
-
 
 > Titles recommended based on title genre a customer has shown interest in. Only for logged in customers.
 > Max batch size is 30 items.
@@ -2050,10 +2047,10 @@ Returns: [`TitleGenreRecommendation`](API-Object#titlegenrerecommendation)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
+
 ### titleMetadata
 
 Returns: [`TitleMetadata`](API-Object#titlemetadata)
-
 
 > ---------------------
 > Graphlet Details:
@@ -2062,10 +2059,10 @@ Returns: [`TitleMetadata`](API-Object#titlemetadata)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### titleRecommendations(after: [String](API-SCALAR#builtin-graphql-scalars), filter: [TitleRecommendationsFilter](API-Object-Filter#titlerecommendationsfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), placementContext: [PlacementContext](API-Object#placementcontext))
+
+### titleRecommendations(after: [String](API-Scalar#builtin-graphql-scalars), filter: [TitleRecommendationsFilter](API-Object-Filter#titlerecommendationsfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), placementContext: [PlacementContext](API-Object-Filter#placementcontext))
 
 Returns: [`TitleRecommendationConnection`](API-Object-Connection#titlerecommendationconnection)
-
 
 > Titles recommended based on activity, either by user id when available, or session id otherwise.
 >   
@@ -2085,10 +2082,10 @@ Returns: [`TitleRecommendationConnection`](API-Object-Connection#titlerecommenda
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### titleWatchlistRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### titleWatchlistRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TitleWatchlistRecommendationConnection`](API-Object-Connection#titlewatchlistrecommendationconnection)
-
 
 > Returns personalized watchlist title recommendations for a logged in customer (x-imdb-customer-id header; the gateway determines this from the request).
 >   
@@ -2107,10 +2104,10 @@ Returns: [`TitleWatchlistRecommendationConnection`](API-Object-Connection#titlew
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### titles(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### titles(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Title]`](API-Object#title)
-
 
 > Output will be in the same order as input, including remapped (returned as
 > mapped id) and non-existent consts (returned with null fields)
@@ -2122,10 +2119,10 @@ Returns: [`[Title]`](API-Object#title)
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-### topGrossingReleases(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [TopGrossingReleasesFilter!](API-Object-Filter#topgrossingreleasesfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### topGrossingReleases(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [TopGrossingReleasesFilter!](API-Object-Filter#topgrossingreleasesfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TopGrossingReleasesConnection`](API-Object-Connection#topgrossingreleasesconnection)
-
 
 > Top grossing releases at the Box Office for the specified filter.
 > Currently there will be at most 10 releases.
@@ -2137,10 +2134,10 @@ Returns: [`TopGrossingReleasesConnection`](API-Object-Connection#topgrossingrele
 > - Affected by headers: x-imdb-client-name
 > - Cache TTL: 3600 seconds
 > - Slack Channel: #imdb-coverage-tech
-### topListsForItem(first: [Int!](API-SCALAR#builtin-graphql-scalars), itemId: [String!](API-SCALAR#builtin-graphql-scalars), topListType: [TopListType!](API-ENUM#toplisttype))
+
+### topListsForItem(first: [Int!](API-Scalar#builtin-graphql-scalars), itemId: [String!](API-Scalar#builtin-graphql-scalars), topListType: [TopListType!](API-ENUM#toplisttype))
 
 Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnection)
-
 
 > Returns a collection of top Lists
 > first can have a maximum value of <LIMIT>
@@ -2152,10 +2149,10 @@ Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### topMeterNames(after: [String](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### topMeterNames(after: [String](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`NameSearchConnection`](API-Object-Connection#namesearchconnection)
-
 
 > The most popular names, sorted by StarMeter.
 > Max page size supported is 250.
@@ -2167,10 +2164,10 @@ Returns: [`NameSearchConnection`](API-Object-Connection#namesearchconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### topMeterTitles(after: [String](API-SCALAR#builtin-graphql-scalars), filter: [TopMeterTitlesFilter](API-Object-Filter#topmetertitlesfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### topMeterTitles(after: [String](API-Scalar#builtin-graphql-scalars), filter: [TopMeterTitlesFilter](API-Object-Filter#topmetertitlesfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TitleSearchConnection`](API-Object-Connection#titlesearchconnection)
-
 
 > The most popular titles, sorted by MovieMeter.
 > Max page size supported is 250.
@@ -2182,10 +2179,10 @@ Returns: [`TitleSearchConnection`](API-Object-Connection#titlesearchconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### topPicksTitles(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### topPicksTitles(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TopPicksConnection`](API-Object-Connection#toppicksconnection)
-
 
 > Prefer titleRecommendations, which includes recommendation explanations
 > 
@@ -2196,11 +2193,11 @@ Returns: [`TopPicksConnection`](API-Object-Connection#toppicksconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### topTrendingNames(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object#toptrendinginput))
+
+### topTrendingNames(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object-Filter#toptrendinginput))
 
 Returns: [`TrendingNameConnection`](API-Object-Connection#trendingnameconnection)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2208,11 +2205,11 @@ Returns: [`TrendingNameConnection`](API-Object-Connection#trendingnameconnection
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### topTrendingSetsPredefined(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [TopTrendingSetsPredefinedInput!](API-Object#toptrendingsetspredefinedinput))
+
+### topTrendingSetsPredefined(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [TopTrendingSetsPredefinedInput!](API-Object-Filter#toptrendingsetspredefinedinput))
 
 Returns: [`TrendingTitleConnection`](API-Object-Connection#trendingtitleconnection)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2220,11 +2217,11 @@ Returns: [`TrendingTitleConnection`](API-Object-Connection#trendingtitleconnecti
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### topTrendingTitles(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object#toptrendinginput))
+
+### topTrendingTitles(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object-Filter#toptrendinginput))
 
 Returns: [`TrendingTitleConnection`](API-Object-Connection#trendingtitleconnection)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2232,11 +2229,11 @@ Returns: [`TrendingTitleConnection`](API-Object-Connection#trendingtitleconnecti
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### topTrendingVideos(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object#toptrendinginput))
+
+### topTrendingVideos(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [TopTrendingInput!](API-Object-Filter#toptrendinginput))
 
 Returns: [`TrendingVideoConnection`](API-Object-Connection#trendingvideoconnection)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2244,10 +2241,10 @@ Returns: [`TrendingVideoConnection`](API-Object-Connection#trendingvideoconnecti
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### trackedNames(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### trackedNames(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TrackedNamesConnection`](API-Object-Connection#trackednamesconnection)
-
 
 > The requesting user's tracked names
 > Throws UNAUTHENTICATED if logged out
@@ -2260,10 +2257,10 @@ Returns: [`TrackedNamesConnection`](API-Object-Connection#trackednamesconnection
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### trackedTitles(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars))
+
+### trackedTitles(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`TrackedTitlesConnection`](API-Object-Connection#trackedtitlesconnection)
-
 
 > The requesting user's tracked titles
 > Throws UNAUTHENTICATED if logged out
@@ -2276,11 +2273,11 @@ Returns: [`TrackedTitlesConnection`](API-Object-Connection#trackedtitlesconnecti
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
+
 ### trendingNamesCollectionOptions
 
 Returns: [`TrendingNameCollectionOptions`](API-Object#trendingnamecollectionoptions)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2288,11 +2285,11 @@ Returns: [`TrendingNameCollectionOptions`](API-Object#trendingnamecollectionopti
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-### trendingTitles(limit: [Int!](API-SCALAR#builtin-graphql-scalars), paginationToken: [String](API-SCALAR#builtin-graphql-scalars))
+
+### trendingTitles(limit: [Int!](API-Scalar#builtin-graphql-scalars), paginationToken: [String](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`PaginatedTitles`](API-Object#paginatedtitles)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2300,11 +2297,11 @@ Returns: [`PaginatedTitles`](API-Object#paginatedtitles)
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### trendingTitlesCollectionOptions
 
 Returns: [`TrendingTitleCollectionOptions`](API-Object#trendingtitlecollectionoptions)
 
-
 > ---------------------
 > Graphlet Details:
 > - Name: trending
@@ -2312,10 +2309,10 @@ Returns: [`TrendingTitleCollectionOptions`](API-Object#trendingtitlecollectionop
 > - Affected by headers: x-imdb-detected-country, x-imdb-user-country
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
+
 ### unreadNotificationCount
 
-Returns: [`Int`](API-SCALAR#builtin-graphql-scalars)
-
+Returns: [`Int`](API-Scalar#builtin-graphql-scalars)
 
 > Query to return the unread notification count for the customer. 0 means no unread notification.
 > 
@@ -2331,10 +2328,10 @@ Returns: [`Int`](API-SCALAR#builtin-graphql-scalars)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language, x-imdb-client-name, x-imdb-client-ip, user-agent
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### unreleasedTitleTrackRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object#trackrecommendationsinput))
+
+### unreleasedTitleTrackRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars), input: [TrackRecommendationsInput!](API-Object-Filter#trackrecommendationsinput))
 
 Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrackrecommendationsconnection)
-
 
 > Unreleased titles people in a particular profession tend to track
 > Throws UNAUTHENTICATED if logged out
@@ -2347,10 +2344,10 @@ Returns: [`TitleTrackRecommendationsConnection`](API-Object-Connection#titletrac
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
+
 ### user
 
 Returns: [`User`](API-Object#user)
-
 
 > Field exposing information for requestingUserId. Does not expose any param
 > Includes private information for signed in user
@@ -2363,10 +2360,10 @@ Returns: [`User`](API-Object#user)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### userBadges(first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [UserBadgesInput!](API-Object#userbadgesinput))
+
+### userBadges(first: [Int!](API-Scalar#builtin-graphql-scalars), input: [UserBadgesInput!](API-Object-Filter#userbadgesinput))
 
 Returns: [`BadgeConnection`](API-Object-Connection#badgeconnection)
-
 
 > Get all earned badges, for either the authenticated user or for the optionally given userid
 > Ordering handled by service ranking.
@@ -2383,10 +2380,10 @@ Returns: [`BadgeConnection`](API-Object-Connection#badgeconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pwr-public
-### userConsent(input: [UserConsentInput!](API-Object#userconsentinput))
+
+### userConsent(input: [UserConsentInput!](API-Object-Filter#userconsentinput))
 
 Returns: [`UserConsentOutput`](API-Object#userconsentoutput)
-
 
 > Fetch whether the current user is opted in or out of a consent.
 > 
@@ -2397,10 +2394,10 @@ Returns: [`UserConsentOutput`](API-Object#userconsentoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-detected-country-region, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### userLinkedAuthProviderStatuses(input: [UserLinkedAuthProviderStatusesInput](API-Object#userlinkedauthproviderstatusesinput))
+
+### userLinkedAuthProviderStatuses(input: [UserLinkedAuthProviderStatusesInput](API-Object-Filter#userlinkedauthproviderstatusesinput))
 
 Returns: [`UserLinkedAuthProviderStatusesOutput`](API-Object#userlinkedauthproviderstatusesoutput)
-
 
 > \@maxAuthAge=900
 > Returns status and linking information for all auth providers for the current user.
@@ -2414,10 +2411,10 @@ Returns: [`UserLinkedAuthProviderStatusesOutput`](API-Object#userlinkedauthprovi
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-### userListSearch(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [ListSearchFilter](API-Object-Filter#listsearchfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars), listOwnerUserId: [ID](API-SCALAR#builtin-graphql-scalars), sort: [ListSearchSort](API-Object-Sort#listsearchsort))
+
+### userListSearch(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [ListSearchFilter](API-Object-Filter#listsearchfilter), first: [Int!](API-Scalar#builtin-graphql-scalars), listOwnerUserId: [ID](API-Scalar#builtin-graphql-scalars), sort: [ListSearchSort](API-Object-Filter#listsearchsort))
 
 Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnection)
-
 
 > Returns a filtered and sorted list of lists for a user
 > 
@@ -2446,10 +2443,10 @@ Returns: [`ListCollectionConnection`](API-Object-Connection#listcollectionconnec
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-country, x-imdb-user-language, x-imdb-normalized-languages
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-disco
-### userProfile(input: [UserProfileInput](API-Object#userprofileinput))
+
+### userProfile(input: [UserProfileInput](API-Object-Filter#userprofileinput))
 
 Returns: [`UserProfile`](API-Object#userprofile)
-
 
 > Returns a user's profile.
 > 
@@ -2469,10 +2466,10 @@ Returns: [`UserProfile`](API-Object#userprofile)
 > - Affected by headers: x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### userRatings(after: [String](API-SCALAR#builtin-graphql-scalars), constraints: [RatingsConstraints](API-Object#ratingsconstraints), first: [Int!](API-SCALAR#builtin-graphql-scalars), sort: [RatingsSort](API-Object-Sort#ratingssort), userId: [ID](API-SCALAR#builtin-graphql-scalars))
+
+### userRatings(after: [String](API-Scalar#builtin-graphql-scalars), constraints: [RatingsConstraints](API-Object-Filter#ratingsconstraints), first: [Int!](API-Scalar#builtin-graphql-scalars), sort: [RatingsSort](API-Object-Filter#ratingssort), userId: [ID](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`RatingsConnection`](API-Object-Connection#ratingsconnection)
-
 
 > Find a user's title ratings based on a variety of constraints
 > 
@@ -2483,10 +2480,10 @@ Returns: [`RatingsConnection`](API-Object-Connection#ratingsconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### userReviews(after: [String](API-SCALAR#builtin-graphql-scalars), first: [Int](API-SCALAR#builtin-graphql-scalars), input: [UserReviewsInput](API-Object#userreviewsinput))
+
+### userReviews(after: [String](API-Scalar#builtin-graphql-scalars), first: [Int](API-Scalar#builtin-graphql-scalars), input: [UserReviewsInput](API-Object-Filter#userreviewsinput))
 
 Returns: [`ReviewsConnection`](API-Object-Connection#reviewsconnection)
-
 
 > Find a user's title reviews based on a variety of constraints
 > 
@@ -2497,10 +2494,10 @@ Returns: [`ReviewsConnection`](API-Object-Connection#reviewsconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### userVotedPolls(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), userId: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### userVotedPolls(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), userId: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`PollsConnection`](API-Object-Connection#pollsconnection)
-
 
 > Returns the list of polls a customer has voted on, from latest to earliest.
 > 
@@ -2511,10 +2508,10 @@ Returns: [`PollsConnection`](API-Object-Connection#pollsconnection)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### userWatchedTitles(after: [ID](API-SCALAR#builtin-graphql-scalars), first: [Int!](API-SCALAR#builtin-graphql-scalars), input: [UserWatchedTitlesInput](API-Object#userwatchedtitlesinput))
+
+### userWatchedTitles(after: [ID](API-Scalar#builtin-graphql-scalars), first: [Int!](API-Scalar#builtin-graphql-scalars), input: [UserWatchedTitlesInput](API-Object-Filter#userwatchedtitlesinput))
 
 Returns: [`WatchedTitlesConnection`](API-Object-Connection#watchedtitlesconnection)
-
 
 > Returns all the titles this customer has watched. first would have a maximum 
 > value of 1000. CustomerId will be taken from x-imdb-customer-id header.
@@ -2527,10 +2524,10 @@ Returns: [`WatchedTitlesConnection`](API-Object-Connection#watchedtitlesconnecti
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### vanityUrl(urlPath: [String](API-SCALAR#builtin-graphql-scalars))
+
+### vanityUrl(urlPath: [String](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`VanityUrl`](API-Object#vanityurl)
-
 
 > Information about a vanity URL
 > 
@@ -2541,10 +2538,10 @@ Returns: [`VanityUrl`](API-Object#vanityurl)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-brand-networking
-### video(id: [ID!](API-SCALAR#builtin-graphql-scalars))
+
+### video(id: [ID!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`Video`](API-Object#video)
-
 
 > Retrieves a Video by its Id
 > 
@@ -2555,10 +2552,10 @@ Returns: [`Video`](API-Object#video)
 > - Affected by headers: x-imdb-detected-country, x-imdb-adsystem-overrides, x-imdb-user-language, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### videoAdFeedbackUrl(input: [VideoAdFeedbackUrlInput!](API-Object#videoadfeedbackurlinput))
+
+### videoAdFeedbackUrl(input: [VideoAdFeedbackUrlInput!](API-Object-Filter#videoadfeedbackurlinput))
 
 Returns: [`URL`](API-Scalar#url)
-
 
 > This query is used to fetch an ad feedback URL for a given video ad
 > 
@@ -2569,10 +2566,10 @@ Returns: [`URL`](API-Scalar#url)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### videoAdFeedbackUrlV2(input: [VideoAdFeedbackUrlInput!](API-Object#videoadfeedbackurlinput))
+
+### videoAdFeedbackUrlV2(input: [VideoAdFeedbackUrlInput!](API-Object-Filter#videoadfeedbackurlinput))
 
 Returns: [`URL`](API-Scalar#url)
-
 
 > This query is used to fetch an ad feedback URL for a given video ad
 > 
@@ -2583,10 +2580,10 @@ Returns: [`URL`](API-Scalar#url)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### videoRecommendations(after: [ID](API-SCALAR#builtin-graphql-scalars), context: [VideoRecommendationsContext!](API-Object#videorecommendationscontext), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### videoRecommendations(after: [ID](API-Scalar#builtin-graphql-scalars), context: [VideoRecommendationsContext!](API-Object-Filter#videorecommendationscontext), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`VideoRecommendationsConnection`](API-Object-Connection#videorecommendationsconnection)
-
 
 > Returns video items, with ad display indicators intermixed
 > This query considers customer and session states
@@ -2602,10 +2599,10 @@ Returns: [`VideoRecommendationsConnection`](API-Object-Connection#videorecommend
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 0 seconds
 > - Slack Channel: #imdb-pwr-public
-### videos(ids: [\[ID!\]!](API-SCALAR#builtin-graphql-scalars))
+
+### videos(ids: [\[ID!\]!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`[Video]`](API-Object#video)
-
 
 > Retrieves Videos for all given video Ids. Maximum batch size is 100 videos
 > 
@@ -2616,10 +2613,10 @@ Returns: [`[Video]`](API-Object#video)
 > - Affected by headers: x-imdb-detected-country, x-imdb-adsystem-overrides, x-imdb-user-language, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-### watchProviders(after: [ID](API-SCALAR#builtin-graphql-scalars), filter: [WatchProvidersQueryFilter](API-Object-Filter#watchprovidersqueryfilter), first: [Int!](API-SCALAR#builtin-graphql-scalars))
+
+### watchProviders(after: [ID](API-Scalar#builtin-graphql-scalars), filter: [WatchProvidersQueryFilter](API-Object-Filter#watchprovidersqueryfilter), first: [Int!](API-Scalar#builtin-graphql-scalars))
 
 Returns: [`WatchProviderConnection`](API-Object-Connection#watchproviderconnection)
-
 
 > Paginated list of all available watch providers in the requester's location, sorted alphabetically.
 > Maximum page size supported is 250.
@@ -2631,10 +2628,10 @@ Returns: [`WatchProviderConnection`](API-Object-Connection#watchproviderconnecti
 > - Affected by headers: x-imdb-client-name, x-imdb-client-version, x-imdb-detected-country, x-imdb-detected-time-zone, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-### webAds(input: [WebAdsInput!](API-Object#webadsinput))
+
+### webAds(input: [WebAdsInput!](API-Object-Filter#webadsinput))
 
 Returns: [`WebAdsOutput`](API-Object#webadsoutput)
-
 
 > Query used to fetch display ads for a specific web page.
 > Returns ad slots and their creative info for the requested slots.
@@ -2648,10 +2645,10 @@ Returns: [`WebAdsOutput`](API-Object#webadsoutput)
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-### webAdsConfig(input: [WebAdsInput!](API-Object#webadsinput))
+
+### webAdsConfig(input: [WebAdsInput!](API-Object-Filter#webadsinput))
 
 Returns: [`WebAdsConfigOutput`](API-Object#webadsconfigoutput)
-
 
 > Get configuration information for web ads on a specific page.
 > Throws SERVICE_UNAVAILABLE_ERROR if unable to render ad creative markup template.

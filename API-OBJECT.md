@@ -2,6 +2,7 @@
 These may have fields, arguments, or a collection of other types. If they have `possible types` they require the fragment notation to select non-overlapping fields. If field names overlap and the types are different, you must specify an alias to select both.
 
 ## AccountDataDialogOutput
+
 ### Fields
 - prompt: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Provides prompt text for either a data access REQUEST or CONFIRM
@@ -15,6 +16,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AccountDataDialogRedirectionPrompt
+
 ### Fields
 - action: [`RedirectLink!`](API-Object#redirectlink)
 > Link to the Amazon page.
@@ -25,40 +27,45 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ActionLink
+
 > Generic type for an action link which has a url and optionally associated label (localized text)
+
 ### Fields
 - label: [`CallToActionText`](API-Object#calltoactiontext)
 > Optional label (localized text) to associate with URL.
 > The label could be used with a button, text link, or other UI component.
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The URL for the action link
 
 [Return to Top](#objects)
 
 
 ## AdCreativeInfo
+
 ### Fields
-- hasAutoplay: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- hasAutoplay: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag used to communicate if the ad creative contains a video to be autoplayed by the client.
-- isEligibleFor3pAd: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isEligibleFor3pAd: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag that determines if the app slot is eligible to render 3p ad.
-- isPremium: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPremium: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag used to communicate if the ad returned is premium.
-- shouldFitToWidth: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- shouldFitToWidth: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag used to indicate if the client should fit the ad creative to the width of the screen.
 - size: [`CreativeSize!`](API-Object#creativesize)
 > Metadata including height and width of the returned creative
-- slotMarkup: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- slotMarkup: [`String!`](API-Scalar#builtin-graphql-scalars)
 > HTML markup for the slot containing the ad creative
 
 [Return to Top](#objects)
 
 
 ## AdLayoutConfiguration
+
 > An entry to the ad layout slot configuration map containing an ad layout type and a list of supported slots
 > and their configurations.
+
 ### Fields
-- adLayoutType: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- adLayoutType: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The ad layout type represented as a string.
 - adSlotConfigs: [`[AdSlotConfiguration!]!`](API-Object#adslotconfiguration)
 > A list of AdSlotConfigurations.
@@ -66,22 +73,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## AdProductType
+
 > Attributes of an ad product
+
 ### Fields
-- grade: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- grade: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Enumeration of the relative specialness of this AdProductType.
 > Values include "standard" and "premium".
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Name of the ad product. Human readable, but not intended for display.
 > Values include "premium-page".
-- symbol: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- symbol: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A 3-character symbol for this ad product.
 > Values include "prm".
 
@@ -89,25 +92,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AdSlot
+
 ### Fields
 - adFeedbackUrl: [`URL`](API-Scalar#url)
 > Ad feedback URL to be linked in the sponsored label of the ad
 - creativeInfo: [`AdCreativeInfo!`](API-Object#adcreativeinfo)
 > The creative metadata and slotsMarkup returned for the given ad slot
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the ad slot
 
 [Return to Top](#objects)
 
 
 ## AdSlotConfiguration
+
 > The configuration for an ad slot.
+
 ### Fields
 - apsConfig: [`ApsConfiguration`](API-Object#apsconfiguration)
 > The APS configuration for the ad slot in this AdSlotConfiguration. The config
 > contain information for each supported APS placement for the slot.
 > When this field is missing, the client will not make any 3p ad requests for this slot.
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The IMDb slot name (e.g. inline20).
 - size: [`CreativeSize!`](API-Object#creativesize)
 > The width and height of the slot.
@@ -115,18 +121,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## AdditionalCreditItem
+
 > This is an unverified Resume credit, which Pro customers can create for display on
 >   their pro name page. These credits are not vetted and are accepted as is.
+
 ### Fields
 - category: [`LocalizedString!`](API-Object#localizedstring)
 > The name of the category of the credit.
 - details: [`LocalizedString!`](API-Object#localizedstring)
 > The name of the company or director that made the project.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the additional credit object.
 - job: [`LocalizedString!`](API-Object#localizedstring)
 > The role or position the individual had on the project.
@@ -137,10 +142,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AdditionalResumeInfo
+
 ### Fields
 - details: [`LocalizedString`](API-Object#localizedstring)
 > The details for an additional resume info section.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the additional resume info object.
 - title: [`LocalizedString`](API-Object#localizedstring)
 > The title for the additional resume info section.
@@ -148,23 +154,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## AdvancedNameSearchResult
+
 ### Fields
 - name: [`Name!`](API-Object#name)
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## AdvancedTitleSearchResult
+
 ### Fields
 - title: [`Title!`](API-Object#title)
 
@@ -172,31 +171,35 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AgeDetails
+
 ### Fields
 - displayableProperty: [`DisplayableNameAgeDetailsProperty!`](API-Object#displayablenameagedetailsproperty)
 > Age displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Age display text
-- value: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number which represents person's age
 
 [Return to Top](#objects)
 
 
 ## AgePlayingRange
+
 ### Fields
-- from: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- to: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- from: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- to: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Agency
+
 > An agency that represents a name
+
 ### Fields
 - agents: [`[Agent]`](API-Object#agent)
 > The employees at this company who specifically represent a person.
@@ -209,13 +212,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Agent
+
 > An employee of a company who represents a name in some capacity
+
 ### Fields
 - branch: [`CompanyBranch`](API-Object#companybranch)
 - company: [`Company!`](API-Object#company)
 - employeeContact: [`CompanyContactDetails`](API-Object#companycontactdetails)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- isPrimaryAgent: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- isPrimaryAgent: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether or not this person is the primary representative.
 > 
 > Each representation type and company combination can have one point of contact
@@ -234,10 +239,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AggregateRatingsBreakdown
+
 ### Fields
 - histogram: [`Histogram`](API-Object#histogram)
 > Default value for demographicFilter
-- isCollapsed: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isCollapsed: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether the aggregate rating breakdown info display should be hidden by default
 - ratingsSummaryByCountry: [`[RatingsSummaryByCountry]`](API-Object#ratingssummarybycountry)
 > Country is set by detection during registration or the user, the latter taking precedence.
@@ -250,7 +256,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Aka
+
 > Aka details
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 > Other attributes about this aka
@@ -260,18 +268,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Aka as displayable property
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
 > The language of this title text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The alternative title text
 
 [Return to Top](#objects)
 
 
 ## AlexaQuestion
+
 > An Alexa question.
+
 ### Fields
 - answer: [`Markdown!`](API-Object#markdown)
 > The answer
-- attributeId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- attributeId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An id representing the attribute that the question/answer concerns (e.g.
 > 'height'). Unique within a group of questions for an entity
 - question: [`Markdown!`](API-Object#markdown)
@@ -281,7 +291,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AlternateVersion
+
 > Alternate version details
+
 ### Fields
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > Alternate version as displayable article
@@ -292,6 +304,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AmazonMusicProduct
+
 ### Fields
 - amazonId: [`AmazonStandardId!`](API-Object#amazonstandardid)
 > The Amazon Standard Identification Number for the product
@@ -308,6 +321,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AmazonMusicProductArtist
+
 ### Fields
 - artistName: [`AmazonMusicProductArtistName!`](API-Object#amazonmusicproductartistname)
 > The name of the artist
@@ -316,54 +330,59 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AmazonMusicProductArtistName
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The text for format
 
 [Return to Top](#objects)
 
 
 ## AmazonMusicProductFormat
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The text for format
 
 [Return to Top](#objects)
 
 
 ## AmazonMusicProductTitle
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The product title
 
 [Return to Top](#objects)
 
 
 ## AmazonStandardId
+
 ### Fields
-- asin: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- asin: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Amazon Standard Identification Number
-- obfuscatedMarketplaceId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- obfuscatedMarketplaceId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Amazon marketplace identifier
-- region: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- region: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Region of the external identifier e.g. US
 
 [Return to Top](#objects)
 
 
 ## AnswerItem
+
 ### Possible Types
 - [`Image`](API-Object#image)
 - [`Name`](API-Object#name)
@@ -373,11 +392,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AppAdsInfoOutput
+
 > Contains the eligibility status for apps to serve 3p ads and configuration map for slots on each mobile app page.
+
 ### Fields
 - adLayoutSlotConfig: [`[AdLayoutConfiguration!]!`](API-Object#adlayoutconfiguration)
 > A map using ad layout types as keys containing a list of slots and their information as values.
-- thirdPartyAdsEligibility: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- thirdPartyAdsEligibility: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Represents whether the app is currently eligible to request and serve 3p ads
 > based on user's geo and the enablement status of the feature.
 > A value of true indicates the apps can request 3p ads and a value of false indicates they should not.
@@ -386,7 +407,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ApsConfiguration
+
 > The configuration of APS placements for an individual IMDb ad slot.
+
 ### Fields
 - apsSlot: [`ApsSlot!`](API-Object#apsslot)
 > The APS slot object for the given IMDb ad slot.
@@ -398,33 +421,39 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ApsSlot
+
 > The APS slot level information needed for 3p ad requests.
+
 ### Fields
-- apsSlotId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- apsSlotId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The slot id generated by APS for the given ad slot.
-- apsSlotName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- apsSlotName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The slot name associated with the slot id in APS for the given ad slot (e.g. app-title-inline20).
 
 [Return to Top](#objects)
 
 
 ## ApsSlotParam
+
 > Key-value pair for APS slot parameters.
 > (e.g. { key: "ggProduct", value: "inScreen" } used for APS adhesion ads)
+
 ### Fields
-- key: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- key: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The key of the parameter
-- value: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The value of the parameter
 
 [Return to Top](#objects)
 
 
 ## AspectRatio
+
 > An aspect ratio, along with any attributes. For example, the aspect ratio for the IMAX and IMAX3D versions might be
 > 2.35:1.
+
 ### Fields
-- aspectRatio: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- aspectRatio: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Aspect ratio
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
@@ -434,18 +463,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AspectRatios
+
 > Aspect ratios for this title.
+
 ### Fields
 - items: [`[AspectRatio!]!`](API-Object#aspectratio)
 > The list of aspect ratio items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of aspect ratio items
 
 [Return to Top](#objects)
 
 
 ## AuthProviderDeprecationMessage
+
 ### Fields
 - message: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Deprecation reason message with a user's obfuscated email address.
@@ -456,6 +488,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AuthProviderDeprecationUrl
+
 ### Fields
 - label: [`AuthProviderDeprecationUrlLabel!`](API-Object#authproviderdeprecationurllabel)
 > The url label to create a hyperlink.
@@ -466,15 +499,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AuthProviderDeprecationUrlLabel
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## AuthProviderStatus
+
 ### Fields
 - provider: [`AuthProviderType!`](API-ENUM#authprovidertype)
 > The auth provider type
@@ -486,13 +521,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardCategory
+
 ### Fields
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## AwardCompany
+
 ### Fields
 - company: [`Company!`](API-Object#company)
 > The associated company
@@ -505,23 +542,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardDetails
+
 ### Fields
 - awardNominationCategories: [`AwardNominationsWithCategoryConnection`](API-Object-Connection#awardnominationswithcategoryconnection)
 > Nominations for an award grouped by its category
 - eventEdition: [`EventEdition!`](API-Object#eventedition)
 > Edition of this event (e.g. The Golden Globes 2013) for which this award nomination occurred.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Award Id
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Award name
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## AwardName
+
 ### Fields
 - displayableProperty: [`DisplayableAwardedEntity!`](API-Object#displayableawardedentity)
 > The award name displayable property, e.g. '\[link=nm0745074\] (unit production manager) (plaque)'
@@ -534,6 +570,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardNomination
+
 ### Fields
 - award: [`AwardDetails!`](API-Object#awarddetails)
 > Details about the award, such as the name and year
@@ -543,23 +580,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The category in which the award was given. Example: Best Motion Picture of the Year.
 - forEpisodes: [`[Title]`](API-Object#title)
 > Optional specific episode(s) for which the nomination is associated with
-- forSongTitles: [`[String]`](API-SCALAR#builtin-graphql-scalars)
+- forSongTitles: [`[String]`](API-Scalar#builtin-graphql-scalars)
 > Optional song title(s) for which the nomination is associated with
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Award Nomination ID
-- isWinner: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isWinner: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Did the title/name win this award
 - notes: [`Markdown`](API-Object#markdown)
 > Additional notes associated with the award.
 - winAnnouncementDate: [`DisplayableDate`](API-Object#displayabledate)
 > Optional date and time when the award win was officially announced.
-- winningRank: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- winningRank: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The ranking of this nomination, when applicable.
 
 [Return to Top](#objects)
 
 
 ## AwardNominationsWithCategory
+
 ### Fields
 - awardNominations: [`AwardNominationConnection`](API-Object-Connection#awardnominationconnection)
 > Nominations belong to the category
@@ -572,6 +610,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardTitle
+
 ### Fields
 - displayableProperty: [`DisplayableAwardedEntity!`](API-Object#displayableawardedentity)
 > The award title displayable property, e.g. '\[link=tt3513498\] (as Queen Watevra Wa'Nabi)'
@@ -584,6 +623,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardedCompanies
+
 ### Fields
 - awardCompanies: [`[AwardCompany]`](API-Object#awardcompany)
 > The company/companies that this nomination is primarily form, multiple companies may share
@@ -593,6 +633,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardedEntities
+
 ### Possible Types
 - [`AwardedNames`](API-Object#awardednames)
 - [`AwardedTitles`](API-Object#awardedtitles)
@@ -601,6 +642,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardedNames
+
 ### Fields
 - awardNames: [`[AwardName!]!`](API-Object#awardname)
 > The name(s) that this nomination is primarily for. There is typically one name, but multiple names may share
@@ -614,6 +656,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardedTitles
+
 ### Fields
 - awardTitles: [`[AwardTitle!]!`](API-Object#awardtitle)
 > The title(s) that this nomination is primarily for. There is typically one title, but multiple titles may share
@@ -627,16 +670,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## AwardsEvent
+
 ### Fields
 - editions: [`EventEditionConnection`](API-Object-Connection#eventeditionconnection)
 > A list of all the event's editions sorted by year, followed by
 > instanceWithinYear, with the most recent first (e.g. 2023, 2022 edition 2,
 > 2022 edition 1, ...)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Event ID
 - location: [`DisplayableLocation`](API-Object#displayablelocation)
 > The location of the event
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Event name
 - trivia: [`[Markdown]`](API-Object#markdown)
 > List of trivia items related to the event with potential markdown links for movies/people
@@ -647,11 +691,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Badge
+
 > Badge represents an achievement that can be earned by customers
+
 ### Fields
 - description: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Localized description of the badge and awarding criteria
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the badge
 - image: [`MediaServiceImage!`](API-Object#mediaserviceimage)
 > Image data associated with the badge.
@@ -669,8 +715,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## BadgeGuideEntry
+
 > BadgeGuideEntry is a help page description for directions on how to achieve one or many badges.
 > e.g. All Oscars badge awarding criteria is represented as the Oscars BadgeGuideEntry
+
 ### Fields
 - description: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Localized description of the entry and awarding criteria
@@ -690,57 +738,63 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Banner
+
 ### Fields
-- attributionUrl: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- attributionUrl: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Link provided by the image source, if required by the license
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Original height of the banner image resource, in pixels
-- imageUrl: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- imageUrl: [`String!`](API-Scalar#builtin-graphql-scalars)
 > DEPRECATED: recommend using `url` instead - URL for the image resource
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > URL for the image resource
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Original width of the banner image resource, in pixels
 
 [Return to Top](#objects)
 
 
 ## BirthName
+
 ### Fields
 - displayableProperty: [`DisplayableBirthNameProperty!`](API-Object#displayablebirthnameproperty)
 > The birthName as a displayable property
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The birthName as raw data
 
 [Return to Top](#objects)
 
 
 ## BlogLink
+
 ### Fields
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## BoxOfficeAreaType
+
 > Displayable BoxOfficeArea type.
 > See sections 'Area Rollups and Special Areas' and 'Individual Areas' at
 > https://developer.imdb.com/documentation/bulk-data-documentation/data-dictionary/box-office.
+
 ### Fields
-- code: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- code: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A non-localized field representing the BoxOfficeAreaType code, e.g. 'XDOM'.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An Opaque unique Identifier for the BoxOfficeAreaType.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable BoxOfficeAreaType, e.g. 'Domestic'.
 
 [Return to Top](#objects)
 
 
 ## BoxOfficeGross
+
 ### Fields
 - total: [`Money!`](API-Object#money)
 
@@ -748,21 +802,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## BoxOfficeRelease
+
 > BoxOfficeRelease: a program of content designed to be consumed in a single
 > session that is exhibited in a specific Box Office Area in a continuous period of time.
 > Most releases consist of a single film shown during a limited run in a cinema, but other cases refer to more than one title.
 > For example a double-bill (two full-length movies shown back-to-back with a single ticket)
 > or the "Oscar Shorts" program (theatrically exhibited collection of multiple films back to back with a single ticket).
+
 ### Fields
 - titles: [`[Title!]!`](API-Object#title)
 > Titles in the release
-- weeksRunning: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- weeksRunning: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Number of weeks this release has been running
 
 [Return to Top](#objects)
 
 
 ## BoxOfficeWeekendChart
+
 ### Fields
 - entries: [`[ChartEntry!]!`](API-Object#chartentry)
 - weekendEndDate: [`Date!`](API-Scalar#date)
@@ -772,6 +829,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CallToAction
+
 ### Fields
 - landingPagePro: [`LinkCallToAction`](API-Object#linkcalltoaction)
 - nameBanner: [`MarkdownSlotCallToAction`](API-Object#markdownslotcalltoaction)
@@ -786,42 +844,45 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CallToActionImage
+
 > Generic type for an image resource which has height, url, width, and optional caption for accessibility
+
 ### Fields
 - caption: [`LocalizedMarkdown`](API-Object#localizedmarkdown)
 > Image caption text
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Original height of the image resource, in pixels
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > URL for the image resource
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Original width of the image resource, in pixels
 
 [Return to Top](#objects)
 
 
 ## CallToActionText
+
 > Generic type for a localized text which has an ID or token, associated display text, and the language of the display text
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The text ID or token
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language for the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized display text
 
 [Return to Top](#objects)
 
 
 ## Camera
+
 > A camera (or lens), along with any attributes. For example, a wide angle lens used for outdoor shots.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
-- camera: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- camera: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Camera
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Camera as displayable property
@@ -830,26 +891,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Cameras
+
 > Cameras for this title.
+
 ### Fields
 - items: [`[Camera!]!`](API-Object#camera)
 > The list of camera items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of camera items
 
 [Return to Top](#objects)
 
 
 ## CanRate
+
 ### Fields
-- isRatable: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isRatable: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Cast
+
 > Cast details
+
 ### Fields
 - attributes: [`[CreditAttribute]`](API-Object#creditattribute)
 - category: [`CreditCategory!`](API-Object#creditcategory)
@@ -857,7 +923,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Characters (e.g. 'Neo')
 - episodeCredits: [`EpisodeCastConnection`](API-Object-Connection#episodecastconnection)
 - name: [`Name!`](API-Object#name)
-- position: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- position: [`Int`](API-Scalar#builtin-graphql-scalars)
 > A cast credit may have an optional position attribute indicating the order of
 > appearance within the title’s ending credits. This position can be null for
 > some or all of the title’s credits. By default (see CreditConnection.orderBy),
@@ -870,6 +936,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CategorizedWatchOptions
+
 ### Fields
 - categoryName: [`LocalizedString!`](API-Object#localizedstring)
 > Localized categoryName of the watch option category.
@@ -881,6 +948,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CategorizedWatchOptionsList
+
 ### Fields
 - categorizedWatchOptionsList: [`[CategorizedWatchOptions!]!`](API-Object#categorizedwatchoptions)
 
@@ -888,24 +956,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Certificate
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 > Additional descriptive attributes about the rating
 - country: [`DisplayableCountry!`](API-Object#displayablecountry)
-- id: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- rating: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- ratingReason: [`String`](API-SCALAR#builtin-graphql-scalars)
+- id: [`String!`](API-Scalar#builtin-graphql-scalars)
+- rating: [`String!`](API-Scalar#builtin-graphql-scalars)
+- ratingReason: [`String`](API-Scalar#builtin-graphql-scalars)
 - ratingsBody: [`RatingsBody`](API-Object#ratingsbody)
-- ratingsBodyCertificateId: [`String`](API-SCALAR#builtin-graphql-scalars)
+- ratingsBodyCertificateId: [`String`](API-Scalar#builtin-graphql-scalars)
 > The certificate id assigned by the ratings body
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## ChangeLoginSecurityRedirectURLOutput
+
 ### Fields
 - redirectURL: [`URL!`](API-Scalar#url)
 > Redirect URL for user login & security page or user instructions to access their login & security settings
@@ -914,17 +981,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Character
+
 > Character details.
+
 ### Fields
-- id: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID`](API-Scalar#builtin-graphql-scalars)
 > Opaque ID, suitable for caching this concept.
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ChartEntry
+
 ### Fields
 - title: [`Title!`](API-Object#title)
 - weekendGross: [`BoxOfficeGross!`](API-Object#boxofficegross)
@@ -932,14 +1002,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## CheckboxFieldConstraints
+
 > Defines standard form constraints for a checkbox type of input.
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies whether selecting the checkbox is required, i.e.:
@@ -952,8 +1018,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Cinema
+
 > Cinema type
 > Extends external type.
+
 ### Fields
 - accessibility: [`CinemaAccessibility`](API-Object#cinemaaccessibility)
 > Accessibility information for the cinema.
@@ -989,7 +1057,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: list
@@ -1022,7 +1090,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CinemaAccessibility
+
 > Accessibility information for a cinema.
+
 ### Fields
 - audioAccessibility: [`CinemaAudioAccessibility`](API-Object#cinemaaudioaccessibility)
 > Indicates if the cinema provides hearing devices.
@@ -1033,18 +1103,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CinemaAudioAccessibility
+
 > Audio accessibility information for a cinema.
+
 ### Fields
-- hasHearingDevices: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- hasHearingDevices: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Indicates if the cinema provides hearing devices.
 
 [Return to Top](#objects)
 
 
 ## CinemaContactDetails
+
 > Contact details for a cinema.
+
 ### Fields
-- phoneNumber: [`String`](API-SCALAR#builtin-graphql-scalars)
+- phoneNumber: [`String`](API-Scalar#builtin-graphql-scalars)
 > Phone number for the cinema.
 > A null `phoneNumber` value indicates that there is no phoneNumber available.
 
@@ -1052,41 +1126,48 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CinemaLocation
+
 > Location data of a cinema.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this cinema location.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the cinema location display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Displayable text for this cinema location.
 
 [Return to Top](#objects)
 
 
 ## CinemaName
+
 > The name of a cinema.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this cinema name.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the cinema name display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Text indicating the name of this cinema.
 
 [Return to Top](#objects)
 
 
 ## CinemaWheelchairAccessibility
+
 > Wheelchair accessibility information for a cinema.
+
 ### Fields
-- hasWheelchairAccess: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- hasWheelchairAccess: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Indicates if the cinema has wheelchair access.
 
 [Return to Top](#objects)
 
 
 ## ClaimedName
+
 ### Fields
 - name: [`Name`](API-Object#name)
 > The requesting customer's claimed name
@@ -1097,48 +1178,55 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Coloration
+
 > A coloration, along with any attributes. For example, we could have a color picture that used technicolor, with black
 > and white flashback scenes.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
-- conceptId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- conceptId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > An ID for this coloration, suitable for use in URLs. For example, `black_and_white` or `color`.
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Coloration as displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## Colorations
+
 > Colorations for this title.
+
 ### Fields
 - items: [`[Coloration!]!`](API-Object#coloration)
 > The list of coloration items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of coloration items
 
 [Return to Top](#objects)
 
 
 ## CommonLocalizedDisplayableConcept
+
 > Implementation of the LocalizedDisplayableConcept interface. See LocalizedDisplayableConcept docs
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Type token
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## Company
+
 ### Fields
 - acronyms: [`CompanyAcronymConnection`](API-Object-Connection#companyacronymconnection)
 > The acronyms of a given company
@@ -1273,7 +1361,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-pro-name-redesign-2024
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: bugle
@@ -1383,38 +1471,43 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyAcronym
+
 > An acronym of a company
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Company acronym ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable acronym , e.g. 'CAA' for Creative Artists Agency
 
 [Return to Top](#objects)
 
 
 ## CompanyAffiliation
+
 > The affiliated company
+
 ### Fields
 - company: [`Company!`](API-Object#company)
 > The company that is affiliated
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Company affiliation ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable affiliation, e.g. 'Subsidiary of'
 
 [Return to Top](#objects)
 
 
 ## CompanyBio
+
 ### Fields
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > The bio as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique ID for this bio item
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the bio text
@@ -1425,10 +1518,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyBranch
+
 ### Fields
 - directContact: [`CompanyContactDetails`](API-Object#companycontactdetails)
 > Ways to contact this part of the company directly
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An obfuscated persistent id to uniquely identify this data
 - name: [`LocalizedString`](API-Object#localizedstring)
 > Branch name
@@ -1437,6 +1531,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyClient
+
 ### Fields
 - agents: [`[Agent]`](API-Object#agent)
 > The employees working at this company who work with the client
@@ -1446,15 +1541,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > employees at this company who work specifically with this client.
 - client: [`Name!`](API-Object#name)
 > The name being represented
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An obfuscated persistent id to uniquely identify this data
 
 [Return to Top](#objects)
 
 
 ## CompanyContactDetails
+
 ### Fields
-- emailAddress: [`String`](API-SCALAR#builtin-graphql-scalars)
+- emailAddress: [`String`](API-Scalar#builtin-graphql-scalars)
 - faxNumber: [`LocalizedString`](API-Object#localizedstring)
 - phoneNumbers: [`[LocalizedString]`](API-Object#localizedstring)
 - physicalAddress: [`Location`](API-Object#location)
@@ -1465,6 +1561,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyCredit
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 > This field may contain distribution format, opening credit and other attributes related to credit of a company
@@ -1488,17 +1585,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyCreditCategory
+
 > The category for the company credit, e.g. sales, distribution etc.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for the credit category
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable text for the credit category
 
 [Return to Top](#objects)
 
 
 ## CompanyCreditCategoryWithCompanyCredits
+
 ### Fields
 - category: [`CompanyCreditCategory`](API-Object#companycreditcategory)
 - companyCredits: [`CompanyCreditConnection`](API-Object-Connection#companycreditconnection)
@@ -1508,47 +1608,55 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyCreditRestriction
+
 > Information about restrictions applied to Company Credits
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## CompanyEmployeeOccupation
+
 > The occupation the client held while employed by the company
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for a particular occupation
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text describing the job, e.g. talent agent, executive
 
 [Return to Top](#objects)
 
 
 ## CompanyEmployeeTitle
+
 > The title a company employee held while working for a company
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for a particular title
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text describing the title, e.g. managing partner
 
 [Return to Top](#objects)
 
 
 ## CompanyEmployment
+
 > The employment relationship a staff member has with a company
+
 ### Fields
 - branch: [`EmployeeBranchName`](API-Object#employeebranchname)
 > The name of the branch that the employee works
@@ -1561,20 +1669,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyJob
+
 > The job for a company credit that has detail beyond the job category, free form text
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier that matches the text string itself since jobs are free form text
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The text describing the job
 
 [Return to Top](#objects)
 
 
 ## CompanyKeyStaff
+
 > A key staff memeber of a company
+
 ### Fields
 - name: [`Name!`](API-Object#name)
 > A key staff memeber for this company
@@ -1585,7 +1697,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKeyStaffSummary
+
 > A summary of the relationship a company has a the key staff member
+
 ### Fields
 - employment: [`[CompanyEmployment]`](API-Object#companyemployment)
 > How this company has employed this staff member
@@ -1594,7 +1708,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKnownForClient
+
 > A known for client for a company
+
 ### Fields
 - name: [`Name!`](API-Object#name)
 > A client this company is known for
@@ -1605,7 +1721,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKnownForClientSummary
+
 > A summary of the relationship the company has with the client it is known for
+
 ### Fields
 - representation: [`[CompanyRepresentationCategory]`](API-Object#companyrepresentationcategory)
 > The ways in which this company represented this client
@@ -1616,20 +1734,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKnownForCreditCategory
+
 > The job category for a company credit
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the credit category
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The text describing the credit category
 
 [Return to Top](#objects)
 
 
 ## CompanyKnownForJob
+
 > The job a company did on a particular known for
+
 ### Fields
 - category: [`CompanyKnownForCreditCategory!`](API-Object#companyknownforcreditcategory)
 > The job category, e.g. distribution, production etc.
@@ -1640,7 +1762,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKnownForTitle
+
 > A Known for title for a company
+
 ### Fields
 - summary: [`CompanyKnownForTitleSummary!`](API-Object#companyknownfortitlesummary)
 > A summary of the relationship the known for title has with this company
@@ -1651,7 +1775,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyKnownForTitleSummary
+
 > A summary of the relationship a company has with a title it is known for
+
 ### Fields
 - countries: [`[DisplayableCountry]`](API-Object#displayablecountry)
 > The countries the company did work for the known for title in
@@ -1664,6 +1790,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyMetadata
+
 ### Fields
 - companyCreditCategories: [`[CompanyCreditCategory!]!`](API-Object#companycreditcategory)
 > All the company credit categories
@@ -1672,8 +1799,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyMeterRanking
+
 ### Fields
-- currentRank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- currentRank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The current IMDbPro CompanyMeter ranking of the company. A lower value is better.
 > Ranking information beyond 5000 requires entitlement proving Pro subscription.
 - rankChange: [`MeterRankChange`](API-Object#meterrankchange)
@@ -1684,6 +1812,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CompanyMeterRankingHistory
+
 ### Fields
 - bestRank: [`MeterRankingHistoryEntry`](API-Object#meterrankinghistoryentry)
 > The best historical IMDbPro COMPANYmeter ranking of a company. 
@@ -1697,58 +1826,63 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CompanyRepresentationCategories
+
 > A breakdown of a type of representative that represents this client
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique id for the representation type
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The text for the representation type, will be plural for total > 1. Agent types rolled up to 'agent'/'agents'
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of this type of representative that represent the client
 
 [Return to Top](#objects)
 
 
 ## CompanyRepresentationCategory
+
 > The type of client representation a company performed for a client
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for a particular category
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text describing the type of representation, e.g. talent agent
 
 [Return to Top](#objects)
 
 
 ## CompanyText
+
 ### Fields
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## CompanyType
+
 > The type of a company
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Company type ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable company type, e.g. 'Talent Agency'
 
 [Return to Top](#objects)
 
 
 ## ConnectionCategoryWithConnections
+
 ### Fields
 - category: [`TitleConnectionCategory!`](API-Object#titleconnectioncategory)
 - connections: [`TitleConnectionConnection`](API-Object-Connection#titleconnectionconnection)
@@ -1757,13 +1891,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Consent
+
 > Common interface for all consent types
+
 ### Fields
 - consentOperation: [`ConsentOperation!`](API-ENUM#consentoperation)
 - consentType: [`ConsentType!`](API-ENUM#consenttype)
 - expirationDate: [`DateTime!`](API-Scalar#datetime)
 > This is the time at which this consent
 > is no longer valid for this user.
+
 ### Possible Types
 - [`TrackerConsent`](API-Object#trackerconsent)
 
@@ -1771,18 +1908,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ContentWarnings
+
 ### Fields
-- isPrimarilyAdultActor: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPrimarilyAdultActor: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag that indicates whether IMDb considers this person's work to be primarily pornographic or adult genre.
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## ContributionLink
+
 > Contains the URL for contributing to this data type. Is a type for extendability.
+
 ### Fields
 - url: [`URL!`](API-Scalar#url)
 
@@ -1790,8 +1927,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Contributor
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The user ID
 - user: [`UserProfile`](API-Object#userprofile)
 > The user profile for this contributor
@@ -1800,17 +1938,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ContributorLeaderboard
+
 ### Fields
 - description: [`LocalizedString`](API-Object#localizedstring)
 > Description of the leaderboard, to appear under title
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- isFinalized: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- isFinalized: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Have rankings been finalized or can they still change
 - lastUpdated: [`DateTime!`](API-Scalar#datetime)
 > Date last updated
 - leaderboardUrl: [`URL!`](API-Scalar#url)
 > Public url of the leaderboard
-- month: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- month: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Month of leaderboard if appropriate (null for ALL_TIME and YEAR periods)
 > 1=Jan, 2=Feb, 3=Mar etc
 - period: [`ContributorLeaderboardPeriodType!`](API-Object#contributorleaderboardperiodtype)
@@ -1822,17 +1961,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 > to avoid unintended side effects.
 - title: [`LocalizedString!`](API-Object#localizedstring)
 > Title of the leaderboard
-- totalApprovedItems: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalApprovedItems: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total approved items for this period and type
-- totalContributors: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalContributors: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total contributors for this period and type
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Year of leaderboard if appropriate (null for ALL_TIME periods)
 
 [Return to Top](#objects)
 
 
 ## ContributorLeaderboardPeriodType
+
 ### Fields
 - id: [`ContributorLeaderboardPeriodTypeId!`](API-ENUM#contributorleaderboardperiodtypeid)
 
@@ -1840,6 +1980,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ContributorLeaderboardRank
+
 ### Fields
 - leaderboard: [`ContributorLeaderboard!`](API-Object#contributorleaderboard)
 > Leaderboard this ranking is sourced from
@@ -1850,6 +1991,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ContributorLeaderboards
+
 ### Fields
 - all: [`ContributorLeaderboardConnection!`](API-Object-Connection#contributorleaderboardconnection)
 > Returns page of all leaderboards in reverse chronological order
@@ -1868,26 +2010,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ContributorRank
+
 ### Fields
-- approvedItems: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- approvedItems: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of contribution items submitted and subsequently approved
-- approvedItemsDelta: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- approvedItemsDelta: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Difference in items contributed from last period
 - contributor: [`Contributor`](API-Object#contributor)
 > Contributor ranked at this position, null means they are anonymous
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- rank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- rank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Numerical rank position, where 1 is the contributor with the highest approved contribution items.
-- rankDelta: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- rankDelta: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Difference in rank from last period
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CountriesOfOrigin
+
 ### Fields
 - countries: [`[CountryOfOrigin!]!`](API-Object#countryoforigin)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
@@ -1897,8 +2038,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CountryAttributeMetadata
+
 ### Fields
-- limit: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- limit: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The maximum number of values a customer can have for a country-related attribute. A null value means no limit
 - validValues: [`[LocalizedDisplayableCountry!]!`](API-Object#localizeddisplayablecountry)
 > All valid countries
@@ -1907,25 +2049,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CountryOfOrigin
+
 ### Fields
 - displayableProperty: [`DisplayableTitleCountryOfOriginProperty!`](API-Object#displayabletitlecountryoforiginproperty)
 > Country of origin as displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The country code - either an ISO 3166 code or an internally defined code if no ISO code exists for that country.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the country (e.g. 'United States').
 
 [Return to Top](#objects)
 
 
 ## CrazyCredit
+
 > Crazy credit details
+
 ### Fields
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > Crazy credit as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Crazy credit ID
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > Votes from users about whether this crazy credit item is interesting.
@@ -1935,10 +2080,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CreateAccountRedirectURLOutput
+
 ### Fields
 - redirectURL: [`URL!`](API-Scalar#url)
 > Redirect URL for user account creation
@@ -1947,18 +2090,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreativeSize
+
 ### Fields
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The height of the creative in pixels
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The width of the creative in pixels
 
 [Return to Top](#objects)
 
 
 ## Credit
+
 > Credit details. Open question: do we want to add a persistent ID for credits?
 > Without this we require a nameID, titleID and Category to uniquely identify it.
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 > Category (e.g. 'Producer').
@@ -1967,6 +2113,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The person credited
 - title: [`Title!`](API-Object#title)
 > The title on which this credit appears
+
 ### Possible Types
 - [`Cast`](API-Object#cast)
 - [`Crew`](API-Object#crew)
@@ -1974,14 +2121,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CreditAttribute
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
+
 ### Possible Types
 - [`CreditedAsCreditAttribute`](API-Object#creditedascreditattribute)
 - [`JobCreditAttribute`](API-Object#jobcreditattribute)
@@ -1992,22 +2138,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditCategory
+
 ### Fields
-- categoryId: [`String`](API-SCALAR#builtin-graphql-scalars)
+- categoryId: [`String`](API-Scalar#builtin-graphql-scalars)
 > Unique ID for this category within IMDb's catalog systems.
 > Allows lookup of category metadata for later display, for example for localising credits fetched previously
 > and stored offline.
 > This ID is stable across languages, unlike the `id` field.
 - featuredCreditedRoles: [`[DisplayableFeaturedCreditedRole]`](API-Object#displayablefeaturedcreditedrole)
 > A list of the most relevant credited roles for this name credit category e.g 'lighting rigger'
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Opaque ID, suitable for caching this concept.
 > As an ID of a LocalizedDisplayableConcept, the ID must change based on the language of the returned content.
 > This is to ensure that caches can distinguish between different languages of the same content.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Displayable text for this category.
-- traits: [`[String]`](API-SCALAR#builtin-graphql-scalars)
+- traits: [`[String]`](API-Scalar#builtin-graphql-scalars)
 > The set of traits associated with this name credit category.
 > Supported values are: 'CAST_TRAIT', 'CREW_TRAIT', 'ADDITIONAL_APPEARANCES_TRAIT'.
 > For details see CreditCategoryTrait type.
@@ -2016,33 +2163,37 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditCategorySummary
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 > The credit category
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits for the category
 
 [Return to Top](#objects)
 
 
 ## CreditGrouping
+
 > Credits are assigned to exactly one category, but may be displayed in different
 > groupings to better represent talent contributions. These groupings provide
 > flexible presentation of credits that may differ from their strict categorical
 > classification.
+
 ### Fields
-- groupingId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- groupingId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > ID for this credit grouping.
 > Stable identifier that remains constant across localizations, used for filtering and pagination.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Opaque ID, suitable for caching this concept.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## CreditHierarchy
+
 > Captures details of the hierarchy of credits, for credit groups that support a hierarchy.
 > Two examples where this exists today:
 > * Writer (https://help.imdb.com/article/contribution/filmography-credits/writers/GPLAT3NTCGA67A6R#)
@@ -2064,6 +2215,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > 
 >  * In this example, C and D would be cast members with an order number associated with them. E, F, G would have no
 >    associated order, and so are in the second CastGrouping.
+
 ### Fields
 - levelDetails: [`[CreditHierarchyLevelDetail]`](API-Object#credithierarchyleveldetail)
 > For each non-leaf node in our hierarchy, provide a count for the number of child nodes.
@@ -2093,7 +2245,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > "position": 1 }, { "level": "WriterTeamMember", "position": 1 } \]`
 > * A client can see that within "WriterFamily\[0\].WriterTeam\[1\]", F's WriterTeamMember-level position (2) matches the
 >   total childCount for that node in the `hierarchy` data.
-- levels: [`[String!]!`](API-SCALAR#builtin-graphql-scalars)
+- levels: [`[String!]!`](API-Scalar#builtin-graphql-scalars)
 > Ordered list of levels. Allows a client to understand the content of `levelDetails`,
 > and the `hierarchyDetails` against a grouped credit edge (see CreditGroupingEdge).
 > For the Writer group this would return `\["WriterFamily", "WriterTeam", "WriterTeamMember"\]`.
@@ -2102,6 +2254,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditHierarchyDetail
+
 > Captures an individual CreditV2's position within a credit group's hierarchy.
 > This type captures the position within a single level of the hierarchy.
 > An array of these can identify a credit's unique position within a multi-level hierarchy.
@@ -2125,10 +2278,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 >    { "level": "WriterTeam", "position": 1 },
 >    { "level": "WriterTeamMember", "position": 0 }
 >  \]`
+
 ### Fields
-- level: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- level: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Name of the level of hierarchy we are giving a position for.
-- position: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- position: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > This credit's relative position within this level of the hierarchy.
 > Values are zero-indexed.
 > Considers sibling nodes under the same parent, and not other nodes from the same level but
@@ -2138,18 +2292,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditHierarchyLevelDetail
+
 ### Fields
-- childCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- childCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Count of the number of children beneath this node in the hierarchy.
 > Does not count children of children.
 > In the example above, the childCount for node "C" is 2 (counting nodes "E" and "F").
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique ID for this displayable text.
 > ID will encode the titleId for this title as well as `levelsKey`, as each
 > title can have different headers for their hierarchies.
 > Required as part of LocalizedDisplayableConcept interface to support caching.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- levelsKey: [`String`](API-SCALAR#builtin-graphql-scalars)
+- levelsKey: [`String`](API-Scalar#builtin-graphql-scalars)
 > Identifies a single node in a hierarchy, in xpath-like syntax
 > For the three-level Writer hierarchy, a levelsKey value would be "WriterFamily\[0\].WriterTeam\[1\]".
 > This corresponds to node "C" in the following hierarchy:
@@ -2176,24 +2331,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## CreditRestriction
+
 > Information about restrictions applied to Credits
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## CreditV2
+
 > Details of a credit for a name on a title. Distinct from Company Credits or Crazy Credits.
 > Successor to Credit type.
 > Denotes the role(s) a person had on a title.
@@ -2229,6 +2384,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > This is vended at the series level as a single credit with one `creditedRoles.text` ("Penny/Penny Hofstatder") and
 > two character values (\["Penny", "Penny Hofstatder"\]).
 > Character names are ordered by their frequency across episodes, then by which occurs first in release order.
+
 ### Fields
 - creditedRoles: [`CreditedRoleConnection`](API-Object-Connection#creditedroleconnection)
 > List of credited roles and related details.
@@ -2240,7 +2396,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Details of this credit position in its group's hierarchy, if any.
 > Is only present when fetching credit data from a title source.
 > See CreditHierarchyDetail for details.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Opaque ID, suitable for caching this concept.
 - name: [`Name!`](API-Object#name)
 > The person credited
@@ -2251,16 +2407,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditedAsCreditAttribute
+
 ### Fields
-- creditedAs: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- creditedAs: [`String!`](API-Scalar#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## CreditedRole
+
 ### Fields
 - attributes: [`[CreditAttribute]`](API-Object#creditattribute)
 > List of attributes related to this credited role.
@@ -2283,11 +2441,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 - episodeCredits: [`EpisodeCreditConnection`](API-Object-Connection#episodecreditconnection)
 > Details of per-episode credits for when the parent credit is a series.
 > Only supports fetching an initial page of credits. To continue pagination, use name.episodeCredits (yet to be built).
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Opaque ID, suitable for caching this concept.
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > Role this person performed on this title. Optional, as some roles are implicit or duplicate the category of the credit.
 > See CreditV2 for details of how aggregation of data applies to this field.
 
@@ -2295,6 +2453,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditedWithNameItem
+
 ### Fields
 - name: [`Name!`](API-Object#name)
 > The credited with name
@@ -2303,23 +2462,27 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CreditsCompletenessStatus
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## CreditsOrderedBy
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Crew
+
 > Crew details
+
 ### Fields
 - attributes: [`[CreditAttribute]`](API-Object#creditattribute)
 - category: [`CreditCategory!`](API-Object#creditcategory)
@@ -2336,15 +2499,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CrewJob
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## CrewJobDetails
+
 ### Fields
 - attributes: [`[CreditAttribute]`](API-Object#creditattribute)
 > List of attributes related to the Job
@@ -2359,6 +2524,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CrewJobDisplayableProperty
+
 ### Fields
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
 > The crew job text qualifiers in Markdown such as uncredited, voice etc.
@@ -2369,32 +2535,36 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CroppingParameters
+
 > Parameters used to define how an image should be cropped
+
 ### Fields
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The height of the cropped image
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The width of the cropped image
-- xOffset: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- xOffset: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The x-coordinate by which to offset the crop box
-- yOffset: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- yOffset: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The y-coordinate by which to offset the crop box
 
 [Return to Top](#objects)
 
 
 ## CustomFeaturedImages
+
 > Featured images that customer selected manually
+
 ### Fields
 - images: [`[Image]`](API-Object#image)
-- isAdminEdited: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAdminEdited: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is EDITED
-- isAdminNotificationSeen: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
-- isBlocked: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAdminNotificationSeen: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
+- isBlocked: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is BLOCKED
-- isPublished: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPublished: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if custom selections within this type should override automatic ones
-- isReset: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isReset: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is RESET
 - lastEdited: [`DateTime`](API-Scalar#datetime)
 - lastEditedByAdmin: [`DateTime`](API-Scalar#datetime)
@@ -2403,16 +2573,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CustomKnownFor
+
 > Known for titles that customer selected manually
+
 ### Fields
-- isAdminEdited: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAdminEdited: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is EDITED
-- isAdminNotificationSeen: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
-- isBlocked: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAdminNotificationSeen: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
+- isBlocked: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is BLOCKED
-- isPublished: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPublished: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if custom selections within this type should override automatic ones
-- isReset: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isReset: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if data status is RESET
 - lastEdited: [`DateTime`](API-Scalar#datetime)
 - lastEditedByAdmin: [`DateTime`](API-Scalar#datetime)
@@ -2423,7 +2595,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## CustomPrimaryImage
+
 > Primary image that the name owner had edited
+
 ### Fields
 - imageEditParameters: [`ImageEditParameters`](API-Object#imageeditparameters)
 > Parameters used to define the cropping on the image
@@ -2434,35 +2608,35 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DateComponents
+
 > A type to represent dates that cannot be represented in ISO 8601 format, e.g. missing year in 23 March.
+
 ### Fields
-- day: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- day: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The day as per Gregorian calendar.
-- isApproximate: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isApproximate: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > If the date is approximate, e.g. circa 370 BC.
-- isBCE: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isBCE: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > If the date is before Common Era as per Gregorian calendar.
-- month: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- month: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The month of the date as per Gregorian calendar.
-- partialYear: [`String`](API-SCALAR#builtin-graphql-scalars)
+- partialYear: [`String`](API-Scalar#builtin-graphql-scalars)
 > The year of the date as per Gregorian calendar, can contain non-numerical
 > wildcard to signify decade or century, e.g. 1 May 197?.
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The year of the date as per Gregorian calendar.
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## DeletionDialogOutput
+
 ### Fields
 - deletionPrompt: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 - redirectionPrompt: [`DeletionDialogRedirectionPrompt`](API-Object#deletiondialogredirectionprompt)
 > A prompt to instruct Amazon Account Pool customers to initiate the deletion process on Amazon page.
 > Null if not Amazon Account Pool customers.
-- requestId: [`String`](API-SCALAR#builtin-graphql-scalars)
+- requestId: [`String`](API-Scalar#builtin-graphql-scalars)
 > For REQUEST dialogs, this will be the requestId to pass in to requestAccountDeletion
 > mutation. This is not needed for other types of dialogs.
 
@@ -2470,6 +2644,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DeletionDialogRedirectionPrompt
+
 ### Fields
 - action: [`RedirectLink!`](API-Object#redirectlink)
 > Link to the Amazon page.
@@ -2480,6 +2655,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Demographic
+
 ### Fields
 - age: [`Age`](API-ENUM#age)
 - country: [`Country`](API-ENUM#country)
@@ -2491,20 +2667,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DemographicDataComponent
+
 > A single component of a demographic data value
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The id of the demographic data component e.g. asian
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the displayable text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized displayable text of the demographic data component e.g. Asian
 
 [Return to Top](#objects)
 
 
 ## DemographicDataItem
+
 > A single demographic data item
+
 ### Fields
 - selfVerified: [`SelfVerified!`](API-Object#selfverified)
 > The selfVerified status of the demographic data item
@@ -2517,13 +2697,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DemographicDataType
+
 > A single demographic data type
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The id of the demographic data type e.g. gender_identity
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the displayable text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized displayable text of the demographic data type e.g. Gender Identity
 - value: [`DemographicDataTypeValue!`](API-ENUM#demographicdatatypevalue)
 > The enum value for the demographic data type
@@ -2532,35 +2714,36 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DemographicDataValue
+
 > A single demographic data value
+
 ### Fields
 - components: [`[DemographicDataComponent!]!`](API-Object#demographicdatacomponent)
 > The individual components that make up the value
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The id of the demographic data value e.g. male
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the displayable text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized displayable text of the demographic data value e.g. Male
 
 [Return to Top](#objects)
 
 
 ## DemographicRatings
+
 ### Fields
-- aggregate: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- aggregate: [`Float`](API-Scalar#builtin-graphql-scalars)
 - demographic: [`Demographic!`](API-Object#demographic)
-- voteCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- voteCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## DirectContactDetails
+
 ### Fields
-- emailAddress: [`String`](API-SCALAR#builtin-graphql-scalars)
+- emailAddress: [`String`](API-Scalar#builtin-graphql-scalars)
 - faxNumber: [`LocalizedString`](API-Object#localizedstring)
 - phoneNumbers: [`[LocalizedString]`](API-Object#localizedstring)
 - website: [`WebsiteLink`](API-Object#websitelink)
@@ -2569,29 +2752,27 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Disambiguation
+
 ### Fields
-- number: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
+- number: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## DisplayLabels
+
 ### Fields
-- primaryLabel: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- secondaryLabel: [`String`](API-SCALAR#builtin-graphql-scalars)
+- primaryLabel: [`String!`](API-Scalar#builtin-graphql-scalars)
+- secondaryLabel: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## DisplayableArticle
+
 > Generic type for a display-ready article representation of the parent type
+
 ### Fields
 - body: [`Markdown`](API-Object#markdown)
 > An optional body for the article
@@ -2604,17 +2785,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableAttribute
+
 > Generic type for a concept which has display text and an optional ID
+
 ### Fields
-- id: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID`](API-Scalar#builtin-graphql-scalars)
 > Type token
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## DisplayableAwardedEntity
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
@@ -2622,6 +2806,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableBirthNameProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
@@ -2629,17 +2814,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableCountry
+
 > Type for the display of a country
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The country code - either an ISO 3166 code or an internally defined code if no ISO code exists for that country.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the country (e.g. 'United States').
 
 [Return to Top](#objects)
 
 
 ## DisplayableDate
+
 ### Fields
 - date: [`Date`](API-Scalar#date)
 > A date in ISO 8601.
@@ -2652,6 +2840,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableDateProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the displayed value.
@@ -2662,6 +2851,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableDateRange
+
 ### Fields
 - endDate: [`DisplayableDate`](API-Object#displayabledate)
 > Filming end date, use displayableProperty for localized value
@@ -2672,6 +2862,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableEpisodeNumber
+
 ### Fields
 - displayableSeason: [`LocalizedDisplayableSeason!`](API-Object#localizeddisplayableseason)
 > Displayable season number/text as a standardized localizedDisplayableConcept
@@ -2682,6 +2873,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableExternalLinkProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The external link as a markdown object
@@ -2690,40 +2882,45 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableFeaturedCreditedRole
+
 > Featured roles represents common roles associated with credit category.
 > Can be used in search scenario to suggest role values for selected credit category.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## DisplayableLanguage
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The language code - either an ISO 639 code or an internally defined code if no ISO code exists for the language.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the language (e.g. 'American English').
 
 [Return to Top](#objects)
 
 
 ## DisplayableLocation
+
 ### Fields
 - displayableProperty: [`DisplayableLocationProperty!`](API-Object#displayablelocationproperty)
 > The location as a displayable property, e.g. 'Shawnee, Oklahoma, USA'
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > Location text.
 
 [Return to Top](#objects)
 
 
 ## DisplayableLocationProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the displayed value.
@@ -2734,6 +2931,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameAgeDetailsProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > Name's age value that can be displayed
@@ -2742,7 +2940,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameAkaProperty
+
 > Name AKA as a Displayable Property
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The displayable name aka
@@ -2751,16 +2951,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameDeathCause
+
 ### Fields
 - displayableProperty: [`DisplayableNameDeathCauseProperty!`](API-Object#displayablenamedeathcauseproperty)
 > The cause of death as a displayable property, e.g. 'accidental drowning'
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > The cause of death of a person.
 
 [Return to Top](#objects)
 
 
 ## DisplayableNameDeathCauseProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the displayed value.
@@ -2771,6 +2973,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameFilmBiographyProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The biographical title about the person.
@@ -2779,6 +2982,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameHeightProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 - value: [`Markdown!`](API-Object#markdown)
@@ -2787,6 +2991,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameOtherWorkProperty
+
 ### Fields
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
 > The work qualifiers, e.g. \['2009', 'Stage'\]
@@ -2797,6 +3002,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNamePortrayalProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The title in which the person was portrayed by an actor.
@@ -2805,6 +3011,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNamePrintBiographyProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The biographical book formatted as <Author>. <Title>. <Publisher>. ISBN: <ISBN>
@@ -2813,6 +3020,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNameSpouseProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
@@ -2825,6 +3033,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableNickNameProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
@@ -2832,51 +3041,56 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableProfession
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## DisplayableProfessionCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## DisplayableProfessionDescription
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## DisplayablePrompt
+
 ### Fields
-- constId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- display: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- constId: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- display: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 - promptType: [`PromptType!`](API-ENUM#prompttype)
 
 [Return to Top](#objects)
 
 
 ## DisplayablePublicityListingProperty
+
 ### Fields
 - key: [`Markdown!`](API-Object#markdown)
 > The name and region of the publication. e.g The New York Post (US)
@@ -2887,6 +3101,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableRelationNameProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The displayable relative name
@@ -2895,6 +3110,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableSalaryProperty
+
 ### Fields
 - key: [`Markdown!`](API-Object#markdown)
 > The title for which this salary applies.
@@ -2905,18 +3121,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableSongTitle
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Type token
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## DisplayableSpouseTimeRange
+
 ### Fields
 - displayableProperty: [`DisplayableSpouseTimeRangeProperty!`](API-Object#displayablespousetimerangeproperty)
 > The time range as a localised, displayable property, e.g. '12 janvier 2020 - présent'
@@ -2929,6 +3147,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableSpouseTimeRangeProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the displayed value.
@@ -2939,6 +3158,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTechnicalSpecificationLocalizedProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
@@ -2948,6 +3168,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTechnicalSpecificationProperty
+
 ### Fields
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
 - value: [`Markdown!`](API-Object#markdown)
@@ -2956,6 +3177,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleAkaProperty
+
 ### Fields
 - key: [`Markdown!`](API-Object#markdown)
 > The country of the alternative title text
@@ -2970,7 +3192,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleCompanyCreditProperty
+
 > Company credit displayable property
+
 ### Fields
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
 > The company credit qualifiers, e.g. \['2009', 'Netherlands', 'Blu-ray'\]
@@ -2981,6 +3205,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleCountryOfOriginProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
@@ -2991,7 +3216,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleFilmingLocationProperty
+
 > Filming location displayable property
+
 ### Fields
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
 > The language of the localized text
@@ -3004,7 +3231,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleGenreProperty
+
 > Genre displayable property
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
@@ -3015,6 +3244,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleReleaseDateProperty
+
 ### Fields
 - key: [`Markdown!`](API-Object#markdown)
 > The country in Markdown
@@ -3027,6 +3257,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleRuntimeProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 - qualifiersInMarkdownList: [`[Markdown]`](API-Object#markdown)
@@ -3036,6 +3267,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleSpokenLanguageProperty
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text.
@@ -3046,7 +3278,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleTaglineProperty
+
 > Tagline displayable property
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The tagline Markdown
@@ -3055,6 +3289,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DisplayableTitleTypeProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 > The title type Markdown
@@ -3063,15 +3298,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DistanceToCinema
+
 > The distance from a requested location to a cinema.
+
 ### Fields
-- distanceInMeters: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- distanceInMeters: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Integer representing the distance from the requested location to the cinema in meters.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this distance.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the distance display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Localized text indicating the distance from the requested location to the cinema.
 > e.g. `3 miles` or `4.8 km`.
 
@@ -3079,28 +3316,32 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## DistributionFormat
+
 > The distribution format of a title
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The id of the distribution format.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the distribution format
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the distribution format (e.g. 'Blu-ray').
 
 [Return to Top](#objects)
 
 
 ## EmailPreference
+
 > Represents a user's preference for a specific type of email notification.
 > Contains both the notification details (title, description) and the user's subscription status.
 > Each preference represents a specific email topic that a user can subscribe to or opt out from.
+
 ### Fields
 - description: [`LocalizedString!`](API-Object#localizedstring)
 > Detailed explanation of what this email notification contains.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this email preference.
-- subscribed: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- subscribed: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates whether the user is currently subscribed to this email notification.
 > true means the user will receive emails, false means the user has opted out.
 - title: [`LocalizedString!`](API-Object#localizedstring)
@@ -3110,10 +3351,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## EmailPreferences
+
 > Represents all email notification preferences for a user.
 > Contains a master marketing preference toggle and categorized lists of specific email preferences.
+
 ### Fields
-- allMarketingPreference: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- allMarketingPreference: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > User's overall marketing email preference.
 > When false, the user is opted out of ALL marketing emails regardless of individual preferences.
 > When true, individual marketing preferences determine which specific marketing emails the user receives.
@@ -3130,18 +3373,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## EmployeeBranchName
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for the branch name
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language that the text is in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the branch
 
 [Return to Top](#objects)
 
 
 ## EngagementStatistics
+
 ### Fields
 - followerStatistics: [`FollowerStatistics`](API-Object#followerstatistics)
 > The follower statistics for a followable entity. Follower stats will not be vended if the count is below 1000.
@@ -3152,16 +3397,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## EpisodeNumberDisplayableProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## Episodes
+
 ### Fields
 - displayableSeasons: [`DisplayableSeasonConnection`](API-Object-Connection#displayableseasonconnection)
 > Displayable season as a standardized localizedDisplayableConcept
@@ -3172,35 +3416,39 @@ These may have fields, arguments, or a collection of other types. If they have `
 > 
 > Sorting in ascending by default.
 - episodes: [`EpisodeConnection`](API-Object-Connection#episodeconnection)
-- isOngoing: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isOngoing: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag that indicates if the series is ongoing (i.e. it has an unknown number of future episodes).
 
 [Return to Top](#objects)
 
 
 ## EventEdition
+
 > The instance of an event that took place in a specific year
+
 ### Fields
 - awards: [`AwardDetailsConnection`](API-Object-Connection#awarddetailsconnection)
 > A list of awards announced in an event edition e.g. 'Oscar'
 - event: [`AwardsEvent!`](API-Object#awardsevent)
 > The event where the event edition is happening e.g Academy Awards, USA
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A unique id prefixed with 'ee'
-- instanceWithinYear: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- instanceWithinYear: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > A number that defines the sequence of editions within a year, starting with 1
 - trivia: [`[Markdown]`](API-Object#markdown)
 > List of trivia items related to the event edition with potential markdown links for movies/people
-- year: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The year this edition of the event took place
 
 [Return to Top](#objects)
 
 
 ## EventEditionAward
+
 > Data for a combination of Event Edition and Award.
+
 ### Fields
-- awardName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- awardName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Award Name. eg: 'Oscar'
 > 
 > ---------------------
@@ -3210,7 +3458,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The compound ID key for an event edition and award combination
 > 
 > ---------------------
@@ -3236,6 +3484,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## EventLiveResults
+
 ### Fields
 - displayDescription: [`LocalizedString`](API-Object#localizedstring)
 > The optional localized string to display as subtext for the widget.
@@ -3243,7 +3492,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The localized string to display as the title of the widget.
 - eventEditionAward: [`EventEditionAward!`](API-Object#eventeditionaward)
 > The event edition and award currently live on the site.
-- eventId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- eventId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The event id, e.g, ev0000003 for Oscars
 - eventPageUrl: [`URL`](API-Scalar#url)
 > URL for the event page on the consumer website, if there is one.
@@ -3253,10 +3502,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## EventMetadata
+
 ### Fields
 - event: [`AwardsEvent`](API-Object#awardsevent)
 > Single event by evconst
@@ -3267,28 +3514,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## EventUrl
+
 ### Fields
 - category: [`EventUrlCategory!`](API-Object#eventurlcategory)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## EventUrlCategory
+
 ### Fields
-- categoryId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- categoryId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The Url category Id, e.g. official
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Opaque URL category ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text for Url category, e.g. Official
 
 [Return to Top](#objects)
 
 
 ## ExportDetail
+
 ### Fields
 - expiresOn: [`DateTime`](API-Scalar#datetime)
 > The date when the export becomes unavailable.
@@ -3297,8 +3547,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 - resultUrl: [`URL`](API-Scalar#url)
 - startedOn: [`DateTime!`](API-Scalar#datetime)
 - status: [`ExportStatus!`](API-Object#exportstatus)
-- totalExportedObjects: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- totalExportedObjects: [`Int`](API-Scalar#builtin-graphql-scalars)
 > number of objects in the export
+
 ### Possible Types
 - [`ListExportDetail`](API-Object#listexportdetail)
 - [`RatingsExportDetail`](API-Object#ratingsexportdetail)
@@ -3306,13 +3557,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## ExportStatus
+
 ### Fields
 - id: [`ExportStatusId`](API-ENUM#exportstatusid)
 - name: [`ExportStatusName`](API-Object#exportstatusname)
@@ -3321,16 +3567,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ExportStatusName
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ExternalLink
+
 > External link details
+
 ### Fields
 - displayableProperty: [`DisplayableExternalLinkProperty!`](API-Object#displayableexternallinkproperty)
 > The external link as a displayable property
@@ -3372,7 +3621,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -3380,7 +3629,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
 > The link's label
 > 
 > ---------------------
@@ -3400,7 +3649,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The URL of the site
 > 
 > ---------------------
@@ -3415,17 +3664,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ExternalLinkCategory
+
 > External link type
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A token representing the link type.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the link type (e.g. 'Official Sites').
 
 [Return to Top](#objects)
 
 
 ## ExternalLinkCategoryWithExternalLinks
+
 ### Fields
 - category: [`ExternalLinkCategory`](API-Object#externallinkcategory)
 - externalLinks: [`ExternalLinkConnection`](API-Object-Connection#externallinkconnection)
@@ -3435,7 +3687,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ExternalLinkCategoryWithFeaturedExternalLinks
+
 > Group of external links from a single featured category
+
 ### Fields
 - externalLinks: [`[ExternalLink!]!`](API-Object#externallink)
 > Links in the featured category
@@ -3446,27 +3700,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ExternalLinkRestriction
+
 > Information about restrictions applied to external links
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## Faq
+
 > Faq details
+
 ### Fields
 - answer: [`Markdown`](API-Object#markdown)
 > The answer text. Note that \[not all questions have answers\](https://www.imdb.com/title/tt10547784/quotes/qt4903101).
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > FAQ ID
-- isSpoiler: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Is this faq item a spoiler
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language in which the FAQ was written. Note that each question-answer pair has the same language.
@@ -3477,8 +3735,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## FeatureAccess
+
 ### Fields
-- proAppFunctionality: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- proAppFunctionality: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Signal that a customer can use the IMDb Pro App.
 > Pro app access does not correspond 1-1 to any specific entitled API, which is why this field is needed.
 > 
@@ -3490,7 +3749,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > When false, it is not acceptable to cache this field, so we do not withhold app access immediately after signup.
 > 
 > \@entitlement(PRO_PREMIUM)
-- proBasicFunctionality: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- proBasicFunctionality: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Signal that a customer can use the IMDb Pro Basic functionality.
 > Pro basic functionality does not correspond 1-1 to any specific entitled API, which is why this field is needed.
 > 
@@ -3502,7 +3761,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > When false, it is not acceptable to cache this field, so we do not withhold access immediately after signup.
 > 
 > \@entitlement(PRO_BASIC)
-- proPremiumFunctionality: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- proPremiumFunctionality: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Signal that a customer can use the IMDb Pro Premium functionality.
 > Pro premium functionality does not correspond 1-1 to any specific entitled API, which is why this field is needed.
 > 
@@ -3514,7 +3773,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > When false, it is not acceptable to cache this field, so we do not withhold access immediately after signup.
 > 
 > \@entitlement(PRO_PREMIUM)
-- showProPremiumUpsells: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- showProPremiumUpsells: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Signal that a customer should see Pro Premium upsells.
 > Returns true for users who should see premium upsells (those without PRO_PREMIUM entitlement).
 > Returns false for PRO_PREMIUM users who should not see upsells.
@@ -3530,17 +3789,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## FeedbackGiven
+
 ### Fields
-- hasGivenFeedback: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- hasGivenFeedback: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the user has given feedback for that feature
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## FileMetadata
+
 ### Fields
 - accountDataURL: [`URL!`](API-Scalar#url)
 > Presigned URL containing file for account data
@@ -3548,7 +3806,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Date and time file was created
 - expirationDate: [`DateTime!`](API-Scalar#datetime)
 > Date and time file will expire
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Name of file returned from data access process
 - sizeLabel: [`LocalizedString!`](API-Object#localizedstring)
 > Formatted size of file
@@ -3557,37 +3815,42 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## FilmLength
+
 > A film length or number of reels, or both, along with some flags and any attributes. For example, we could have a film
 > that used 3447 meters of film using 8.5 reels in the US and Canada.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - countries: [`[DisplayableCountry]`](API-Object#displayablecountry)
 > The countries where this film length applies
 - displayableProperty: [`DisplayableTechnicalSpecificationLocalizedProperty!`](API-Object#displayabletechnicalspecificationlocalizedproperty)
 > Film length as displayable property
-- filmLength: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- filmLength: [`Float`](API-Scalar#builtin-graphql-scalars)
 > The film length in meters
-- isSplitReel: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSplitReel: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates if a split reel is used
-- numReels: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- numReels: [`Float`](API-Scalar#builtin-graphql-scalars)
 > The number of reels
 
 [Return to Top](#objects)
 
 
 ## FilmLengths
+
 > Film lengths for this title.
+
 ### Fields
 - items: [`[FilmLength!]!`](API-Object#filmlength)
 > The list of film length items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of film length items
 
 [Return to Top](#objects)
 
 
 ## FilmingDates
+
 ### Fields
 - dateRange: [`DisplayableDateRange`](API-Object#displayabledaterange)
 > Displayable filming dates range from start to end date
@@ -3596,7 +3859,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## FilmingLocation
+
 > Filming location details
+
 ### Fields
 - attributes: [`[DisplayableAttribute]`](API-Object#displayableattribute)
 > Optional. A list of filming location attributes, can contain:
@@ -3604,48 +3869,40 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Location properties e.g. { id: 'exterior', text: 'Exterior' }
 - displayableProperty: [`DisplayableTitleFilmingLocationProperty!`](API-Object#displayabletitlefilminglocationproperty)
 > Filming location as displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Filming location ID
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > Votes from users about whether this filming location is interesting.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- location: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- location: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The non-localized location, e.g. 'Los Alamos, New Mexico, USA'
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The filming location localized text
 
 [Return to Top](#objects)
 
 
 ## FilmingLocationRestriction
+
 > Information about restrictions applied to filming locations
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## FollowedEntity
+
 > Follow entity type union.
+
 ### Possible Types
 - [`Interest`](API-Object#interest)
 
@@ -3653,19 +3910,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## FollowerStatistics
+
 ### Fields
 - displayableCount: [`LocalizedDisplayableCount!`](API-Object#localizeddisplayablecount)
 > Displayable Count of total number of users who have followed a followable entity
-- totalCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of users who have followed a followable entity
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## ForgotPasswordRedirectURLOutput
+
 ### Fields
 - redirectURL: [`URL!`](API-Scalar#url)
 > Redirect URL for user forgot password flow
@@ -3674,48 +3930,47 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## GenderIdentity
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## GenreItem
+
 ### Fields
 - displayableProperty: [`DisplayableTitleGenreProperty!`](API-Object#displayabletitlegenreproperty)
 > Genre as displayable property
-- genreId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- genreId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A non-localized token representing the genre (e.g. 'Action').
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the genre.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the genre (e.g. 'Action').
 
 [Return to Top](#objects)
 
 
 ## GenreSummary
+
 ### Fields
 - genre: [`GenreItem!`](API-Object#genreitem)
 > The genre
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits for the genre
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## GetLatestUIWorkflowOutput
+
 > Defines the output response type for the getLatestUIWorkflow query.
+
 ### Fields
 - workflow: [`UIWorkflow`](API-Object#uiworkflow)
 > The latest server-driven UI workflow model stored by the service for the requested input.
@@ -3725,23 +3980,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## Goof
+
 > Details of a single goof
+
 ### Fields
 - category: [`GoofCategory!`](API-Object#goofcategory)
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > Goof as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Goof ID
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > Votes from users about whether this goof item is interesting.
-- isSpoiler: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Is this goof a spoiler
 - text: [`Markdown!`](API-Object#markdown)
 > The goof text
@@ -3750,15 +4001,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## GoofCategory
+
 > A category of goofs describing the nature of a subset of goofs, e.g. 'Continuity'
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## GoofCategoryWithGoofs
+
 ### Fields
 - category: [`GoofCategory!`](API-Object#goofcategory)
 - goofs: [`GoofConnection`](API-Object-Connection#goofconnection)
@@ -3767,41 +4021,44 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## GranularConsentRecord
+
 ### Fields
 - consentOperation: [`ConsentOperation!`](API-ENUM#consentoperation)
 > User consent decision for this entity
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Identifier for the entity (currently purpose or vendor)
 
 [Return to Top](#objects)
 
 
 ## GranularDirective
+
 ### Fields
-- allow: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- allow: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether or not to allow a given action for this entity
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Identifier for the entity (currently purpose or vendor)
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## GuildAffiliationVerificationStatus
+
 > The guild affiliation that includes the Company and verification status
+
 ### Fields
 - company: [`Company!`](API-Object#company)
 > The company that represents the guild
-- isVerifiedByGuild: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isVerifiedByGuild: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether this affiliation has been verified by the guild
 
 [Return to Top](#objects)
 
 
 ## GuildAffiliationVisibilityStatus
+
 > The visibility configured for a specific guild affiliation company for a name
+
 ### Fields
 - company: [`Company!`](API-Object#company)
 > The company that represents the guild
@@ -3812,31 +4069,36 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## GuildMembershipDetail
+
 ### Fields
 - company: [`Company!`](API-Object#company)
 > The company that represents the guild
-- membershipId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- membershipId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The membershipId of the customer associated with the guild
 
 [Return to Top](#objects)
 
 
 ## GuildStatus
+
 > Additional metadata describing guild status
+
 ### Fields
-- isActraApprentice: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isActraApprentice: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the name is Actra Apprentice
-- isNonUnion: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isNonUnion: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the name is non-union
-- isSagEligible: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isSagEligible: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the name is SAG eligible
 
 [Return to Top](#objects)
 
 
 ## HelpLink
+
 > Defines a link to a help article.
 > Clients can show a relevant help icon such as a question mark, based on its type.
+
 ### Fields
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > The localized label for the link, for example 'See help guide'
@@ -3848,6 +4110,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Histogram
+
 ### Fields
 - demographic: [`Demographic!`](API-Object#demographic)
 - histogramValues: [`[HistogramValues!]!`](API-Object#histogramvalues)
@@ -3856,16 +4119,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## HistogramValues
+
 ### Fields
-- rating: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- voteCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- rating: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- voteCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Image
+
 > Image type
 > Extends external type.
+
 ### Fields
 - caption: [`Markdown`](API-Object#markdown)
 > Image caption text
@@ -3877,7 +4143,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- copyright: [`String`](API-SCALAR#builtin-graphql-scalars)
+- copyright: [`String`](API-Scalar#builtin-graphql-scalars)
 > Image copyright text
 > 
 > ---------------------
@@ -3908,7 +4174,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- createdBy: [`String`](API-SCALAR#builtin-graphql-scalars)
+- createdBy: [`String`](API-Scalar#builtin-graphql-scalars)
 > The creator of the image
 > 
 > ---------------------
@@ -3928,7 +4194,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- height: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Original height of the image resource, in pixels
 > 
 > ---------------------
@@ -3938,7 +4204,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: bugle
@@ -3997,7 +4263,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- type: [`String`](API-SCALAR#builtin-graphql-scalars)
+- type: [`String`](API-Scalar#builtin-graphql-scalars)
 > Image type token
 > 
 > ---------------------
@@ -4007,7 +4273,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- url: [`String`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String`](API-Scalar#builtin-graphql-scalars)
 > URL for the image resource
 > 
 > ---------------------
@@ -4017,7 +4283,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- width: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Original width of the image resource, in pixels
 > 
 > ---------------------
@@ -4032,6 +4298,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ImageAndLinkCallToAction
+
 ### Fields
 - action: [`ActionLink!`](API-Object#actionlink)
 > Contains the action link data
@@ -4048,16 +4315,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ImageEditParameters
+
 ### Fields
 - cropBox: [`CroppingParameters`](API-Object#croppingparameters)
 > The cropping parameters to be applied to this name page's primary image
-- rotation: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- rotation: [`Float`](API-Scalar#builtin-graphql-scalars)
 > The degree (0-360) by which the image should be rotated for display
 
 [Return to Top](#objects)
 
 
 ## ImageFacets
+
 ### Fields
 - galleries: [`ImageGalleryFacetConnection`](API-Object-Connection#imagegalleryfacetconnection)
 > Paginatable list of galleries related to this const's images, with associated count of how many images match
@@ -4072,8 +4341,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ImageGallery
+
 ### Fields
-- galleryText: [`String`](API-SCALAR#builtin-graphql-scalars)
+- galleryText: [`String`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -4081,7 +4351,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -4101,51 +4371,48 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## ImageRestriction
+
 > Information about restrictions applied to images
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## ImageType
+
 > An ImageType provides meta information describing the type of a given image,
 > such as whether it is a Poster or a photo from an Event.
 > It includes a localized display label as well as a canonical non-localized imageTypeID,
 > that can be used as input to image filter APIs.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID for this localized concept
-- imageTypeId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- imageTypeId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The canonical ID for this image type, for use as inputs to other fields, e.g. still_frame
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display label returned in the text field
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display label for the image type, such as Still Frame
 
 [Return to Top](#objects)
 
 
 ## ImageTypeFacet
+
 > Provides information on how many images in a gallery match the specified image type
+
 ### Fields
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of images of this type
 - type: [`ImageType!`](API-Object#imagetype)
 > Image Type information including display label
@@ -4154,6 +4421,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ImageTypeWithImages
+
 ### Fields
 - imageType: [`ImageType!`](API-Object#imagetype)
 > The image type common for all of the associated images
@@ -4163,12 +4431,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## Interest
+
 > Interest type
 > Extends external type.
+
 ### Fields
 - category: [`InterestCategory`](API-Object#interestcategory)
 > The Category for this specific interest.
@@ -4201,7 +4468,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 3600 seconds
 > - Slack Channel: #imdb-core-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: engagementData
@@ -4283,8 +4550,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterestCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for this InterestCategory.
 > This can be used in InterestCategoriesFilter.categories to refine an interestCategories query, but should be assumed
 > to be ephemeral like a pagination cursor.
@@ -4293,40 +4561,45 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Requesting a page size larger than the maximum supported will result in the maximum size being returned.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable description of this category, e.g. 'Horror'.
 
 [Return to Top](#objects)
 
 
 ## InterestImportanceScore
+
 ### Fields
-- currentScore: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- currentScore: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## InterestScore
+
 > Votes from users about whether an item is interesting.
+
 ### Fields
-- usersInterested: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- usersInterested: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The number of users who found this interesting.
-- usersVoted: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- usersVoted: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of users who have voted on this item being interesting or not.
 
 [Return to Top](#objects)
 
 
 ## InterestText
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Interstitial
+
 ### Fields
 - buttons: [`[InterstitialButtonComponent!]!`](API-Object#interstitialbuttoncomponent)
 > Buttons to be rendered in the list order
@@ -4339,7 +4612,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterstitialButtonComponent
+
 > Component representing an interactive button
+
 ### Fields
 - action: [`InterstitialButtonAction!`](API-ENUM#interstitialbuttonaction)
 > Action identifier for client handling when URL is not provided
@@ -4352,7 +4627,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterstitialComponent
+
 > Union of possible interstitial components
+
 ### Possible Types
 - [`InterstitialButtonComponent`](API-Object#interstitialbuttoncomponent)
 - [`InterstitialConsumerAccountInfoComponent`](API-Object#interstitialconsumeraccountinfocomponent)
@@ -4363,11 +4640,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterstitialConsumerAccountInfoComponent
+
 > Component displaying account information being converted in Consumer flow
+
 ### Fields
-- displayName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- displayName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > User's first name, or nickname if no first name was provided
-- email: [`String`](API-SCALAR#builtin-graphql-scalars)
+- email: [`String`](API-Scalar#builtin-graphql-scalars)
 > Email address associated with the IMDb account
 > Null if account conversion has partial failure (email was removed but conversion is not finished)
 > Client should render view without email when null
@@ -4379,7 +4658,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterstitialDialogComponent
+
 > Component displaying dialog content
+
 ### Fields
 - style: [`InterstitialDialogStyle`](API-ENUM#interstitialdialogstyle)
 > Visual style of the dialog
@@ -4390,9 +4671,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## InterstitialProAccountInfoComponent
+
 > Component displaying account information being converted in Pro flow
+
 ### Fields
-- displayName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- displayName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > User's full name, or nickname if no full name was provided
 - imdbProMembershipTier: [`LocalizedString`](API-Object#localizedstring)
 > IMDbPro membership tier
@@ -4402,10 +4685,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## InvalidAuthProviderInterstitialOutput
+
 ### Fields
 - interstitial: [`Interstitial!`](API-Object#interstitial)
 
@@ -4413,28 +4694,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## IsElementInList
+
 ### Fields
-- isElementInList: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isElementInList: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Returns true or false with respect to the presence of const in the list
-- itemElementId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- itemElementId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Returns const id
-- itemIds: [`[ID!]!`](API-SCALAR#builtin-graphql-scalars)
+- itemIds: [`[ID!]!`](API-Scalar#builtin-graphql-scalars)
 > The list items that contain the const id
 
 [Return to Top](#objects)
 
 
 ## JobCreditAttribute
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- job: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- job: [`String!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Keyword
+
 ### Fields
 - category: [`KeywordCategory`](API-Object#keywordcategory)
 > A category describing the nature of the keyword, e.g. 'plot related' or 'potentially offensive'
@@ -4446,7 +4730,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -4479,15 +4763,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## KeywordCategory
+
 > Keyword Category details
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Category ID
 
 [Return to Top](#objects)
 
 
 ## KeywordMetadata
+
 ### Fields
 - keywordCategories: [`[KeywordCategory!]!`](API-Object#keywordcategory)
 > All the valid keyword categories
@@ -4496,19 +4783,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## KeywordText
+
 > The keyword itself. Can contain lower case characters and punctuation, but no uppercase characters or spaces.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Keyword ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Displayed keyword text
 
 [Return to Top](#objects)
 
 
 ## KnownForV2
+
 ### Fields
 - credits: [`[CreditV2!]!`](API-Object#creditv2)
 - restriction: [`NameKnownForRestriction`](API-Object#nameknownforrestriction)
@@ -4518,48 +4808,51 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Laboratories
+
 > Laboratories for this title.
+
 ### Fields
 - items: [`[Laboratory!]!`](API-Object#laboratory)
 > The list of laboratory items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of laboratory items
 
 [Return to Top](#objects)
 
 
 ## Laboratory
+
 > A lab used for a film, along with some flags and any attributes. For example, we could have a lab named ILM, which was
 > credited as Industrial Light & Magic, and used for developing specific sequences.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
-- creditedAs: [`String`](API-SCALAR#builtin-graphql-scalars)
+- creditedAs: [`String`](API-Scalar#builtin-graphql-scalars)
 > The name of the laboratory as credited
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Laboratory as displayable property
-- isUncredited: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isUncredited: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates if the laboratory is uncredited
-- laboratory: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- laboratory: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The laboratory
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## LengthMeasurement
+
 ### Fields
 - unit: [`LengthUnit`](API-ENUM#lengthunit)
 > Unit this measurement value is recorded in
-- value: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- value: [`Float`](API-Scalar#builtin-graphql-scalars)
 > Numeric value for this measurement
 
 [Return to Top](#objects)
 
 
 ## LinkCallToAction
+
 ### Fields
 - action: [`ActionLink!`](API-Object#actionlink)
 > Contains the action link data
@@ -4574,6 +4867,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## LinkedAuthProvider
+
 ### Fields
 - deprecationMessage: [`AuthProviderDeprecationMessage`](API-Object#authproviderdeprecationmessage)
 > Returns a help message with an obfuscated email in regards to resetting a user's password for a certain deprecated linked auth provider.
@@ -4586,9 +4880,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## List
+
 > List Type
 > Entity for federation. Other implementing services can extend using field 'id'.
 > Non key fields are all marked as optional since this is a federation entity.
+
 ### Fields
 - areElementsInList: [`[IsElementInList]`](API-Object#iselementinlist)
 > Are elements with id (e.g. tt1000, tt2000,  etc.,) present in this list
@@ -4632,7 +4928,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique id of list.
 > 
 > ---------------------
@@ -4642,7 +4938,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-- isElementInList: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isElementInList: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Is element with id (e.g. tt00000001, nm00000002) part of the list
 > Only supported for authenticated users at this time.
 > 
@@ -4653,7 +4949,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-client-name, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-core-tech
-- isPredefined: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isPredefined: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Gets whether the list is a predefined list.
 > Predefined User Lists have a ListClass of CHECK_INS, FAVORITE_ACTORS,
 > FAVORITE_THEATRES, NOT_INTERESTED, RESEARCH_NOTES, SEEN, or WATCH_LIST.
@@ -4790,6 +5086,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListClass
+
 ### Fields
 - id: [`ListClassId!`](API-ENUM#listclassid)
 - name: [`ListClassName`](API-Object#listclassname)
@@ -4798,19 +5095,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListClassName
+
 > The type of list
 > Ex: Watchlist, check ins list
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the predefined list class name
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayed predefined list class name
 
 [Return to Top](#objects)
 
 
 ## ListDescription
+
 ### Fields
 - originalText: [`Markdown!`](API-Object#markdown)
 > Markdown text for list item description.
@@ -4820,6 +5120,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListExportDetail
+
 ### Fields
 - expiresOn: [`DateTime`](API-Scalar#datetime)
 > The date when the export becomes unavailable.
@@ -4830,23 +5131,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 - resultUrl: [`URL`](API-Scalar#url)
 - startedOn: [`DateTime!`](API-Scalar#datetime)
 - status: [`ExportStatus!`](API-Object#exportstatus)
-- totalExportedObjects: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- totalExportedObjects: [`Int`](API-Scalar#builtin-graphql-scalars)
 > number of objects in the export
 
 [Return to Top](#objects)
 
 
 ## ListExportMetadata
+
 ### Fields
-- authorNickname: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- authorNickname: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Nickname of the user who created the list being exported
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The list ID
 - listClassId: [`ListClassId!`](API-ENUM#listclassid)
 > Class of the list
 - listType: [`ListTypeId!`](API-ENUM#listtypeid)
 > Type of the list
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Name of the list at the time of export request
 - primaryImage: [`Image`](API-Object#image)
 > Primary image of the list at the time of export request
@@ -4855,7 +5157,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListFieldAttributeMetadata
+
 > Attribute Metadata for List Fields
+
 ### Fields
 - listDescription: [`ListTextFieldMetadata!`](API-Object#listtextfieldmetadata)
 - listItemDescription: [`ListTextFieldMetadata!`](API-Object#listtextfieldmetadata)
@@ -4865,20 +5169,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListInteractionCounts
+
 ### Fields
-- clicks: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- clicks: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of clicks this list has, or 0 if none.
-- listId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- listId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - timeRange: [`ListInteractionCountTimeRange!`](API-ENUM#listinteractioncounttimerange)
 > List interactions for the specified time range.
-- views: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- views: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of views this list has, or 0 if none.
 
 [Return to Top](#objects)
 
 
 ## ListItem
+
 > List Item Union type
+
 ### Possible Types
 - [`Cinema`](API-Object#cinema)
 - [`Image`](API-Object#image)
@@ -4890,15 +5197,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListName
+
 > String Text
+
 ### Fields
-- originalText: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- originalText: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Original text
 
 [Return to Top](#objects)
 
 
 ## ListPrimaryImage
+
 ### Fields
 - image: [`Image!`](API-Object#image)
 
@@ -4906,14 +5216,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListTextFieldMetadata
+
 > Attribute Metadata for a List Text Field
+
 ### Fields
-- maxCharacters: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- maxCharacters: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ListType
+
 ### Fields
 - id: [`ListTypeId!`](API-ENUM#listtypeid)
 
@@ -4921,6 +5234,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListVisibility
+
 ### Fields
 - id: [`ListVisibilityId`](API-ENUM#listvisibilityid)
 - name: [`ListVisibilityName`](API-Object#listvisibilityname)
@@ -4929,67 +5243,73 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ListVisibilityName
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the list visibility name
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayed list visibility name
 
 [Return to Top](#objects)
 
 
 ## LocalizedDisplayableCount
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## LocalizedDisplayableCountry
+
 > Generic type for a localized country, which has an ID or token, associated
 > display text, and the language of the display text
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The country code - either an ISO 3166 code or an internally defined code if no ISO code exists for that country.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display country
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the country (e.g. 'United States').
 
 [Return to Top](#objects)
 
 
 ## LocalizedDisplayableEpisodeNumber
+
 ### Fields
 - displayableProperty: [`EpisodeNumberDisplayableProperty!`](API-Object#episodenumberdisplayableproperty)
 > Episode number as a standardized displayableProperty
-- episodeNumber: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- episodeNumber: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Non localized episode number, can be used for sorting or filtering
 > Returns 'unknown' if episode number is unknown
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the displayable episode.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## LocalizedDisplayableEpisodeYear
+
 ### Fields
 - displayableProperty: [`YearDisplayableProperty!`](API-Object#yeardisplayableproperty)
 > Year as a standardized displayableProperty
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the displayable year.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
-- year: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Non localized year, can be used for sorting or filtering
 > Returns 'unknown' if release year is unknown
 
@@ -4997,23 +5317,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## LocalizedDisplayableSeason
+
 ### Fields
 - displayableProperty: [`SeasonValueDisplayableProperty!`](API-Object#seasonvaluedisplayableproperty)
 > Season number/text as a standardized displayableProperty
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the displayable season.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- season: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- season: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Non localized Season, can be used for sorting or filtering
 > Returns 'unknown' if season is unknown
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## LocalizedMarkdown
+
 > An object composed of a displayable localized markdown along with the language it is in.
 > 
 > The language is determined by localization headers sent by the client, if the chosen language is available.
@@ -5021,6 +5343,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > 
 > More information on the x-imdb-user-country and x-imdb-user-language headers at
 > https://w.amazon.com/bin/view/IMDb/Zuko/Headers/
+
 ### Fields
 - language: [`Language!`](API-Scalar#language)
 > The language of the returned markdown
@@ -5031,6 +5354,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## LocalizedString
+
 > An object composed of a displayable localized string along with the language it is in.
 > 
 > The language is determined by localization headers sent by the client, if the chosen language is available.
@@ -5038,31 +5362,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 > 
 > More information on the x-imdb-user-country and x-imdb-user-language headers at
 > https://w.amazon.com/bin/view/IMDb/Zuko/Headers/
+
 ### Fields
 - language: [`Language!`](API-Scalar#language)
 > The language of the returned string
-- value: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable localized string
 
 [Return to Top](#objects)
 
 
 ## Location
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The location/address string
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## LogoutRedirectURLOutput
+
 ### Fields
 - redirectURL: [`URL!`](API-Scalar#url)
 > Redirect URL for user logout flow
@@ -5071,6 +5395,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MainSearchEntity
+
 ### Possible Types
 - [`Company`](API-Object#company)
 - [`Interest`](API-Object#interest)
@@ -5083,11 +5408,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## ManagedClient
+
 > Client managed by a customer
+
 ### Fields
 - client: [`Name!`](API-Object#name)
 - status: [`ManagedClientStatus!`](API-ENUM#managedclientstatus)
@@ -5096,7 +5420,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyData
+
 > Data that company managers control, defined here since it is shared with multple files
+
 ### Fields
 - knownFor: [`ManagedCompanyKnownForGroup`](API-Object#managedcompanyknownforgroup)
 > Company known for conrolled by managers of this company
@@ -5105,7 +5431,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKeyStaffCategory
+
 > Company key staff that includes meta data needed to support managers. Intended for consumption by managers.
+
 ### Fields
 - staff: [`CompanyKeyStaffConnection!`](API-Object-Connection#companykeystaffconnection)
 > Key staff of this company
@@ -5116,7 +5444,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKeyStaffGroup
+
 > Company key staff that company managers control
+
 ### Fields
 - automatic: [`ManagedCompanyKeyStaffCategory!`](API-Object#managedcompanykeystaffcategory)
 > Algorithmically calculated key staff for this company for consumption by company managers
@@ -5133,7 +5463,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKeyStaffHistory
+
 > Company key staff history
+
 ### Fields
 - keyStaffHistory: [`ManagedCompanyKeyStaffHistoryConnection!`](API-Object-Connection#managedcompanykeystaffhistoryconnection)
 > History of changes to key staff for this company
@@ -5142,7 +5474,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForClientCategory
+
 > Company known for client that includes meta data needed to support managers. Intended for consumption by managers.
+
 ### Fields
 - clients: [`CompanyKnownForClientConnection!`](API-Object-Connection#companyknownforclientconnection)
 > Clients this company is known for
@@ -5153,7 +5487,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForClientGroup
+
 > Company known for client that company managers control
+
 ### Fields
 - automatic: [`ManagedCompanyKnownForClientCategory!`](API-Object#managedcompanyknownforclientcategory)
 > Algorithmically calculated known for client for this company for consumption by company managers
@@ -5170,7 +5506,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForClientHistory
+
 > Company known for client history
+
 ### Fields
 - clientHistory: [`ManagedCompanyKnownForClientHistoryConnection!`](API-Object-Connection#managedcompanyknownforclienthistoryconnection)
 > History of changes to known for client for this company
@@ -5179,7 +5517,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForClientVersion
+
 > A version snapshot of company known for client for consumption by IMDb admins
+
 ### Fields
 - clients: [`CompanyKnownForClientConnection!`](API-Object-Connection#companyknownforclientconnection)
 > The list of known for clients for this version snapshot
@@ -5189,14 +5529,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The user and role that modified the known for client version for this company if available
 - status: [`CompanyKnownForStatus!`](API-ENUM#companyknownforstatus)
 > The status of known for client version for this company, e.g. active vs blocked. Defaults to active.
-- versionNumber: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- versionNumber: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The version number for the known for client version for this company
 
 [Return to Top](#objects)
 
 
 ## ManagedCompanyKnownForGroup
+
 > Company known for that company managers control
+
 ### Fields
 - keyStaff: [`ManagedCompanyKeyStaffGroup!`](API-Object#managedcompanykeystaffgroup)
 > Group of key staff for this company
@@ -5209,7 +5551,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForKeyStaffVersion
+
 > A version snapshot of company key staff for consumption by IMDb admins
+
 ### Fields
 - createdDate: [`Date!`](API-Scalar#date)
 > The time that the key staff version for this company was created
@@ -5219,14 +5563,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The list of key staff for this version snapshot
 - status: [`CompanyKnownForStatus!`](API-ENUM#companyknownforstatus)
 > The status of key staff version for this company, e.g. active vs blocked. Defaults to active.
-- versionNumber: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- versionNumber: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The version number for the key staff version entry for this company
 
 [Return to Top](#objects)
 
 
 ## ManagedCompanyKnownForTitleCategory
+
 > Company known for title that includes meta data needed to support managers. Intended for consumption by managers.
+
 ### Fields
 - status: [`CompanyKnownForStatus!`](API-ENUM#companyknownforstatus)
 > The status of the known for titles for this company, e.g. active vs blocked. Defaults to active.
@@ -5237,7 +5583,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForTitleGroup
+
 > Company known for title that company managers control
+
 ### Fields
 - automatic: [`ManagedCompanyKnownForTitleCategory!`](API-Object#managedcompanyknownfortitlecategory)
 > Algorithmically calculated known for title for this company for consumption by company managers
@@ -5254,7 +5602,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForTitleHistory
+
 > Company known for title history
+
 ### Fields
 - titleHistory: [`ManagedCompanyKnownForTitleHistoryConnection!`](API-Object-Connection#managedcompanyknownfortitlehistoryconnection)
 > History of changes to known for title for this company
@@ -5263,7 +5613,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ManagedCompanyKnownForTitleVersion
+
 > A version snapshot of company known for title for consumption by IMDb admins
+
 ### Fields
 - createdDate: [`Date!`](API-Scalar#date)
 > The time that the known for title version for this company was created
@@ -5273,14 +5625,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The status of known for title version for this company, e.g. active vs blocked. Defaults to active.
 - titles: [`CompanyKnownForTitleConnection!`](API-Object-Connection#companyknownfortitleconnection)
 > The list of known for titles for this version snapshot
-- versionNumber: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- versionNumber: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The version number for the known for title version for this company
 
 [Return to Top](#objects)
 
 
 ## ManagingRepresentative
+
 > Representative that manages a customer
+
 ### Fields
 - manager: [`Name!`](API-Object#name)
 - status: [`ManagingRepresentativeStatus!`](API-ENUM#managingrepresentativestatus)
@@ -5289,10 +5643,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Markdown
+
 > Markdown type
 > Extends external type.
+
 ### Fields
-- expandedMarkdown: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- expandedMarkdown: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Returns strings with markdown with \[link=titleNumber\]...\[/link\] embedded with rendered markdown so that links could be
 > be displayed on mobile clients.
 >   
@@ -5305,7 +5661,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-- markdown: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- markdown: [`String!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: adsProvider
@@ -5313,7 +5669,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-- plaidHtml: [`String`](API-SCALAR#builtin-graphql-scalars)
+- plaidHtml: [`String`](API-Scalar#builtin-graphql-scalars)
 > HTML optimized for PLAID. Renders consts as links with the const display text. Titles are localized according to localization headers.
 > 
 > ---------------------
@@ -5323,7 +5679,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-api-gateway-external
-- plainText: [`String`](API-SCALAR#builtin-graphql-scalars)
+- plainText: [`String`](API-Scalar#builtin-graphql-scalars)
 > The text with most formatting removed and const links replaced with const text. Titles are localized according to localization headers.
 > 
 > ---------------------
@@ -5358,6 +5714,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MarkdownEntity
+
 ### Possible Types
 - [`Company`](API-Object#company)
 - [`Name`](API-Object#name)
@@ -5367,6 +5724,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MarkdownSlotCallToAction
+
 ### Fields
 - markdown: [`LocalizedMarkdown`](API-Object#localizedmarkdown)
 > Specifies the localized markdown content for this CTA
@@ -5381,9 +5739,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MarkdownTextAreaFieldConstraints
+
 > Defines a standard shape for vending form constraints for a markdown-enabled text area input.
 > Currently the same as text area constraints but in future may include markdown-specific constraints such as
 > allowed/forbidden markdown tags.
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies if the customer must provide a non-empty (ie not null or empty string) value
@@ -5396,23 +5756,26 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MediaServiceImage
+
 > A generic implementation of the ImageObject
+
 ### Fields
 - accessibilityText: [`CommonLocalizedDisplayableConcept`](API-Object#commonlocalizeddisplayableconcept)
 > Text alternative description of the image for screen reader accessibility.
 - fileType: [`ImageFileType`](API-ENUM#imagefiletype)
 > Type delineation so that clients are able to determine how to handle the delivered asset.
-- height: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Original height of the image resource, in pixels.
-- url: [`String`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String`](API-Scalar#builtin-graphql-scalars)
 > URL for the image resource.
-- width: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Original height of the image resource, in pixels.
 
 [Return to Top](#objects)
 
 
 ## Metacritic
+
 ### Fields
 - metascore: [`Metascore!`](API-Object#metascore)
 - reviews: [`MetacriticReviewConnection`](API-Object-Connection#metacriticreviewconnection)
@@ -5422,26 +5785,30 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MetacriticReview
+
 ### Fields
 - quote: [`LocalizedString`](API-Object#localizedstring)
-- reviewer: [`String`](API-SCALAR#builtin-graphql-scalars)
-- score: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- site: [`String`](API-SCALAR#builtin-graphql-scalars)
+- reviewer: [`String`](API-Scalar#builtin-graphql-scalars)
+- score: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- site: [`String`](API-Scalar#builtin-graphql-scalars)
 - url: [`URL`](API-Scalar#url)
 
 [Return to Top](#objects)
 
 
 ## Metascore
+
 ### Fields
-- reviewCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- score: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- reviewCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- score: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## MeterEvent
+
 > Event that should be noted with meter
+
 ### Fields
 - title: [`Title`](API-Object#title)
 > Title of an event that should be noted with meter
@@ -5452,11 +5819,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MeterRankChange
+
 ### Fields
 - changeDirection: [`MeterRankChangeDirection!`](API-ENUM#meterrankchangedirection)
 > Indicates whether the current rank is better (UP), worse (DOWN),
 > or unchanged (FLAT) from the previous rank
-- difference: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- difference: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > An integer indicating the difference between the current
 > and previous rank
 
@@ -5464,20 +5832,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MeterRankingHistoryEntry
+
 ### Fields
 - date: [`Date`](API-Scalar#date)
 > Timestamp of a meter ranking in the form of YYYY-MM-DD
 - events: [`[MeterEvent]`](API-Object#meterevent)
 > Events on a certain date that should be noted with meter
-- rank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- rank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > IMDbPro meter ranking of item on a certain date
 
 [Return to Top](#objects)
 
 
 ## MeterRestriction
+
 > Restriction information applied to Meter.
 > By default, restriction will be based on IMDbPro entitlements.
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
@@ -5489,25 +5860,30 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## MetricDimension
+
 > A container for metric dimension data
+
 ### Fields
-- name: [`String`](API-SCALAR#builtin-graphql-scalars)
-- value: [`String`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String`](API-Scalar#builtin-graphql-scalars)
+- value: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## MiscellaneousCreditAttribute
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ModifiedBy
+
 > The customer that modified the known for category and their role for consumption by IMDb admins
+
 ### Fields
 - role: [`UserRole!`](API-ENUM#userrole)
 > The role of the user modifying the known for of this company
@@ -5516,20 +5892,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Money
+
 ### Fields
-- amount: [`Float!`](API-SCALAR#builtin-graphql-scalars)
+- amount: [`Float!`](API-Scalar#builtin-graphql-scalars)
 > Amount of money
-- currency: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- currency: [`String!`](API-Scalar#builtin-graphql-scalars)
 > ISO-4217 alphabetic currency codes.  See: http://www.currency-iso.org/
 
 [Return to Top](#objects)
 
 
 ## MultiLinkCallToAction
+
 > This is a multi-link CallToAction that may contain two action lists: abbreviatedActions and standardActions.
 > The client will decide which action list to use when displaying the actions. For example, the client may choose
 > to display the abbreviatedActions on devices with small screens, while using standardActions on devices with
 > larger screens. A responsive solution may utilize both action lists.
+
 ### Fields
 - abbreviatedActions: [`[NamedActionLink]`](API-Object#namedactionlink)
 > Provides an abbreviated list of action links for this CallToAction.
@@ -5552,8 +5931,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Name
+
 > Name type
 > Extends external type.
+
 ### Fields
 - age: [`AgeDetails`](API-Object#agedetails)
 > Person's age
@@ -5661,7 +6042,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- canonicalUrl: [`String`](API-SCALAR#builtin-graphql-scalars)
+- canonicalUrl: [`String`](API-Scalar#builtin-graphql-scalars)
 > A full URL to see the name on www.imdb.com
 > 
 > ---------------------
@@ -6080,7 +6461,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: bugle
@@ -6116,7 +6497,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isClaimed: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isClaimed: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > True if this name page is considered claimed.
 > 
 > Throws UNAUTHENTICATED if not logged in
@@ -6569,17 +6950,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameAka
+
 > Aka details
+
 ### Fields
 - displayableProperty: [`DisplayableNameAkaProperty!`](API-Object#displayablenameakaproperty)
 > The alternative name as a displayable property
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The alternative name
 
 [Return to Top](#objects)
 
 
 ## NameBio
+
 ### Fields
 - author: [`Markdown`](API-Object#markdown)
 > The bio author. Optional as it will be null for auto generated bios
@@ -6587,7 +6971,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The category of bio
 - displayableArticle: [`DisplayableArticle`](API-Object#displayablearticle)
 > The bio as displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique ID for this bio item
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the bio text
@@ -6598,29 +6982,27 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameBioCategory
+
 > A category of person's bio describing the type of bio, e.g. 'auto-generated', 'mini-bio'
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NameCreditCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NameCreditCategoryWithCredits
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 - credits: [`NameCreditConnection`](API-Object-Connection#namecreditconnection)
@@ -6629,7 +7011,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameCreditSummary
+
 > Summary of the name credits.
+
 ### Fields
 - categories: [`[CreditCategorySummary]`](API-Object#creditcategorysummary)
 > List of categories the name has credits on
@@ -6646,7 +7030,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameDisplayPreferences
+
 > Page display preferences (e.g. whether to hide awards, biography, etc.)
+
 ### Fields
 - akas: [`NameDisplayVisibilityLevel!`](API-ENUM#namedisplayvisibilitylevel)
 > Visibility setting for 'also known as'
@@ -6661,6 +7047,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameFilmBiography
+
 ### Fields
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
 - displayableProperty: [`DisplayableNameFilmBiographyProperty!`](API-Object#displayablenamefilmbiographyproperty)
@@ -6672,6 +7059,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameHeight
+
 ### Fields
 - displayableProperty: [`DisplayableNameHeightProperty!`](API-Object#displayablenameheightproperty)
 > The name's height as a displayable property, e.g. '6′ 4″ (1.93 m)', with imperial provided for customers in the
@@ -6683,6 +7071,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameKnownFor
+
 ### Fields
 - credit: [`Credit!`](API-Object#credit)
 > The credit this name is known for
@@ -6694,24 +7083,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameKnownForRestriction
+
 > Restriction information applied to KnownFor
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## NameManagedData
+
 > Name data that provides additional context exclusively for name owner or authorized managers
+
 ### Fields
 - automaticFeaturedImages: [`[Image]`](API-Object#image)
 > Automatic featured images to use if customer does not manually select with max limit 6
@@ -6762,10 +7152,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameManagingPermissionRequestResponse
+
 > A request sent from a rep to a client to ask for managing permission
 > Notes: it is the return type of a query field
+
 ### Fields
-- isValid: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isValid: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if permission request is valid (not expired, not yet approved or denied by target, etc.)
 - requester: [`Name!`](API-Object#name)
 - target: [`Name!`](API-Object#name)
@@ -6774,14 +7166,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameMeta
+
 ### Fields
-- canonicalId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- canonicalId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - publicationStatus: [`PublicationStatus!`](API-ENUM#publicationstatus)
 
 [Return to Top](#objects)
 
 
 ## NameMetadata
+
 ### Fields
 - nameCreditCategories: [`[NameCreditCategory!]!`](API-Object#namecreditcategory)
 > All the name credit categories
@@ -6790,8 +7184,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameMeterRanking
+
 ### Fields
-- currentRank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- currentRank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The current IMDbPro StarMeter ranking of the name. A lower value is better.
 > Ranking information beyond 5000 requires entitlement proving Pro subscription.
 - rankChange: [`MeterRankChange`](API-Object#meterrankchange)
@@ -6802,6 +7197,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameMeterRankingHistory
+
 ### Fields
 - bestRank: [`MeterRankingHistoryEntry`](API-Object#meterrankinghistoryentry)
 > The best historical IMDbPro StarMeter ranking of a name. 
@@ -6815,10 +7211,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## NameOtherWork
+
 ### Fields
 - category: [`NameOtherWorkCategory`](API-Object#nameotherworkcategory)
 > Type of the Other Work item
@@ -6826,7 +7220,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Other work as displayable property
 - fromDate: [`Date`](API-Scalar#date)
 > Start date of the OtherWork item
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - text: [`Markdown!`](API-Object#markdown)
 > The details of the work this person was involved in
 - toDate: [`Date`](API-Scalar#date)
@@ -6836,30 +7230,33 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameOtherWorkCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > id will be the same as text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NamePersonalLocation
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ID of the location
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- latitude: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- longitude: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- latitude: [`String!`](API-Scalar#builtin-graphql-scalars)
+- longitude: [`String!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text of the location, e.g. 'Sydney, Australia'
 
 [Return to Top](#objects)
 
 
 ## NamePersonalLocationMetadata
+
 ### Fields
-- limit: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- limit: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The maximum number of values a customer can have for personal locations
 - validValues: [`[NamePersonalLocation!]!`](API-Object#namepersonallocation)
 > All valid values for personal locations
@@ -6868,15 +7265,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NamePersonalLocations
+
 ### Fields
 - locations: [`[NamePersonalLocation!]!`](API-Object#namepersonallocation)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of personal locations
 
 [Return to Top](#objects)
 
 
 ## NamePortrayal
+
 ### Fields
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
 - displayableProperty: [`DisplayableNamePortrayalProperty!`](API-Object#displayablenameportrayalproperty)
@@ -6888,15 +7287,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NamePrintBiography
+
 ### Fields
 - authors: [`[Markdown]`](API-Object#markdown)
 > Text describing the authors for this book
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
 - displayableProperty: [`DisplayableNamePrintBiographyProperty!`](API-Object#displayablenameprintbiographyproperty)
 > The biographical book as a displayable property
-- isbn: [`String`](API-SCALAR#builtin-graphql-scalars)
+- isbn: [`String`](API-Scalar#builtin-graphql-scalars)
 > The ISBN number, without hyphens, corresponding to the biography book. Can be ISBN-10 or ISBN-13.
-- publisher: [`String`](API-SCALAR#builtin-graphql-scalars)
+- publisher: [`String`](API-Scalar#builtin-graphql-scalars)
 > Information about the publisher.
 - title: [`PublicityListingTitleText`](API-Object#publicitylistingtitletext)
 > The title of the biographical book.
@@ -6905,12 +7305,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameProfession
+
 > A NameProfession is a type of work that someone wants to be known for doing on an ongoing basis.
 > For example a “Makeup Artist”.
 > 
 > All fields are marked as nullable in case of invalid graphlet cross-link - in practice these should never be null.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The profession ID e.g. amzn1.imdb.profession.1.2.3
 > 
 > ---------------------
@@ -6920,7 +7322,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isCustomerSelectable: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isCustomerSelectable: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Flags whether this profession can be selected by customers in menus during contribution or search.
 > Staff-only professions like 'Monarch of the United Kingdom' are false. 
 > Undefined values will be treated as false
@@ -6967,10 +7369,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameQuote
+
 ### Fields
 - displayableArticle: [`DisplayableArticle`](API-Object#displayablearticle)
 > The quote as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
 - text: [`Markdown!`](API-Object#markdown)
 
@@ -6978,6 +7381,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameRecommendation
+
 ### Fields
 - explanation: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Explanation for why we recommend this name, to comply with privacy laws
@@ -6987,20 +7391,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameRecommendations
+
 ### Fields
 - names: [`NameRecommendationConnection`](API-Object-Connection#namerecommendationconnection)
-- refTag: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTag: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NameRelation
+
 ### Fields
 - birthDate: [`DisplayableDate`](API-Object#displayabledate)
 > Date of Birth for the related person
 - genderIdentity: [`GenderIdentity`](API-Object#genderidentity)
 > Gender of the related person
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Relation ID, e.g. rs0023922
 - relationName: [`RelationName`](API-Object#relationname)
 > Details of the relative of this name.
@@ -7011,15 +7417,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameRelationType
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NameRepresentation
+
 ### Fields
 - agency: [`Agency`](API-Object#agency)
 > The company representing this name, if there is one
@@ -7027,7 +7435,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Either agency or independentRepresentative will have data but not both
 - client: [`Name!`](API-Object#name)
 > The name being represented
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An obfuscated persistent id to uniquely identify this data
 - independentRepresentative: [`Name`](API-Object#name)
 > Someone representing this name but not associated with a company.
@@ -7040,18 +7448,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameSearchIndexing
+
 ### Fields
-- disableIndexing: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- disableIndexing: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag that indicates whether IMDb should set the `noIndex` tag on pages for this name.
 
 [Return to Top](#objects)
 
 
 ## NameSpouse
+
 ### Fields
 - attributes: [`[SpouseAttributes]`](API-Object#spouseattributes)
 > Attributes that describe the spouse relationship
-- current: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- current: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates if this is the current spouse
 - displayableProperty: [`DisplayableNameSpouseProperty!`](API-Object#displayablenamespouseproperty)
 > Spouse displayable property
@@ -7064,25 +7474,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameText
+
 ### Fields
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NameToTitleAttachment
+
 > Details about an attachment event, i.e. when a name is attached to a title
+
 ### Fields
 - attachmentTime: [`DateTime!`](API-Scalar#datetime)
 > The time (in ISO 8601 format) that the name-to-title attachment was published
 > 
 > e.g. '2020-06-23T15:41:18.243Z'
-- characterList: [`[String!]!`](API-SCALAR#builtin-graphql-scalars)
+- characterList: [`[String!]!`](API-Scalar#builtin-graphql-scalars)
 > If the attached name is in the cast of the title, this list contains the
 > names of the characters they are credited as
 - creditCategories: [`[CreditCategory!]!`](API-Object#creditcategory)
 > The attached name's credited professions in the title
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique Id associated with this attachment event
 - name: [`Name!`](API-Object#name)
 > The name in this name to title attachment
@@ -7093,12 +7506,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameTrivia
+
 ### Fields
 - date: [`Date`](API-Scalar#date)
 > Date of the Trivia item
 - displayableArticle: [`DisplayableArticle`](API-Object#displayablearticle)
 > The trivia as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > trivia Voting summary
 - text: [`Markdown!`](API-Object#markdown)
@@ -7108,15 +7522,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NameWeight
+
 ### Fields
 - unit: [`WeightUnit!`](API-ENUM#weightunit)
-- value: [`Float!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`Float!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NamedActionLink
+
 > Generic type for an action link which has a unique name, url, and optionally associated label (localized text)
+
 ### Fields
 - actionName: [`ActionLinkName!`](API-Scalar#actionlinkname)
 > The name for this action link. Each action link in a list will have a unique name assigned.
@@ -7124,49 +7541,55 @@ These may have fields, arguments, or a collection of other types. If they have `
 - label: [`CallToActionText`](API-Object#calltoactiontext)
 > Optional label (localized text) to associate with URL.
 > The label could be used with a button, text link, or other UI component.
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The URL for the action link
 
 [Return to Top](#objects)
 
 
 ## NegativeFormat
+
 > A negative format, along with any attributes. For example, we could have 70MM film that was used for the IMAX and IMAX3D
 > versions.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Negative format as displayable property
-- negativeFormat: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- negativeFormat: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The negative format
 
 [Return to Top](#objects)
 
 
 ## NegativeFormats
+
 > Negative formats for this title.
+
 ### Fields
 - items: [`[NegativeFormat!]!`](API-Object#negativeformat)
 > The list of negative format items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of negative format items
 
 [Return to Top](#objects)
 
 
 ## News
+
 > News details
+
 ### Fields
 - articleTitle: [`Markdown!`](API-Object#markdown)
 > The title text of this news article
-- byline: [`String`](API-SCALAR#builtin-graphql-scalars)
+- byline: [`String`](API-Scalar#builtin-graphql-scalars)
 > The byline of this news article
 - date: [`Date!`](API-Scalar#date)
 > The date of this news article
-- externalUrl: [`String`](API-SCALAR#builtin-graphql-scalars)
+- externalUrl: [`String`](API-Scalar#builtin-graphql-scalars)
 > A direct link to the article on an external news site (if available)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique persistent ID for this news article
 - image: [`Image`](API-Object#image)
 > An image associated with this news article
@@ -7182,22 +7605,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## NewsCategoryMetadata
+
 > Additional metadata about NewsCategory enum values
+
 ### Fields
 - category: [`NewsCategory!`](API-ENUM#newscategory)
 > The NewsCategory enum value that corresponds to this metadata
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NewsEntity
+
 ### Possible Types
 - [`Company`](API-Object#company)
 - [`Name`](API-Object#name)
@@ -7207,65 +7630,72 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NewsLink
+
 ### Fields
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## NewsRestriction
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## NewsSource
+
 > A news source
+
 ### Fields
-- description: [`String`](API-SCALAR#builtin-graphql-scalars)
+- description: [`String`](API-Scalar#builtin-graphql-scalars)
 > Text description of the source, which is only populated if homepage is undefined
 - homepage: [`NewsLink`](API-Object#newslink)
 > Link to the homepage of the site (if available)
 - icon: [`NewsSourceIconImage`](API-Object#newssourceiconimage)
 > The icon associated with this news source
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique persistent ID for this news source
-- trustedSource: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- trustedSource: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Field to indicate that this news source has been verified to be a trusted news source by IMDb
 
 [Return to Top](#objects)
 
 
 ## NewsSourceIconImage
+
 ### Fields
-- height: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Height of the icon image, in pixels
-- url: [`String`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String`](API-Scalar#builtin-graphql-scalars)
 > URL of the NewsSource icon image
-- width: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Width of the icon image, in pixels
 
 [Return to Top](#objects)
 
 
 ## NickName
+
 ### Fields
 - displayableProperty: [`DisplayableNickNameProperty!`](API-Object#displayablenicknameproperty)
 > The nickname as a displayable property
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Nomination
+
 ### Fields
 - award: [`NominationAward`](API-Object#nominationaward)
 > The award this nomination is associated with
@@ -7337,7 +7767,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -7345,7 +7775,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isWinner: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isWinner: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Did the awarded entities win this award
 > 
 > ---------------------
@@ -7375,7 +7805,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- winningRank: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- winningRank: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The ranking of this nomination, when applicable.
 > 
 > ---------------------
@@ -7390,20 +7820,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NominationAward
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Award Id
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
 - nominationCategories: [`NominationsWithCategoryConnection`](API-Object-Connection#nominationswithcategoryconnection)
 > Nominations for an award grouped by its category
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Award name
 
 [Return to Top](#objects)
 
 
 ## NominationAwardedEntities
+
 ### Possible Types
 - [`AwardedCompanies`](API-Object#awardedcompanies)
 - [`AwardedNames`](API-Object#awardednames)
@@ -7413,6 +7845,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NominationEvent
+
 ### Fields
 - akas: [`[NominationEventAka!]!`](API-Object#nominationeventaka)
 > Other Event names by which this Event is known, default sort order is alphabetically
@@ -7422,7 +7855,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > A list of all the event's editions sorted by year, followed by
 > instanceWithinYear, with the most recent first (e.g. 2023, 2022 edition 2,
 > 2022 edition 1, ...)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - location: [`DisplayableLocation`](API-Object#displayablelocation)
 > The location of the event
 - name: [`NominationEventName!`](API-Object#nominationeventname)
@@ -7436,18 +7869,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## NominationEventAka
+
 ### Fields
-- endYear: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- endYear: [`Int`](API-Scalar#builtin-graphql-scalars)
 > End year associated with the event name
 - name: [`NominationEventName!`](API-Object#nominationeventname)
 > Name of the event
-- startYear: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- startYear: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Start year associated with the event name
 
 [Return to Top](#objects)
 
 
 ## NominationEventEdition
+
 ### Fields
 - awards: [`[NominationAward!]!`](API-Object#nominationaward)
 > A list of awards announced in an event edition e.g. 'Oscar'
@@ -7456,30 +7891,32 @@ These may have fields, arguments, or a collection of other types. If they have `
 > If event was a 1 day event endDate will be null.
 - event: [`NominationEvent!`](API-Object#nominationevent)
 > The event to which this edition is a part of, e.g. Academy Awards
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- instanceWithinYear: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- instanceWithinYear: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > A number that defines the sequence of editions within a year, starting with 1
 - trivia: [`[Markdown!]!`](API-Object#markdown)
 > List of trivia items related to the event edition with potential markdown links for movies/people
-- year: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The year this edition of the event took place
 
 [Return to Top](#objects)
 
 
 ## NominationEventName
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Type token
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text
 
 [Return to Top](#objects)
 
 
 ## NominationsWithCategory
+
 ### Fields
 - category: [`AwardCategory`](API-Object#awardcategory)
 > The category of the nomination e.g. 'Best Picture'. If no category exist for a nomination, category is returns null.
@@ -7490,21 +7927,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## OccupationValue
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## OpeningWeekendGross
+
 ### Fields
 - boxOfficeAreaType: [`BoxOfficeAreaType!`](API-Object#boxofficeareatype)
 > The BoxOfficeAreaType the gross is related to.
 - gross: [`BoxOfficeGross!`](API-Object#boxofficegross)
 > The opening weekend gross for the title within the area, between the start and end dates.
-- theaterCount: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- theaterCount: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The theater count for the title within the area, between the start and end dates.
 - weekendEndDate: [`Date!`](API-Scalar#date)
 > The last day of the opening weekend for the title within the area.
@@ -7514,23 +7953,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## PaginatedTitles
+
 ### Fields
-- paginationToken: [`String`](API-SCALAR#builtin-graphql-scalars)
+- paginationToken: [`String`](API-Scalar#builtin-graphql-scalars)
 - titles: [`[Title!]!`](API-Object#title)
 
 [Return to Top](#objects)
 
 
 ## PaginatedVideos
+
 ### Fields
-- paginationToken: [`String`](API-SCALAR#builtin-graphql-scalars)
+- paginationToken: [`String`](API-Scalar#builtin-graphql-scalars)
 > The pagination token. Use this value as the token parameter on the
 > next call to get the next page of results
 - videos: [`[Video!]!`](API-Object#video)
@@ -7540,7 +7975,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ParentsGuide
+
 > Parents guides for a given title
+
 ### Fields
 - categories: [`[ParentsGuideCategorySummary]`](API-Object#parentsguidecategorysummary)
 - guideItems: [`ParentsGuideConnection`](API-Object-Connection#parentsguideconnection)
@@ -7549,20 +7986,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ParentsGuideCategory
+
 > Parents guide category details
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Parents guide category ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable text type of the parents guide category, e.g. 'Violence & Gore'
 
 [Return to Top](#objects)
 
 
 ## ParentsGuideCategorySummary
+
 > Parents guide severity summary
+
 ### Fields
 - category: [`ParentsGuideCategory!`](API-Object#parentsguidecategory)
 > Category for the guide, e.g. 'Violence & Gore'
@@ -7572,13 +8013,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Displayable severity of this category
 - severityBreakdown: [`[SeverityLevel]`](API-Object#severitylevel)
 > A breakdown of the severity levels for this category
-- totalSeverityVotes: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalSeverityVotes: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of users who voted on the severity levels in this category
 
 [Return to Top](#objects)
 
 
 ## ParentsGuideItem
+
 ### Fields
 - category: [`ParentsGuideCategory!`](API-Object#parentsguidecategory)
 > The category of parents guide, e.g. 'violenceGuide'
@@ -7600,7 +8042,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-contributors-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -7608,7 +8050,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isSpoiler: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Is this guide a spoiler
 > 
 > ---------------------
@@ -7653,23 +8095,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PersonalDetailsOutput
+
 ### Fields
-- countryOfResidence: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- countryOfResidence: [`ID`](API-Scalar#builtin-graphql-scalars)
 > Current country or region of user's residence. ID in ISO 3166 format.
 - dateOfBirth: [`Date`](API-Scalar#date)
 > User's date of birth in ISO-8601 format (YYYY-MM-DD)
-- gender: [`String`](API-SCALAR#builtin-graphql-scalars)
+- gender: [`String`](API-Scalar#builtin-graphql-scalars)
 > Currently set gender of user.
 
 [Return to Top](#objects)
 
 
 ## PersonalEmployment
+
 ### Fields
 - branch: [`CompanyBranch`](API-Object#companybranch)
 - company: [`Company!`](API-Object#company)
 - employeeContact: [`CompanyContactDetails`](API-Object#companycontactdetails)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - jobTitle: [`LocalizedString`](API-Object#localizedstring)
 - name: [`Name!`](API-Object#name)
 - occupation: [`OccupationValue`](API-Object#occupationvalue)
@@ -7677,24 +8121,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## PlaidOverride
+
 > Key-value pair for PLAID overrides, formatted as a PLAID CSS property and its value
 > (e.g. { key: "baseAltShade1", value: "#0f0f0f" })
+
 ### Fields
-- key: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- key: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The key for the PLAID override
-- value: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The value for the PLAID override
 
 [Return to Top](#objects)
 
 
 ## PlaybackURL
+
 > Represents a single URL that can be used for video playback. Contains the mime type and
 > definition of content behind the URL.
+
 ### Fields
 - displayName: [`LocalizedString!`](API-Object#localizedstring)
 > A description of playback experience suitable for displaying to the customer to
@@ -7715,8 +8160,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Plot
+
 ### Fields
-- author: [`String`](API-SCALAR#builtin-graphql-scalars)
+- author: [`String`](API-Scalar#builtin-graphql-scalars)
 > The name of the plot's author. This field is not required as it can be null for an anonymous author.
 > 
 > ---------------------
@@ -7736,7 +8182,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-contributors-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -7744,7 +8190,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isSpoiler: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Whether this plot contains spoilers
 > 
 > ---------------------
@@ -7817,7 +8263,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PlotRestriction
+
 > Information about restrictions applied to plot
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
@@ -7829,6 +8277,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Poll
+
 ### Fields
 - answers: [`PollAnswersConnection!`](API-Object-Connection#pollanswersconnection)
 > Answers for the poll, by default it returns the list in a consistent order defined by the author.
@@ -7860,7 +8309,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- createdFromListId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- createdFromListId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The id of the list that the poll is created from.
 > Required for legacy pollId to listId redirection.
 > 
@@ -7891,7 +8340,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: polls
@@ -7899,7 +8348,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- isClosed: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isClosed: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether the poll is closed for voting.
 > Closed polls and its results can be viewed but not voted on.
 > 
@@ -7950,7 +8399,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- totalVotes: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalVotes: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total vote count on the poll across all answers.
 > 
 > ---------------------
@@ -7975,7 +8424,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PollAdminActivity
+
 > Entity type to represent a poll admin activity on the poll.
+
 ### Fields
 - action: [`PollAdminAction!`](API-ENUM#polladminaction)
 > The actual action made on the poll (create/sync).
@@ -7990,22 +8441,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PollAnswer
+
 ### Fields
-- answerIndex: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- answerIndex: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Integer index of this answer in the poll. Defined by the poll author.
 > Answer indices are not subject to ever change.
 - description: [`Markdown`](API-Object#markdown)
 > Optional description of the answer.
 - item: [`AnswerItem!`](API-Object#answeritem)
-- votePercentage: [`Float!`](API-SCALAR#builtin-graphql-scalars)
+- votePercentage: [`Float!`](API-Scalar#builtin-graphql-scalars)
 > Percentage of total votes on this answer.
-- votes: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- votes: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of votes for this answer.
 
 [Return to Top](#objects)
 
 
 ## PollPrimaryImage
+
 ### Fields
 - image: [`Image!`](API-Object#image)
 
@@ -8013,6 +8466,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PollQuestion
+
 ### Fields
 - originalText: [`Markdown!`](API-Object#markdown)
 
@@ -8020,11 +8474,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PollVote
+
 > Entity type to represent a vote on the poll.
+
 ### Fields
 - answer: [`AnswerItem!`](API-Object#answeritem)
 > The answer item of vote.
-- answerIndex: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- answerIndex: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Integer index of this answer in the poll.
 - poll: [`Poll!`](API-Object#poll)
 > The poll on which the vote was made.
@@ -8036,22 +8492,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## PrestigiousAwardSummary
+
 ### Fields
 - awardNomination: [`AwardNomination!`](API-Object#awardnomination)
-- nominations: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- wins: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- nominations: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- wins: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## PrimaryProfession
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 - profession: [`Profession`](API-Object#profession)
@@ -8060,8 +8512,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PrimaryWatchOption
+
 ### Fields
-- additionalWatchOptionsCount: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- additionalWatchOptionsCount: [`Int`](API-Scalar#builtin-graphql-scalars)
 > Number provided when there are multiple watch options
 - watchOption: [`WatchOption!`](API-Object#watchoption)
 
@@ -8069,19 +8522,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PrincipalCreditsForCategory
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 > Category (e.g. 'Producer' or 'Actor')
 - credits: [`[Credit!]!`](API-Object#credit)
 - restriction: [`CreditRestriction`](API-Object#creditrestriction)
 > Restriction related information if exists for the category
-- totalCredits: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalCredits: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of (principal and non-principal) credits in this category including uncredited credits
 
 [Return to Top](#objects)
 
 
 ## PrincipalCreditsForGrouping
+
 ### Fields
 - credits: [`[CreditV2!]!`](API-Object#creditv2)
 > Returns credits within this grouping.
@@ -8102,49 +8557,54 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Groupings not in the predefined list are sorted after all listed groupings.
 - restriction: [`CreditRestriction`](API-Object#creditrestriction)
 > Restriction related information if exists for the grouping
-- totalCredits: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalCredits: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of (principal and non-principal) credits in this grouping
 
 [Return to Top](#objects)
 
 
 ## PrintedFormat
+
 > A printed format, along with any attributes. For example, the BluRay version is 1080p.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Printed format as displayable property
-- printedFormat: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- printedFormat: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The printed format
 
 [Return to Top](#objects)
 
 
 ## PrintedFormats
+
 > Printed formats for this title.
+
 ### Fields
 - items: [`[PrintedFormat!]!`](API-Object#printedformat)
 > The list of printed format items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of printed format items
 
 [Return to Top](#objects)
 
 
 ## PrivacyDirectives
+
 ### Fields
-- avlTcfString: [`String`](API-SCALAR#builtin-graphql-scalars)
+- avlTcfString: [`String`](API-Scalar#builtin-graphql-scalars)
 > Encoded consent token using amazon vendor list.
-- crossUseString: [`String`](API-SCALAR#builtin-graphql-scalars)
+- crossUseString: [`String`](API-Scalar#builtin-graphql-scalars)
 > Encoded token for data sharing and cross-use.
-- directivesCookie: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- directivesCookie: [`String!`](API-Scalar#builtin-graphql-scalars)
 > base64 encoded json representation of the privacy directives
 > e.g. eyJkZWNpc2lvbiI6ICJBQ0NFUFRfQUxMIiwicHVycG9zZXMiOiBbMSwgMiwgM10sInZlbmRvcnMiOiBbMywgNSwgN119
 >      Decoded: {"gvlTcfString":"ABCD","avlTcfString":"EFGH",etc}
 - expirationDate: [`DateTime!`](API-Scalar#datetime)
 > The time after which the privacy directives need to be refreshed.
-- gvlTcfString: [`String`](API-SCALAR#builtin-graphql-scalars)
+- gvlTcfString: [`String`](API-Scalar#builtin-graphql-scalars)
 > Encoded IAB TCFv2 (Transparency and Consent Framework) token. Uses IAB global vendor list.
 - purposes: [`[GranularDirective]`](API-Object#granulardirective)
 > Granular purpose-level directives from customized privacy preferences
@@ -8157,6 +8617,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PrivacyDirectivesOutput
+
 ### Fields
 - directives: [`PrivacyDirectives`](API-Object#privacydirectives)
 > Contains the privacy directives that must be enforced for the user
@@ -8167,6 +8628,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PrivacyPrompt
+
 ### Fields
 - acceptButtonLabel: [`PrivacyPromptText!`](API-Object#privacyprompttext)
 > Localized text for the accept button. Button sets PrivacyPromptAction in `respondToPrivacyPrompt` mutation
@@ -8174,22 +8636,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Localized text for the customize button. If is null do not display button
 - customizeUrl: [`URL!`](API-Scalar#url)
 > A url from which the user can customize their associated privacy preferences.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the privacy prompt and its associated terms
 - promptMarkdown: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Gives the localized markdown for this privacy prompt.
 - rejectButtonLabel: [`PrivacyPromptText!`](API-Object#privacyprompttext)
 > Localized text for the reject button. Button sets PrivacyPromptAction in `respondToPrivacyPrompt` mutation
-- showPromptOnPageLoad: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- showPromptOnPageLoad: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the prompt should be shown on page load.
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## PrivacyPromptOutput
+
 ### Fields
 - expirationDate: [`DateTime!`](API-Scalar#datetime)
 > This is the time at which we should
@@ -8204,52 +8664,61 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PrivacyPromptText
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ProStatus
+
 > ProStatus: contains related pro subscription information.
 > 
 > Note: the Pro subscription status is published via Pro subscription service,
 > and may be out of sync with the customer's actual subscription
+
 ### Fields
-- hasSubscription: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- hasSubscription: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Process
+
 > A process used for the film, along with any attributes. For example, CinemaScope may have been used for the IMAX and
 > IMAX3D versions.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Process as displayable property
-- process: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- process: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The process
 
 [Return to Top](#objects)
 
 
 ## Processes
+
 > Processes for this title.
+
 ### Fields
 - items: [`[Process!]!`](API-Object#process)
 > The list of process items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of process items
 
 [Return to Top](#objects)
 
 
 ## ProductionAnnouncement
+
 > Official announcements related to a title
+
 ### Fields
 - comment: [`ProductionAnnouncementComment`](API-Object#productionannouncementcomment)
 - date: [`Date!`](API-Scalar#date)
@@ -8258,16 +8727,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProductionAnnouncementComment
+
 > Additional information relating to a title's announcement (e.g. a press release link)
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ProductionBudget
+
 ### Fields
 - budget: [`Money!`](API-Object#money)
 
@@ -8275,6 +8747,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProductionDate
+
 ### Fields
 - attributes: [`[DisplayableAttribute]`](API-Object#displayableattribute)
 > Additional attributes (e.g. 'live broadcast')
@@ -8287,26 +8760,29 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProductionStage
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Production stage text, e.g. 'In Development', 'Pre-Production', 'Released', etc.
 
 [Return to Top](#objects)
 
 
 ## ProductionStatus
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Production status text, e.g. 'Filming', 'Development Unknown', 'Abandoned', etc.
 
 [Return to Top](#objects)
 
 
 ## ProductionStatusDetails
+
 ### Fields
 - announcements: [`[ProductionAnnouncement]`](API-Object#productionannouncement)
 - currentProductionStage: [`ProductionStage!`](API-Object#productionstage)
@@ -8317,6 +8793,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProductionStatusHistory
+
 ### Fields
 - comment: [`ProductionStatusHistoryComment`](API-Object#productionstatushistorycomment)
 > An optional user-displayable string providing additional information or
@@ -8333,50 +8810,56 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProductionStatusHistoryComment
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the displayable comment
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The comment display text
 
 [Return to Top](#objects)
 
 
 ## ProductionStatusHistoryRestriction
+
 > Information about restrictions applied to production status
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## Profession
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The primary profession
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## ProfessionCategory
+
 > Each NameProfession belongs to a ProfessionCategory.
 > For example, the Makeup Artist profession belongs to the “Makeup Department” ProfessionCategory.
 > 
 > All fields are marked as nullable in case of invalid graphlet cross-link - in practice these should never be null.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The profession category ID e.g. amzn1.imdb.professionCategory.1.2.3
 > 
 > ---------------------
@@ -8396,7 +8879,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- listOrder: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- listOrder: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The order to display this profession category when displaying a list of profession categories
 > 
 > ---------------------
@@ -8416,7 +8899,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- traits: [`[String]`](API-SCALAR#builtin-graphql-scalars)
+- traits: [`[String]`](API-Scalar#builtin-graphql-scalars)
 > The unordered set of traits associated with this profession category.
 > Traits are intended to be used as functional categorization markers for applying business logic.
 > 
@@ -8437,15 +8920,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ProfessionCount
+
 > Maps a number to a profession
+
 ### Fields
 - profession: [`NameProfession!`](API-Object#nameprofession)
-- totalCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ProfessionCountsSummary
+
 ### Fields
 - displayableCounts: [`LocalizedString!`](API-Object#localizedstring)
 > Display text associated with the map of profession counts
@@ -8457,14 +8943,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## PromotedVideoAd
+
 ### Fields
 - adFeedbackUrl: [`URL`](API-Scalar#url)
 > Ad feedback URL to be linked in the sponsored label of the ad
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The video id (viconst) associated with the Promoted Video Ad
 - thirdPartyTrackers: [`ThirdPartyTrackers!`](API-Object#thirdpartytrackers)
 > Third Party trackers as defined by the advertising customer
@@ -8475,10 +8959,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## PublicityArticle
+
 ### Fields
 - authors: [`[Markdown]`](API-Object#markdown)
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
@@ -8486,8 +8968,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 - displayableProperty: [`DisplayablePublicityListingProperty!`](API-Object#displayablepublicitylistingproperty)
 > The publicity listing as a displayable property
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- publication: [`String`](API-SCALAR#builtin-graphql-scalars)
-- reference: [`String`](API-SCALAR#builtin-graphql-scalars)
+- publication: [`String`](API-Scalar#builtin-graphql-scalars)
+- reference: [`String`](API-Scalar#builtin-graphql-scalars)
 - region: [`DisplayableCountry`](API-Object#displayablecountry)
 - title: [`PublicityListingTitleText`](API-Object#publicitylistingtitletext)
 
@@ -8495,6 +8977,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PublicityCategoryWithListings
+
 ### Fields
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
 - publicityListings: [`PublicityListingConnection`](API-Object-Connection#publicitylistingconnection)
@@ -8503,6 +8986,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PublicityInterview
+
 ### Fields
 - authors: [`[Markdown]`](API-Object#markdown)
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
@@ -8510,8 +8994,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 - displayableProperty: [`DisplayablePublicityListingProperty!`](API-Object#displayablepublicitylistingproperty)
 > The publicity listing as a displayable property
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- publication: [`String`](API-SCALAR#builtin-graphql-scalars)
-- reference: [`String`](API-SCALAR#builtin-graphql-scalars)
+- publication: [`String`](API-Scalar#builtin-graphql-scalars)
+- reference: [`String`](API-Scalar#builtin-graphql-scalars)
 - region: [`DisplayableCountry`](API-Object#displayablecountry)
 - title: [`PublicityListingTitleText`](API-Object#publicitylistingtitletext)
 
@@ -8519,25 +9003,30 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PublicityListingCategory
+
 > A category of publicity listings describing the nature of a subset of listings, e.g. 'Article'
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## PublicityListingTitleText
+
 ### Fields
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## PublicityListingType
+
 ### Fields
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
+
 ### Possible Types
 - [`NameFilmBiography`](API-Object#namefilmbiography)
 - [`NamePortrayal`](API-Object#nameportrayal)
@@ -8551,6 +9040,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PublicityMagazineCover
+
 ### Fields
 - authors: [`[Markdown]`](API-Object#markdown)
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
@@ -8558,8 +9048,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 - displayableProperty: [`DisplayablePublicityListingProperty!`](API-Object#displayablepublicitylistingproperty)
 > The publicity listing as a displayable property
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- publication: [`String`](API-SCALAR#builtin-graphql-scalars)
-- reference: [`String`](API-SCALAR#builtin-graphql-scalars)
+- publication: [`String`](API-Scalar#builtin-graphql-scalars)
+- reference: [`String`](API-Scalar#builtin-graphql-scalars)
 - region: [`DisplayableCountry`](API-Object#displayablecountry)
 - title: [`PublicityListingTitleText`](API-Object#publicitylistingtitletext)
 
@@ -8567,6 +9057,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PublicityPictorial
+
 ### Fields
 - authors: [`[Markdown]`](API-Object#markdown)
 - category: [`PublicityListingCategory!`](API-Object#publicitylistingcategory)
@@ -8574,8 +9065,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 - displayableProperty: [`DisplayablePublicityListingProperty!`](API-Object#displayablepublicitylistingproperty)
 > The publicity listing as a displayable property
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- publication: [`String`](API-SCALAR#builtin-graphql-scalars)
-- reference: [`String`](API-SCALAR#builtin-graphql-scalars)
+- publication: [`String`](API-Scalar#builtin-graphql-scalars)
+- reference: [`String`](API-Scalar#builtin-graphql-scalars)
 - region: [`DisplayableCountry`](API-Object#displayablecountry)
 - title: [`PublicityListingTitleText`](API-Object#publicitylistingtitletext)
 
@@ -8583,15 +9074,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## PushNotificationUserSettings
+
 > Push notification metadata for an authenticated user.
+
 ### Fields
-- pushNotificationUserId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- pushNotificationUserId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Push notification ID for the authenticated user.
 
 [Return to Top](#objects)
 
 
 ## QueryStubs
+
 ### Fields
 - matrix: [`Title`](API-Object#title)
 
@@ -8599,7 +9093,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RadioGroupFieldConstraints
+
 > Defines standard form constraints for a radio group type of input.
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies if the customer must select an option in the radio group
@@ -8608,21 +9104,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RankChange
+
 ### Fields
 - changeDirection: [`RankChangeDirection!`](API-ENUM#rankchangedirection)
 > Indicates whether the current rank is better (UP), worse (DOWN), or unchanged (FLAT) from the previous rank
-- difference: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- difference: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > A non-negative integer indicating the difference between the current and the previous ranks
 
 [Return to Top](#objects)
 
 
 ## RankedLifetimeBoxOfficeGross
+
 > The lifetime gross for the title within the relevant area.
+
 ### Fields
 - boxOfficeAreaType: [`BoxOfficeAreaType!`](API-Object#boxofficeareatype)
 > The BoxOfficeAreaType the gross is related to.
-- rank: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- rank: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The all-time rank for the title.
 - total: [`Money!`](API-Object#money)
 > The total amount the title made at the box office.
@@ -8630,31 +9129,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## Rating
+
 ### Fields
 - date: [`DateTime!`](API-Scalar#datetime)
-- value: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## RatingsBody
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The ratings body code.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the rating body.
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## RatingsExportDetail
+
 ### Fields
 - expiresOn: [`DateTime`](API-Scalar#datetime)
 > The date when the export becomes unavailable.
@@ -8663,26 +9159,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 - resultUrl: [`URL`](API-Scalar#url)
 - startedOn: [`DateTime!`](API-Scalar#datetime)
 - status: [`ExportStatus!`](API-Object#exportstatus)
-- totalExportedObjects: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- totalExportedObjects: [`Int`](API-Scalar#builtin-graphql-scalars)
 > number of objects in the export
 
 [Return to Top](#objects)
 
 
 ## RatingsPrivacy
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the ratings privacy setting
 - setting: [`RatingsPrivacySetting!`](API-ENUM#ratingsprivacysetting)
 > The ratings privacy setting.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Localized string value of ratings privacy setting.
 
 [Return to Top](#objects)
 
 
 ## RatingsResult
+
 ### Fields
 - title: [`Title!`](API-Object#title)
 - userRating: [`Rating`](API-Object#rating)
@@ -8698,47 +9196,53 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RatingsSummary
+
 ### Fields
-- aggregateRating: [`Float`](API-SCALAR#builtin-graphql-scalars)
+- aggregateRating: [`Float`](API-Scalar#builtin-graphql-scalars)
 - notificationText: [`LocalizedMarkdown`](API-Object#localizedmarkdown)
 > Optional notification text to be displayed about ratings summary.
 > Notification language will default to English for now
 - topRanking: [`TopRanking`](API-Object#topranking)
-- voteCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- voteCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## RatingsSummaryByCountry
+
 ### Fields
-- aggregate: [`Float!`](API-SCALAR#builtin-graphql-scalars)
+- aggregate: [`Float!`](API-Scalar#builtin-graphql-scalars)
 - country: [`Country!`](API-ENUM#country)
 - displayText: [`LocalizedString!`](API-Object#localizedstring)
 > Defaults to English for now
-- voteCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- voteCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Reaction
+
 > Defines the base Reaction type, holding a description and ID
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Obfuscated identifier for the localized reaction
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the display text
-- reactionId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- reactionId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique, readable identifier for the reaction
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > User-visible description of the reaction
 
 [Return to Top](#objects)
 
 
 ## ReactionSummary
+
 > Holds a reaction and its current count
+
 ### Fields
-- count: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- count: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Current reaction count
 - displayCount: [`LocalizedString!`](API-Object#localizedstring)
 > Count used for display purposes, utilizes truncation. For example '3200' will be truncated to '3.2k'
@@ -8749,13 +9253,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ReactionSummaryGroup
+
 > Defines a group of reactions
+
 ### Fields
-- aggregateCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- aggregateCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Sum of all reaction counts in the group
 - displayCount: [`LocalizedString!`](API-Object#localizedstring)
 > Count used for display purposes, utilizes truncation. For example '3200' will be truncated to '3.2k'
-- groupId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- groupId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the group.
 - reactionSummaries: [`[ReactionSummary!]!`](API-Object#reactionsummary)
 > List of reactions in the group, and their individual counts
@@ -8766,7 +9272,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ReactionsSummary
+
 > Defines list of Reaction Summary Groups
+
 ### Fields
 - reactionSummaryGroups: [`[ReactionSummaryGroup!]!`](API-Object#reactionsummarygroup)
 > Array of multiple groups of reactions
@@ -8778,6 +9286,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RecentlyViewedItem
+
 ### Possible Types
 - [`Company`](API-Object#company)
 - [`Name`](API-Object#name)
@@ -8787,18 +9296,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RecentlyViewedStatistics
+
 > Recent page view statistics for a given Pro claimed name page,
 > including a more detailed breakdown if available
+
 ### Fields
 - professionCountsSummary: [`ProfessionCountsSummary`](API-Object#professioncountssummary)
 > Summary of profession counts of people who viewed the page
-- uniquePageViewCount: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- uniquePageViewCount: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of unique customers who viewed the page
 
 [Return to Top](#objects)
 
 
 ## RecommendationExplanation
+
 ### Fields
 - title: [`Title!`](API-Object#title)
 
@@ -8806,6 +9318,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RedirectLink
+
 ### Fields
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > The text to display for the link
@@ -8816,17 +9329,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RefTag
+
 ### Fields
-- ep13nReftag: [`String`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- ep13nReftag: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## RelatedNews
+
 > Details of news items related to a particular article
+
 ### Fields
 - entity: [`NewsEntity!`](API-Object#newsentity)
 > Entity of the title, name, or company mentioned in the input article
@@ -8837,34 +9350,38 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RelationName
+
 ### Fields
 - displayableProperty: [`DisplayableRelationNameProperty!`](API-Object#displayablerelationnameproperty)
 > Relative displayable property as Markdown
 - name: [`Name`](API-Object#name)
 > Name association to the relative if the relative has an IMDb Name that is known
-- nameText: [`String`](API-SCALAR#builtin-graphql-scalars)
+- nameText: [`String`](API-Scalar#builtin-graphql-scalars)
 > Display name text as plain text
 
 [Return to Top](#objects)
 
 
 ## ReleaseDate
+
 ### Fields
 - attributes: [`[DisplayableAttribute]`](API-Object#displayableattribute)
 > Additional attributes
 - country: [`LocalizedDisplayableCountry`](API-Object#localizeddisplayablecountry)
-- day: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- day: [`Int`](API-Scalar#builtin-graphql-scalars)
 - displayableProperty: [`DisplayableTitleReleaseDateProperty!`](API-Object#displayabletitlereleasedateproperty)
 > The release date displayable property
-- month: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- month: [`Int`](API-Scalar#builtin-graphql-scalars)
 - restriction: [`ReleaseDateRestriction`](API-Object#releasedaterestriction)
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ReleaseDateRestriction
+
 > Information about restrictions applied to release date
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
@@ -8876,12 +9393,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## RepresentationRelationshipType
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An obfuscated persistent id to uniquely identify this data
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- relationshipTypeId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- relationshipTypeId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A non-localized, somewhat human readable string representing this relationship
 > type
 > 
@@ -8889,20 +9407,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 > way to represent this relationship type
 > 
 > Example: 'talentAgent'
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text for this relationship type - 'Talent Agent'
 
 [Return to Top](#objects)
 
 
 ## RestrictionExplanation
+
 > Restriction explanations
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Explanation id
 - reason: [`ContentRestrictionReason!`](API-ENUM#contentrestrictionreason)
 > Restriction reason for which explanation is about.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A human readable text string, intended to provide details of what is being
 > restricted e.g. Cast is limited to 5 for in-development titles.
 
@@ -8910,8 +9430,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Resume
+
 > All fields under this type are considered self-verified. This means that we accept the Pro customer's submission for
 >   their own name page at face value and display it on their page without any guarantees of its validity.
+
 ### Fields
 - additionalAwards: [`SelfVerifiedAwardConnection`](API-Object-Connection#selfverifiedawardconnection)
 > Self verified additional awards for this name.
@@ -8938,34 +9460,38 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ResumeAdditionalCreditsCategories
+
 ### Fields
 - categories: [`[ResumeAdditionalCreditsCategory!]!`](API-Object#resumeadditionalcreditscategory)
 > A list of categories for additional credits on a name page.
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of categories returned.
 
 [Return to Top](#objects)
 
 
 ## ResumeAdditionalCreditsCategory
+
 > These categories differ from normal credit categories and are specific to the
 >   unvetted additional credits pro customers can add to their resume.
+
 ### Fields
 - credits: [`[AdditionalCreditItem!]!`](API-Object#additionalcredititem)
 > A list of credits belonging to this category.
 > 
 > Ordered by ascending contribution date.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique identifier for the credit category.
 - title: [`LocalizedString!`](API-Object#localizedstring)
 > The displayable title for the category.
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits in this category.
 
 [Return to Top](#objects)
 
 
 ## ResumeDataItem
+
 ### Fields
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > The label for the data item.
@@ -8975,22 +9501,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## RetrieveAccountDataOutput
+
 ### Fields
 - fileMetadata: [`[FileMetadata!]!`](API-Object#filemetadata)
 > Returns the file metadata for the requested data. Will return one file.
 - message: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
-- success: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- success: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 - title: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 
 [Return to Top](#objects)
 
 
 ## Review
+
 > Cacheable except when query includes correctionLink and/or deletionLink fields.
+
 ### Fields
 - author: [`UserProfile`](API-Object#userprofile)
 > ---------------------
@@ -9000,7 +9526,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- authorRating: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- authorRating: [`Int`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: ratings
@@ -9038,7 +9564,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: kahlo
@@ -9064,7 +9590,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-contributors-tech
-- spoiler: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- spoiler: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: ratings
@@ -9109,22 +9635,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ReviewHelpfulness
+
 ### Fields
-- downVotes: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- score: [`Float!`](API-SCALAR#builtin-graphql-scalars)
-- upVotes: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- downVotes: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- score: [`Float!`](API-Scalar#builtin-graphql-scalars)
+- upVotes: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ReviewSummary
+
 ### Fields
-- originalText: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- originalText: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## ReviewText
+
 ### Fields
 - originalText: [`Markdown!`](API-Object#markdown)
 
@@ -9132,89 +9661,80 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Runtime
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - country: [`DisplayableCountry`](API-Object#displayablecountry)
 - displayableProperty: [`DisplayableTitleRuntimeProperty!`](API-Object#displayabletitleruntimeproperty)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- seconds: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- seconds: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Salary
+
 ### Fields
 - amount: [`Money`](API-Object#money)
 - attributes: [`[DisplayableAttribute]`](API-Object#displayableattribute)
 > The attributes/qualifiers of that salary
 - displayableProperty: [`DisplayableSalaryProperty!`](API-Object#displayablesalaryproperty)
 > The salary as a displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - title: [`Title!`](API-Object#title)
 > The title for which this salary applies.
 
 [Return to Top](#objects)
 
 
-## SavedSearchFilter
-### Fields
-- createdTimestamp: [`DateTime!`](API-Scalar#datetime)
-> The time when the filter was created
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
-> The name of the saved filter
-- saveId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-> Generated field, this will be unique under the same user and filter type.
-- type: [`SavedSearchFilterType!`](API-ENUM#savedsearchfiltertype)
-> The domain the filter applies to, such as Names, Titles etc.
-> The types available are defined in SavedSearchFilterType
-- updatedTimestamp: [`DateTime!`](API-Scalar#datetime)
-> The time when the filter was last updated
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
-> Url of the filter
-
 ## ScreeningDateTime
+
 > Date and time of a screening.
 > The screening time will be in the timezone of the Cinema.
+
 ### Fields
 - dateTime: [`DateTime!`](API-Scalar#datetime)
 > DateTime of the screening in ISO 8601 format.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this ScreeningDateTime.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the display text for the time of the screening.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the time of the screening.
 
 [Return to Top](#objects)
 
 
 ## SearchAwardCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Search-specific identifier for the award category for use in search filtering.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the display text returned for the award category
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Localized displayable name for the award category.
 
 [Return to Top](#objects)
 
 
 ## SearchAwardEvent
+
 ### Fields
 - awardCategories: [`[SearchAwardCategory]`](API-Object#searchawardcategory)
 > A selection of award categories specific to this event to be displayed as additional search filtering options.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The event const. For example, `ev0000003` is the id for Oscars.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the display text returned for the event
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Localized displayable name for the event.
 
 [Return to Top](#objects)
 
 
 ## SearchAwardEventOptions
+
 ### Fields
 - events: [`[SearchAwardEvent!]!`](API-Object#searchawardevent)
 > Collection of events and specific award categories to display as options for search.
@@ -9223,20 +9743,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SearchFacet
+
 ### Fields
-- filterId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- filterId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The value which can be used in a search constraint
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A globally unique identifier for this facet
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The count of entities associated with this facet
 
 [Return to Top](#objects)
 
 
 ## SearchMetadata
+
 ### Fields
 - advancedSearchAwardOptions: [`SearchAwardEventOptions!`](API-Object#searchawardeventoptions)
 > Curated list of award events and categories to use as filters for advanced search.
@@ -9245,6 +9767,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SeasonValueDisplayableProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
@@ -9252,6 +9775,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SectionCallToAction
+
 ### Fields
 - action: [`ActionLink!`](API-Object#actionlink)
 > Contains the action link data
@@ -9270,7 +9794,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelectFieldConstraints
+
 > Defines standard form constraints for a select / dropdown type of input,
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies if the customer must select an option in the dropdown/select menu
@@ -9279,14 +9805,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerified
+
 ### Fields
-- isSelfVerified: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSelfVerified: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Returns true if the item has been verified by the name owner
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedAward
+
 ### Fields
 - awardTitle: [`LocalizedString`](API-Object#localizedstring)
 > The title of the award.
@@ -9294,35 +9822,37 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Additional details about the award.
 - event: [`LocalizedString`](API-Object#localizedstring)
 > The name of the event for the award.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A unique identifier for a resume self-verified award.
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The year in which the award was received.
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedEducation
+
 ### Fields
 - degree: [`LocalizedString`](API-Object#localizedstring)
 > The degree that the person received.
 - details: [`LocalizedString`](API-Object#localizedstring)
 > Additional details about their education.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A unique identifier for the resume education item.
 - location: [`LocalizedString`](API-Object#localizedstring)
 > The location of the school
 - school: [`LocalizedString`](API-Object#localizedstring)
 > The name of the school.
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The year in which they completed their education.
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameAttribute
+
 ### Fields
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of individual values (different than values length, if it is constrained by 'limit' argument)
 - values: [`[SelfVerifiedNameAttributeValue!]!`](API-Object#selfverifiednameattributevalue)
 > The individual values matching input arguments (e.g. 'limit')
@@ -9331,10 +9861,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameAttributeMetadata
+
 ### Fields
-- allowFreeFormText: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- allowFreeFormText: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether this attribute allows free-form text value
-- limit: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- limit: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The maximum number of values a customer can have for this attribute. A null value means no limit
 - validValues: [`[SelfVerifiedNameAttributeValue]`](API-Object#selfverifiednameattributevalue)
 > All valid values for this attribute
@@ -9343,31 +9874,34 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameAttributeValue
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameAward
+
 ### Fields
 - details: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
 > Any additional details of the award
 - event: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this award item
 - name: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
-- year: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameCredit
+
 ### Fields
 - companyOrDirector: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this credit item
 - projectTitle: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - roleOrPosition: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
@@ -9377,25 +9911,28 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameCreditMetadata
+
 ### Fields
 - creditTypes: [`[SelfVerifiedNameCreditType!]!`](API-Object#selfverifiednamecredittype)
 > All credit types
-- limit: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- limit: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The maximum number of credits a customer can have for each credit type
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameCreditType
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameCreditTypeWithCredits
+
 ### Fields
 - creditType: [`SelfVerifiedNameCreditType!`](API-Object#selfverifiednamecredittype)
 - credits: [`SelfVerifiedNameCreditConnection`](API-Object-Connection#selfverifiednamecreditconnection)
@@ -9404,6 +9941,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameData
+
 ### Fields
 - accents: [`SelfVerifiedNameAttribute`](API-Object#selfverifiednameattribute)
 > The person's accents
@@ -9474,12 +10012,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 > 
 > Throws UNAUTHENTICATED if not logged in
 > \@entitlement(PRO_ANY_TIER)
-- hasValidPassport: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- hasValidPassport: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > True if the person has valid passport
 > 
 > Throws UNAUTHENTICATED if not logged in
 > \@entitlement(PRO_ANY_TIER)
-- isWillingToWorkUnpaid: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isWillingToWorkUnpaid: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > True if the person is willing to work unpaid
 > 
 > Throws UNAUTHENTICATED if not logged in
@@ -9579,20 +10117,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameEducation
+
 ### Fields
 - degree: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - details: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this education item
 - location: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - school: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
-- year: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedNameMetadata
+
 > Metadata for some self-verified name data attributes
+
 ### Fields
 - accent: [`SelfVerifiedNameAttributeMetadata`](API-Object#selfverifiednameattributemetadata)
 - athleticSkill: [`SelfVerifiedNameAttributeMetadata`](API-Object#selfverifiednameattributemetadata)
@@ -9625,9 +10166,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameReference
+
 ### Fields
 - contactInfo: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this reference item
 - name: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - relationship: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
@@ -9636,24 +10178,26 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedNameTraining
+
 ### Fields
 - details: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this training item
 - instructor: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - location: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - school: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 - type: [`SelfVerifiedNameAttributeValue`](API-Object#selfverifiednameattributevalue)
-- year: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SelfVerifiedReference
+
 ### Fields
 - contact: [`LocalizedString`](API-Object#localizedstring)
 > A contact value for this reference, can be a phone number, email address, etc.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A unique identifier for this reference item.
 - name: [`LocalizedString`](API-Object#localizedstring)
 > The name of their reference.
@@ -9664,9 +10208,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedResumeCustomSection
+
 ### Fields
 - body: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The unique ID of this custom section item
 - title: [`SelfVerifiedNameAttributeValue!`](API-Object#selfverifiednameattributevalue)
 
@@ -9674,10 +10219,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SelfVerifiedTraining
+
 ### Fields
 - details: [`LocalizedString`](API-Object#localizedstring)
 > Additional details about the training.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A unique identifier for this resume training item.
 - instructor: [`LocalizedString`](API-Object#localizedstring)
 > The name of the person who instructed them.
@@ -9687,13 +10233,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The name of the school or place where they received training.
 - training: [`LocalizedString`](API-Object#localizedstring)
 > The type of training they received.
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The year in which they completed the training.
 
 [Return to Top](#objects)
 
 
 ## Series
+
 ### Fields
 - displayableEpisodeNumber: [`DisplayableEpisodeNumber!`](API-Object#displayableepisodenumber)
 - nextEpisode: [`Title`](API-Object#title)
@@ -9706,47 +10253,54 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SeriesCreditAttribute
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque unique identifier for the displayable SeriesCreditAttribute.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of episodes this attribute appears on
 
 [Return to Top](#objects)
 
 
 ## SeverityLevel
+
 > The severity level of a particular title, together with the number of users
 > who voted for this level of severity.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Severity ID
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Severity text, e.g. 'Mild', 'Moderate', 'Severe'
 - voteType: [`SeverityVote!`](API-ENUM#severityvote)
 > The SeverityVote type used in voteForSeverityTitleParentGuide mutation
-- votedFor: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- votedFor: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The number of users who voted for this level of severity
 
 [Return to Top](#objects)
 
 
 ## SharedCreditCategorySummary
+
 > Count for a CreditCategory, used to fiter the name connections data
+
 ### Fields
 - creditCategory: [`CreditCategory!`](API-Object#creditcategory)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Number of shared names connections for this Credit Category
 
 [Return to Top](#objects)
 
 
 ## SharedNameItem
+
 > A shared name item containing all the data related to mutual nmconst
+
 ### Fields
 - mutualName: [`Name!`](API-Object#name)
 > The name of the mutual nmconst
@@ -9758,18 +10312,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Bounded list of titles shared between the parent and mutual nmconsts.
 > The default number of titles returned is 2.
 > The titles are returned in the default order (ie. matching tango).
-- totalSharedTitlesWithNameInput: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalSharedTitlesWithNameInput: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of shared titles between the input and mutual nmconsts
-- totalSharedTitlesWithNamePage: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalSharedTitlesWithNamePage: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of shared titles between the parent and mutual nmconsts.
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## SharedNamesResult
+
 ### Fields
 - sharedCreditCategorySummary: [`[SharedCreditCategorySummary]`](API-Object#sharedcreditcategorysummary)
 - sharedNames: [`SharedNamesConnection`](API-Object-Connection#sharednamesconnection)
@@ -9781,20 +10333,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SharedNamesSummary
+
 ### Fields
-- inNetwork: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- inNetwork: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether or not the current user is in the same network as this name.
 - summaryText: [`LocalizedString`](API-Object#localizedstring)
 > Displayable text for the connections summary. Is null if there are no shared connections.
 > 
 > ex. "In your network" or "7 shared connections"
-- totalSharedConnections: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- totalSharedConnections: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of shared connection the current user has with this name.
 
 [Return to Top](#objects)
 
 
 ## SharedTitle
+
 ### Fields
 - nameInputCreditedJobCategories: [`[CreditCategory!]!`](API-Object#creditcategory)
 > The job categories the input name is credited with on this title.
@@ -9808,13 +10362,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## Showtime
+
 > A single showtime for a title at a particular cinema.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this showtime.
 - primaryTicketing: [`ShowtimeTicketing`](API-Object#showtimeticketing)
 > The primary ticketing information for this showtime.
@@ -9828,20 +10381,24 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ShowtimeScreeningType
+
 > The type of showtime screening with displayable text.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this showtime screening type.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the showtime screening type display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Localized text indicating the showtime screening type.
 
 [Return to Top](#objects)
 
 
 ## ShowtimeTicketing
+
 > Ticketing information for a showtime.
+
 ### Fields
 - link: [`URL!`](API-Scalar#url)
 > URL for purchasing tickets for this showtime.
@@ -9850,7 +10407,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ShowtimesByScreeningType
+
 > List of showtimes for this screening type and title at this cinema.
+
 ### Fields
 - screeningType: [`ShowtimeScreeningType!`](API-Object#showtimescreeningtype)
 > The screening type of the showtimes contained in this object (e.g., standard, 3D, IMAX).
@@ -9862,19 +10421,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## SignInOption
+
 ### Fields
 - redirectURL: [`URL!`](API-Scalar#url)
 > Redirect URL for the sign in option
@@ -9884,10 +10432,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## SignInOptionRedirectURLOutput
+
 ### Fields
 - signInOption: [`SignInOption!`](API-Object#signinoption)
 > Option for a user to sign in through IMDb or a Third Party Provider based on association handle provided in input
@@ -9895,10 +10441,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## SignInOptionsRedirectURLsOutput
+
 ### Fields
 - signInOptions: [`[SignInOption!]!`](API-Object#signinoption)
 > Options for a user to sign in through IMDb or a Third Party Provider
@@ -9906,79 +10450,86 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## SoundMix
+
 > A sound mix, along with any attributes. For example, we could have a DTS sound that used an RCA sound system.
+
 ### Fields
 - attributes: [`[DisplayableAttribute!]!`](API-Object#displayableattribute)
 - displayableProperty: [`DisplayableTechnicalSpecificationProperty!`](API-Object#displayabletechnicalspecificationproperty)
 > Sound mix as displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An ID for this sound mix, suitable for use in URLs
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text for this sound mix
 
 [Return to Top](#objects)
 
 
 ## SoundMixes
+
 > Sound mixes for this title.
+
 ### Fields
 - items: [`[SoundMix!]!`](API-Object#soundmix)
 > The list of sound mix items
 - restriction: [`TechnicalSpecificationsRestriction`](API-Object#technicalspecificationsrestriction)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of sound mix items
 
 [Return to Top](#objects)
 
 
 ## SoundtrackRestriction
+
 > Restriction information applied to Soundtracks
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## Source
+
 > Image source details, including attribution requirements.
+
 ### Fields
-- attributionUrl: [`String`](API-SCALAR#builtin-graphql-scalars)
+- attributionUrl: [`String`](API-Scalar#builtin-graphql-scalars)
 > Link provided by the image source, if required by the license
 - banner: [`Banner`](API-Object#banner)
 > Attribution banner image, if required by the license
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The image source ID
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > Displayable text for the image source, if required by the license
 
 [Return to Top](#objects)
 
 
 ## SpokenLanguage
+
 ### Fields
 - displayableProperty: [`DisplayableTitleSpokenLanguageProperty!`](API-Object#displayabletitlespokenlanguageproperty)
 > Spoken language as displayable property.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The language code - either an ISO 639 code or an internally defined code if no ISO code exists for the language.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Display text for the language (e.g. 'English').
 
 [Return to Top](#objects)
 
 
 ## SpokenLanguages
+
 ### Fields
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > DEPRECATED - DO NOT USE
@@ -9988,18 +10539,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## SpouseAttributes
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The spouse attribute
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the localized text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The localized text
 
 [Return to Top](#objects)
 
 
 ## SpouseName
+
 ### Fields
 - asMarkdown: [`Markdown!`](API-Object#markdown)
 > Display name text as plain text, or nmconst link if person is an IMDb name
@@ -10010,7 +10563,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## StaffStatus
+
 > StaffStatus: contains related staff information
+
 ### Fields
 - category: [`StaffCategory!`](API-ENUM#staffcategory)
 
@@ -10018,14 +10573,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## StreamingTitle
+
 ### Fields
-- refTag: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTag: [`String!`](API-Scalar#builtin-graphql-scalars)
 - title: [`Title!`](API-Object#title)
 
 [Return to Top](#objects)
 
 
 ## StreamingTitles
+
 ### Fields
 - provider: [`WatchProvider`](API-Object#watchprovider)
 > The place where a customer can stream the given titles; for example, "primeVideo".
@@ -10039,69 +10596,61 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## SuggestionSearchItem
+
 ### Fields
-- constId: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- constId: [`ID`](API-Scalar#builtin-graphql-scalars)
 - displayLabels: [`DisplayLabels`](API-Object#displaylabels)
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - image: [`MediaServiceImage`](API-Object#mediaserviceimage)
-- rank: [`Int`](API-SCALAR#builtin-graphql-scalars)
-- refTagFragment: [`String`](API-SCALAR#builtin-graphql-scalars)
+- rank: [`Int`](API-Scalar#builtin-graphql-scalars)
+- refTagFragment: [`String`](API-Scalar#builtin-graphql-scalars)
 > Partial ref tag suffix for overrides.
 > Ex: 'gnr_act' could be used to represent the Action genre override,
 > which would then be used to generate a full ref tag such as 'andp_srch_sg_gnr_act'.
 - releaseYear: [`YearRange`](API-Object#yearrange)
-- titleTypeId: [`String`](API-SCALAR#builtin-graphql-scalars)
+- titleTypeId: [`String`](API-Scalar#builtin-graphql-scalars)
 - topVideos: [`[VideoMedia]`](API-Object#videomedia)
-- url: [`String`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String`](API-Scalar#builtin-graphql-scalars)
 > Url path of the IMDb destination page
-- videoCount: [`Int`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
+- videoCount: [`Int`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SymphonyArgument
+
 ### Fields
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- value: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
+- value: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SymphonyMetadata
+
 ### Fields
-- contentId: [`ID`](API-SCALAR#builtin-graphql-scalars)
-- creativeId: [`ID`](API-SCALAR#builtin-graphql-scalars)
-- multiSlotGroupName: [`String`](API-SCALAR#builtin-graphql-scalars)
+- contentId: [`ID`](API-Scalar#builtin-graphql-scalars)
+- creativeId: [`ID`](API-Scalar#builtin-graphql-scalars)
+- multiSlotGroupName: [`String`](API-Scalar#builtin-graphql-scalars)
 > The name of the multi-slot optimization group name. Null if it is not part of an MSO group
-- multiSlotOrder: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- multiSlotOrder: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The order of the slot in it's multi-slot group. Null if it is not part of an MSO group
-- placementId: [`ID`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- placementId: [`ID`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## SymphonyPlacement
+
 ### Fields
 - componentArguments: [`[SymphonyArgument!]!`](API-Object#symphonyargument)
 > The key-value pair arguments defined in the symphony component/creative
 - componentMetadata: [`SymphonyMetadata`](API-Object#symphonymetadata)
 > The metadata of the Symphony placement.
-- componentName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- componentName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the widget
-- slot: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- slot: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the slot
 > eg. "center-1"
 
@@ -10109,18 +10658,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Tagline
+
 > Tagline details
+
 ### Fields
 - displayableProperty: [`DisplayableTitleTaglineProperty!`](API-Object#displayabletitletaglineproperty)
 > The tagline displayable property
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The tagline text
 
 [Return to Top](#objects)
 
 
 ## TechnicalSpecifications
+
 > A set of technical specifications
+
 ### Fields
 - aspectRatios: [`AspectRatios!`](API-Object#aspectratios)
 - cameras: [`Cameras!`](API-Object#cameras)
@@ -10136,75 +10689,84 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TechnicalSpecificationsRestriction
+
 > Information about restrictions applied to technicalSpecifications
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## Test
+
 ### Fields
-- error: [`String`](API-SCALAR#builtin-graphql-scalars)
-- experimental: [`String`](API-SCALAR#builtin-graphql-scalars)
+- error: [`String`](API-Scalar#builtin-graphql-scalars)
+- experimental: [`String`](API-Scalar#builtin-graphql-scalars)
 > \@experimental experimental field
-- result: [`String`](API-SCALAR#builtin-graphql-scalars)
+- result: [`String`](API-Scalar#builtin-graphql-scalars)
 - testItems: [`[TestItem]`](API-Object#testitem)
 
 [Return to Top](#objects)
 
 
 ## TestAuth
+
 ### Fields
-- cacheableResult: [`String`](API-SCALAR#builtin-graphql-scalars)
-- cacheableResultWithNoCacheCustomerId: [`String`](API-SCALAR#builtin-graphql-scalars)
-- cacheableResultWithNoCacheUserId: [`String`](API-SCALAR#builtin-graphql-scalars)
-- clientIp: [`String`](API-SCALAR#builtin-graphql-scalars)
-- detectedCountry: [`String`](API-SCALAR#builtin-graphql-scalars)
-- hasAuthenticationHeaders: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-- hasGatewayName: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-- hasTransitiveAuthenticationHeaders: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-- isInternalClient: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-- isNon1PInternalClient: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
-- nonCacheableResult: [`String`](API-SCALAR#builtin-graphql-scalars)
-- operationName: [`String`](API-SCALAR#builtin-graphql-scalars)
-- result: [`String`](API-SCALAR#builtin-graphql-scalars)
+- cacheableResult: [`String`](API-Scalar#builtin-graphql-scalars)
+- cacheableResultWithNoCacheCustomerId: [`String`](API-Scalar#builtin-graphql-scalars)
+- cacheableResultWithNoCacheUserId: [`String`](API-Scalar#builtin-graphql-scalars)
+- clientIp: [`String`](API-Scalar#builtin-graphql-scalars)
+- detectedCountry: [`String`](API-Scalar#builtin-graphql-scalars)
+- hasAuthenticationHeaders: [`Boolean`](API-Scalar#builtin-graphql-scalars)
+- hasGatewayName: [`Boolean`](API-Scalar#builtin-graphql-scalars)
+- hasTransitiveAuthenticationHeaders: [`Boolean`](API-Scalar#builtin-graphql-scalars)
+- isInternalClient: [`Boolean`](API-Scalar#builtin-graphql-scalars)
+- isNon1PInternalClient: [`Boolean`](API-Scalar#builtin-graphql-scalars)
+- nonCacheableResult: [`String`](API-Scalar#builtin-graphql-scalars)
+- operationName: [`String`](API-Scalar#builtin-graphql-scalars)
+- result: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TestAuthTimer
+
 ### Fields
-- authTimer: [`String`](API-SCALAR#builtin-graphql-scalars)
+- authTimer: [`String`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TestEntitlement
+
 ### Fields
-- entitlement: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- result: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- entitlement: [`String!`](API-Scalar#builtin-graphql-scalars)
+- result: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TestItem
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TextAreaFieldConstraints
+
 > Defines a standard shape for vending form constraints for a text area input.
 > Currently the same as text constraints but in future may include text-area
 > specific constraints such as maximum lines or rows.
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies if the customer must provide a non-empty (ie not null or empty string) value
@@ -10217,7 +10779,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TextFieldConstraints
+
 > Defines a standard shape for vending form constraints for a text input.
+
 ### Fields
 - isRequired: [`BooleanValidationConstraint`](API-Object-Constraint#booleanvalidationconstraint)
 > Specifies if the customer must provide a non-empty (ie not null or empty string) value
@@ -10230,6 +10794,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ThirdPartyTrackers
+
 ### Fields
 - impressionTrackers: [`[URL!]!`](API-Scalar#url)
 > Third Party trackers to fire when the ad is displayed
@@ -10250,17 +10815,20 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Thumbnail
+
 ### Fields
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## Title
+
 > Title type
 > Extends external type.
+
 ### Fields
 - aggregateRatingsBreakdown: [`AggregateRatingsBreakdown`](API-Object#aggregateratingsbreakdown)
 > Aggregate Ratings Breakdown for the title
@@ -10330,7 +10898,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- canonicalUrl: [`String`](API-SCALAR#builtin-graphql-scalars)
+- canonicalUrl: [`String`](API-Scalar#builtin-graphql-scalars)
 > A full URL to see the title on www.imdb.com
 > 
 > ---------------------
@@ -10680,7 +11248,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: bugle
@@ -10727,7 +11295,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: 600 seconds
 > - Slack Channel: #imdb-pwr-public
-- isAdult: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isAdult: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag that indicates whether IMDb considers this title to be primarily pornographic or adult genre.
 > 
 > ---------------------
@@ -10737,7 +11305,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isWGAVerified: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- isWGAVerified: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > if the writer credits have been verified for this title. WGA is the Writers
 > Guild of America they ensure that writers are credited correctly for a given title.
 > 
@@ -11422,6 +11990,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleChartMetadata
+
 ### Fields
 - chartDescription: [`LocalizedString!`](API-Object#localizedstring)
 - chartName: [`LocalizedString!`](API-Object#localizedstring)
@@ -11429,18 +11998,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TitleCinemaShowtimesByScreeningType
+
 > Showtimes grouped by screening type for a specific title and cinema.
+
 ### Fields
 - cinema: [`Cinema!`](API-Object#cinema)
 > The cinema related to the set of showtimes given in this object.
 - distanceToCinema: [`DistanceToCinema`](API-Object#distancetocinema)
 > Distance from the requested location to this cinema.
 > If no location input is provided, this field will be null.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for this TitleCinemaShowtimes.
 - showtimesByScreeningType: [`[ShowtimesByScreeningType!]!`](API-Object#showtimesbyscreeningtype)
 > List of showtimes for this title at this cinema by screening type.
@@ -11451,9 +12019,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleCinemaShowtimesFallbackResult
+
 > Contains information about fallback results when the original query returned no showtimes data.
 > Only populated when fallback option is specified and fallback results are found.
 > See calling field for more information.
+
 ### Fields
 - fallbackDate: [`Date!`](API-Scalar#date)
 > The ISO 8601 date that the graphlet fell back to.
@@ -11462,14 +12032,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleConnectionCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TitleCreditCategoryWithCredits
+
 ### Fields
 - category: [`CreditCategory!`](API-Object#creditcategory)
 > Returns the credit category for the grouping, default is singular version.
@@ -11478,43 +12050,44 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TitleDisplayOutput
+
 ### Fields
-- country: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- country: [`ID`](API-Scalar#builtin-graphql-scalars)
 > Current user's country or region selection for title display. ID in ISO 3166 format.
-- language: [`ID`](API-SCALAR#builtin-graphql-scalars)
+- language: [`ID`](API-Scalar#builtin-graphql-scalars)
 > Current user's language selection for title display. ISO 639 format.
-- prefersReferenceView: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- prefersReferenceView: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Current user's reference view selection for contributors.
 
 [Return to Top](#objects)
 
 
 ## TitleGenre
+
 ### Fields
 - genre: [`GenreItem!`](API-Object#genreitem)
-- relevanceRanking: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- relevanceRanking: [`Int!`](API-Scalar#builtin-graphql-scalars)
 - subGenres: [`[TitleKeyword!]!`](API-Object#titlekeyword)
 
 [Return to Top](#objects)
 
 
 ## TitleGenreRecommendation
+
 ### Fields
 - explanation: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Text to be displayed as a subheading for the carousel, explaining why we recommend those titles
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > Text to be displayed as the title for the carousel
-- refTag: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTag: [`String!`](API-Scalar#builtin-graphql-scalars)
 - titles: [`TitleGenreRecommendationConnection`](API-Object-Connection#titlegenrerecommendationconnection)
 
 [Return to Top](#objects)
 
 
 ## TitleGenres
+
 ### Fields
 - genres: [`[TitleGenre!]!`](API-Object#titlegenre)
 
@@ -11522,7 +12095,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleKeyword
+
 > TitleKeyword details
+
 ### Fields
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > Votes from users about whether this keyword item is interesting
@@ -11530,28 +12105,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Item scope keyword category, i.e. category assigned for keyword inside title
 - keyword: [`Keyword!`](API-Object#keyword)
 > The keyword
-- legacyId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- legacyId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Legacy identifier intended for search
 
 [Return to Top](#objects)
 
 
 ## TitleKeywordItemCategory
+
 > TitleKeyword item scope category details
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > An opaque ID, suitable for caching the concept
-- itemCategoryId: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- itemCategoryId: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Not localized category value, e.g. plot-detail, can be used for search and filters
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Category display text
 
 [Return to Top](#objects)
 
 
 ## TitleKeywordItemCategoryWithKeywords
+
 ### Fields
 - itemCategory: [`TitleKeywordItemCategory!`](API-Object#titlekeyworditemcategory)
 > Keyword item scope category
@@ -11561,12 +12139,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TitleMeta
+
 ### Fields
-- canonicalId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- canonicalId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 - publicationStatus: [`PublicationStatus!`](API-ENUM#publicationstatus)
 - restrictions: [`TitleMetaRestrictions`](API-Object#titlemetarestrictions)
 
@@ -11574,7 +12150,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleMetaRestrictions
+
 > Information about restrictions applied to meta
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
@@ -11586,6 +12164,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleMetadata
+
 ### Fields
 - externalLinkCategories: [`[ExternalLinkCategory!]!`](API-Object#externallinkcategory)
 > All the valid external link categories
@@ -11604,8 +12183,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleMeterRanking
+
 ### Fields
-- currentRank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- currentRank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The current IMDbPro meter ranking of the title. A lower value is better.
 > Ranking information beyond 5000 requires entitlement proving Pro subscription.
 - meterType: [`TitleMeterType`](API-ENUM#titlemetertype)
@@ -11618,7 +12198,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleMeterRankingHistory
+
 > Requires entitlement proving Pro subscription.
+
 ### Fields
 - bestRank: [`MeterRankingHistoryEntry`](API-Object#meterrankinghistoryentry)
 > The best historical IMDbPro Title Meter ranking of a title.
@@ -11631,22 +12213,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## TitleQuote
+
 > Quote details
+
 ### Fields
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > The quote as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Title Quote ID
 - interestScore: [`InterestScore!`](API-Object#interestscore)
 > Votes from users about whether this Quote is interesting
-- isSpoiler: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Is this Title Quote a spoiler
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of this Title Quote
@@ -11657,9 +12235,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleQuoteCharacter
+
 > A character speaking a line in a Title Quote
+
 ### Fields
-- character: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- character: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the character in the Title
 - name: [`Name`](API-Object#name)
 > The Name behind that character
@@ -11668,13 +12248,15 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleQuoteLine
+
 > A specific line in the Title Quote. Can be a verbal line with characters speaking or stage directions
+
 ### Fields
 - characters: [`[TitleQuoteCharacter]`](API-Object#titlequotecharacter)
 > The characters who speak this line, e.g.  'Rick'. Not required: a line may be non-verbal
-- stageDirection: [`String`](API-SCALAR#builtin-graphql-scalars)
+- stageDirection: [`String`](API-Scalar#builtin-graphql-scalars)
 > Stage direction, e.g. 'Rick gently places his hand under her chin and raises it so their eyes meet'. Not required.
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > The body of the quotation line, e.g 'Here's looking at you kid. '.  Not
 > required: you may have stage directions with no dialogue.
 
@@ -11682,16 +12264,19 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleRecommendation
+
 ### Fields
 - explanations: [`[RecommendationExplanation!]!`](API-Object#recommendationexplanation)
-- refTag: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTag: [`String!`](API-Scalar#builtin-graphql-scalars)
 - title: [`Title!`](API-Object#title)
 
 [Return to Top](#objects)
 
 
 ## TitleReviewExcerpt
+
 > A review that mentions a theme, and an excerpt from it.
+
 ### Fields
 - excerpt: [`LocalizedMarkdown`](API-Object#localizedmarkdown)
 > The excerpt from the review (optional)
@@ -11702,7 +12287,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleReviewSentimentSection
+
 > Review summaries at different length levels for a particular sentiment
+
 ### Fields
 - long: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Long summary
@@ -11715,7 +12302,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleReviewSummary
+
 > Summary and themes of reviews for a title
+
 ### Fields
 - negative: [`TitleReviewSentimentSection`](API-Object#titlereviewsentimentsection)
 > Summary focused on negative reviews (optional)
@@ -11730,7 +12319,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleReviewTheme
+
 > A theme identified across multiple reviews
+
 ### Fields
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > Displayable label for the theme, e.g. ('Intense')
@@ -11740,26 +12331,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 > The sentiment classification for this theme e.g. POSITIVE
 - summary: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Summary text describing this theme's presence in reviews.
-- themeId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- themeId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Identifier for the theme, e.g. ('intense')
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TitleText
+
 ### Fields
 - country: [`DisplayableCountry`](API-Object#displayablecountry)
-- isOriginalTitle: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isOriginalTitle: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 - language: [`DisplayableLanguage`](API-Object#displayablelanguage)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TitleTrivia
+
 ### Fields
 - category: [`TriviaCategory!`](API-Object#triviacategory)
 > ---------------------
@@ -11789,7 +12379,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: janet
@@ -11807,7 +12397,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-normalized-languages, x-imdb-user-country, x-imdb-user-language, x-imdb-customer-id
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-content-api
-- isSpoiler: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSpoiler: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Is this trivia item a spoiler
 > 
 > ---------------------
@@ -11872,35 +12462,37 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleType
+
 ### Fields
-- canHaveEpisodes: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- canHaveEpisodes: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether this title type can have episodes.
 > It does not guarantee that a title of this type actually has episodes, only that it can have episodes.
 - categories: [`[TitleTypeCategory!]!`](API-Object#titletypecategory)
 > The categories the title type is in.
 - displayableProperty: [`DisplayableTitleTypeProperty!`](API-Object#displayabletitletypeproperty)
 > Title type as displayable property
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Title type ID
-- isEpisode: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isEpisode: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag asserting whether this title type is an episode.
-- isSeries: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSeries: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > A boolean flag asserting whether this title type is a series.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language the text is written in
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The displayable title type, e.g. 'TV Series'
 
 [Return to Top](#objects)
 
 
 ## TitleTypeCategory
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A token representing the title type category.
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > The language of the display text.
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The display text for the title type category (e.g. 'TV').
 - value: [`TitleTypeCategoryValue!`](API-ENUM#titletypecategoryvalue)
 > The enum value representing the title type category.
@@ -11909,16 +12501,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleTypeCategorySummary
+
 ### Fields
 - titleTypeCategory: [`TitleTypeCategory!`](API-Object#titletypecategory)
 > The title type category
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits for the title type category
 
 [Return to Top](#objects)
 
 
 ## TitleTypeCategoryWithTitleTypes
+
 ### Fields
 - category: [`TitleTypeCategory!`](API-Object#titletypecategory)
 > A category of title types.
@@ -11929,16 +12523,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleTypeSummary
+
 ### Fields
 - titleType: [`TitleType!`](API-Object#titletype)
 > The title type
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits for the title type
 
 [Return to Top](#objects)
 
 
 ## TitleWatchedStatus
+
 ### Fields
 - title: [`Title!`](API-Object#title)
 - watchedStatus: [`WatchedStatus!`](API-Object#watchedstatus)
@@ -11948,6 +12544,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TitleWatchlistRecommendation
+
 ### Fields
 - explanation: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Title text to be displayed per recommended title, explaining why a title was recommended
@@ -11956,37 +12553,31 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TopRanking
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A combination of all dimensions of ranking is used to generate an unique id value for each title.
-- rank: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- rank: [`Int!`](API-Scalar#builtin-graphql-scalars)
 - text: [`LocalizedString!`](API-Object#localizedstring)
 > TODO: There might be changes based on ongoing discussion pertaining to Naming and using DisplaybleConcept
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## TotalCredits
+
 ### Fields
 - restriction: [`CreditRestriction`](API-Object#creditrestriction)
 > Restriction related information if exists for credits
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The total number of credits after the restriction is applied
 
 [Return to Top](#objects)
 
 
 ## Track
+
 ### Fields
 - amazonMusicProducts: [`[AmazonMusicProduct]`](API-Object#amazonmusicproduct)
 > Products of Amazon Music for this soundtrack
@@ -11994,17 +12585,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Comments for this track
 - displayableArticle: [`DisplayableArticle!`](API-Object#displayablearticle)
 > The track as a displayable article
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A token representing the track.
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > Optional display text for the track (e.g. 'Danger Zone').
 
 [Return to Top](#objects)
 
 
 ## TrackNotificationPreference
+
 ### Fields
-- interested: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- interested: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > True if requesting customer receives notifications for this preference type
 - type: [`TrackNotificationPreferenceType!`](API-Object#tracknotificationpreferencetype)
 > Preference type
@@ -12013,23 +12605,26 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrackNotificationPreferenceType
+
 > Preference type for a tracked page
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the notification preference type
 - language: [`DisplayableLanguage!`](API-Object#displayablelanguage)
 > Language of the text
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Text describing the notification preference type
-- typeId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- typeId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The notification preference type identifier, this value should be used when submitting mutations to trackConst
 
 [Return to Top](#objects)
 
 
 ## TrackNotificationPreferences
+
 ### Fields
-- isTracking: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isTracking: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates if current user is tracking given const
 - notificationPreferences: [`[TrackNotificationPreference]`](API-Object#tracknotificationpreference)
 > The requesting user's notification preferences for this const.
@@ -12037,23 +12632,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## TrackerConsent
+
 ### Fields
-- avlTcfString: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- avlTcfString: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Encoded consent token using amazon vendor list.
-- consentInfo: [`String`](API-SCALAR#builtin-graphql-scalars)
+- consentInfo: [`String`](API-Scalar#builtin-graphql-scalars)
 > base64 encoded json representation of the consent information
 > e.g. eyJkZWNpc2lvbiI6ICJBQ0NFUFRfQUxMIiwicHVycG9zZXMiOiBbMSwgMiwgM10sInZlbmRvcnMiOiBbMywgNSwgN119
 >      Decoded: {"decision":"ACCEPT_ALL","is_required":true}
 - consentOperation: [`ConsentOperation!`](API-ENUM#consentoperation)
 - consentType: [`ConsentType!`](API-ENUM#consenttype)
-- crossUseString: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- crossUseString: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Encoded token for data sharing and cross-use.
 - expirationDate: [`DateTime!`](API-Scalar#datetime)
-- gvlTcfString: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- gvlTcfString: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Encoded IAB TCFv2 (Transparency and Consent Framework) token. Uses IAB global vendor list.
 - purposes: [`[GranularConsentRecord]`](API-Object#granularconsentrecord)
 > Granular purpose-level consent decisions for custom consent
@@ -12064,6 +12657,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Trademark
+
 ### Fields
 - displayableArticle: [`DisplayableArticle`](API-Object#displayablearticle)
 > The trademark as a displayable article
@@ -12074,6 +12668,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrendingCollectionOption
+
 ### Fields
 - country: [`DisplayableCountry!`](API-Object#displayablecountry)
 - dataWindow: [`TrendingDataWindow!`](API-ENUM#trendingdatawindow)
@@ -12083,6 +12678,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrendingNameCollection
+
 ### Fields
 - items: [`TrendingNameConnection!`](API-Object-Connection#trendingnameconnection)
 - option: [`TrendingCollectionOption!`](API-Object#trendingcollectionoption)
@@ -12091,6 +12687,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrendingNameCollectionOptions
+
 ### Fields
 - options: [`[TrendingCollectionOption!]!`](API-Object#trendingcollectionoption)
 - selectedItem: [`TrendingNameCollection!`](API-Object#trendingnamecollection)
@@ -12099,6 +12696,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrendingTitleCollection
+
 ### Fields
 - items: [`TrendingTitleConnection!`](API-Object-Connection#trendingtitleconnection)
 - option: [`TrendingCollectionOption!`](API-Object#trendingcollectionoption)
@@ -12107,6 +12705,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TrendingTitleCollectionOptions
+
 ### Fields
 - options: [`[TrendingCollectionOption!]!`](API-Object#trendingcollectionoption)
 - selectedItem: [`TrendingTitleCollection!`](API-Object#trendingtitlecollection)
@@ -12115,15 +12714,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TriviaCategory
+
 > A category of trivia describing the nature of a subset of trivia, e.g. 'Director Trademark'. Not all trivia has a category.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
-- text: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
+- text: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## TriviaCategoryWithTrivia
+
 ### Fields
 - category: [`TriviaCategory`](API-Object#triviacategory)
 - restriction: [`TriviaRestriction`](API-Object#triviarestriction)
@@ -12133,31 +12735,36 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## TriviaRestriction
+
 > Information about restrictions applied to trivia
+
 ### Fields
 - explanations: [`[RestrictionExplanation!]!`](API-Object#restrictionexplanation)
 > Explanation(s) for the restriction
 - reasons: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 - restrictionReason: [`[ContentRestrictionReason!]!`](API-ENUM#contentrestrictionreason)
 > DEPRECATED: Renamed, use `reasons` instead.
-- unrestrictedTotal: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- unrestrictedTotal: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of items if there was no restriction
 
 [Return to Top](#objects)
 
 
 ## TwitterLink
+
 ### Fields
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
-- username: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
+- username: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Twitter username
 
 [Return to Top](#objects)
 
 
 ## UIWorkflow
+
 > The top-level model for a server-driven UI-based workflow editing experience.
+
 ### Fields
 - actionTray: [`UIWorkflowActionTray!`](API-Object#uiworkflowactiontray)
 > Contains the actions available to display in the action tray
@@ -12179,10 +12786,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowAction
+
 > Represents an actionable button within a UI workflow.
 > Contains all the necessary information to render and handle a workflow action.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the action
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > Display text for the action
@@ -12192,7 +12801,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > if they wish.
 > If not provided, the action is assumed to have no inherent direction, ie the action leaves the workflow
 > in the same overall state, so clients should not animate the transition beyond showing a loading indicator.
-- requiresFormData: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- requiresFormData: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates whether the action needs form data to be submitted in calls to updateUIWorkflow
 - type: [`UIWorkflowActionType!`](API-ENUM#uiworkflowactiontype)
 > Visual style and importance level of the action
@@ -12201,8 +12810,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowActionTray
+
 > Represents the action tray component of a UI workflow.
 > Contains the available actions that can be performed in the current workflow state.
+
 ### Fields
 - actions: [`[UIWorkflowAction!]!`](API-Object#uiworkflowaction)
 > The bounded and ordered list of available actions that can be performed in the current workflow state.
@@ -12212,8 +12823,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowBody
+
 > Represents the main body content of a UI workflow.
 > Contains an ordered collection of UI elements that form the workflow's content.
+
 ### Fields
 - elements: [`[UIWorkflowElementOrGroup!]!`](API-Object#uiworkflowelementorgroup)
 > The bounded and ordered list of UI elements that make up the workflow's body content.
@@ -12225,11 +12838,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowCheckboxFormElement
+
 > Represents a checkbox form element in the UI workflow.
+
 ### Fields
 - checkboxConstraints: [`CheckboxFieldConstraints`](API-Object#checkboxfieldconstraints)
 > Optional checkbox constraints
-- checkboxValue: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- checkboxValue: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > The current checkbox 'checked' boolean value
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12237,7 +12852,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the checkbox
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display next to the checkbox
@@ -12246,8 +12861,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowContentHeader
+
 > Represents the content header section of a UI workflow.
 > Contains the main heading and optional help resources for the workflow.
+
 ### Fields
 - heading: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The heading to display as part of the main content panel and its controls
@@ -12258,8 +12875,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowContextHeader
+
 > Represents the context header section of a UI workflow.
 > Provides contextual information about the current workflow being performed.
+
 ### Fields
 - heading: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The heading to display to the customer to contextualize the workflow, such as 'FAQs' or 'New Title'.
@@ -12271,8 +12890,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowElement
+
 > Union type for all possible UI workflow body elements excluding nested groups.
 > Combines all interactive and display elements that can appear in a workflow body or within a nested group.
+
 ### Possible Types
 - [`UIWorkflowCheckboxFormElement`](API-Object#uiworkflowcheckboxformelement)
 - [`UIWorkflowFeedbackCheckboxFormElement`](API-Object#uiworkflowfeedbackcheckboxformelement)
@@ -12289,8 +12910,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowElementGroup
+
 > Represents a group of related UI workflow elements.
 > Allows for logical grouping and organization of form elements.
+
 ### Fields
 - elements: [`[UIWorkflowElement!]!`](API-Object#uiworkflowelement)
 > The ordered and bound list of UI elements contained in this group
@@ -12298,14 +12921,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Optional heading for the group
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance for this group
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the element group
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowElementOrGroup
+
 > Union type for all possible UI workflow body elements including nested groups.
+
 ### Possible Types
 - [`UIWorkflowCheckboxFormElement`](API-Object#uiworkflowcheckboxformelement)
 - [`UIWorkflowElementGroup`](API-Object#uiworkflowelementgroup)
@@ -12323,30 +12948,33 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowExecutionState
+
 ### Fields
-- executionId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- executionId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A globally unique ID for a customer's specific run through the chosen server-driven workflow
-- interactionId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- interactionId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A globally unique ID for the most recent interaction/request regarding this workflow execution
-- status: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- status: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A debug-friendly string describing the current status of the server-driven workflow being run
-- workflowId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- workflowId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > A canonical ID assigned to the server-driven UI workflow the customer is interacting with
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowFeedbackCheckboxFormElement
+
 > Represents an element to display in the UI workflow body containing feedback that requires checking of a box by the
 > customer to acknowledge the feedback. The current checked or unchecked state is provided within the booleanValue field.
+
 ### Fields
-- checkboxValue: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- checkboxValue: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Current checked or unchecked state of the acknowledgement checkbox
 - feedback: [`ValidationFeedbackGroup!`](API-Object#validationfeedbackgroup)
 > Feedback to show the customer
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the feedback element
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > Label to show the customer alongside the acknowledgement checkbox
@@ -12355,19 +12983,23 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowFeedbackDisplayElement
+
 > Represents an element to display in the UI workflow body containing feedback about the customer's workflow.
+
 ### Fields
 - feedback: [`ValidationFeedbackGroup!`](API-Object#validationfeedbackgroup)
 > Feedback about the customer's content
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the feedback element
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowFeedbackElement
+
 > Union type for all possible feedback elements in the UI workflow.
 > Combines both interactive and display-only feedback elements.
+
 ### Possible Types
 - [`UIWorkflowFeedbackCheckboxFormElement`](API-Object#uiworkflowfeedbackcheckboxformelement)
 - [`UIWorkflowFeedbackDisplayElement`](API-Object#uiworkflowfeedbackdisplayelement)
@@ -12376,8 +13008,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowGlobalMenu
+
 > Represents the global menu structure for the UI workflow system.
 > Contains navigation items that appear in the global header.
+
 ### Fields
 - menuItems: [`[UIWorkflowGlobalMenuItem!]!`](API-Object#uiworkflowglobalmenuitem)
 > Bounded list of menu items to show in the global header.
@@ -12387,7 +13021,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowGlobalMenuItem
+
 > The set of possible menu item entry types
+
 ### Possible Types
 - [`UIWorkflowGlobalMenuItemLink`](API-Object#uiworkflowglobalmenuitemlink)
 
@@ -12395,6 +13031,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowGlobalMenuItemLink
+
 ### Fields
 - label: [`LocalizedString!`](API-Object#localizedstring)
 > The localized label for the link
@@ -12407,21 +13044,25 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowLocalizedStringInputOption
+
 > Represents a localized string for an input option in a multi-option form component such as a dropdown menu
 > or a radio button group.
+
 ### Fields
 - text: [`LocalizedString!`](API-Object#localizedstring)
 > The text to display for this option in the form element
-- value: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The value to set for the form element if this option is chosen by the customer
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowMarkdownDisplayElement
+
 > Represents a block of markdown text to display within the body of UI workflow form.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the element
 - markdown: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The markdown content to display
@@ -12430,7 +13071,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowMarkdownTextAreaFormElement
+
 > Represents a markdown-enabled text area input form element in the UI workflow.
+
 ### Fields
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12438,7 +13081,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the text input
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display above the text input
@@ -12451,7 +13094,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowRadioGroupFormElement
+
 > Represents a radio button group form element in a UI workflow.
+
 ### Fields
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12459,7 +13104,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the form element
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display for this radio group element
@@ -12467,15 +13112,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Optional validation constraints for this radio group
 - radioGroupOptions: [`[UIWorkflowRadioOption!]!`](API-Object#uiworkflowradiooption)
 > The available radio button options
-- radioGroupValue: [`String`](API-SCALAR#builtin-graphql-scalars)
+- radioGroupValue: [`String`](API-Scalar#builtin-graphql-scalars)
 > The value of the currently selected radio button option, if present
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowRadioOption
+
 > The set of possible radio group option types. Currently just one is available, but in the future we anticipate
 > Title, Name and Company-entity option types, so using a Union for extensibility.
+
 ### Possible Types
 - [`UIWorkflowLocalizedStringInputOption`](API-Object#uiworkflowlocalizedstringinputoption)
 
@@ -12483,7 +13130,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowSelectFormElement
+
 > Represents a select dropdown form element in a UI workflow.
+
 ### Fields
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12491,7 +13140,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the form element
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display for this select dropdown element
@@ -12499,15 +13148,17 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Optional validation constraints for this select dropdown
 - selectOptions: [`[UIWorkflowSelectOption!]!`](API-Object#uiworkflowselectoption)
 > The available options a customer can select from
-- selectValue: [`String`](API-SCALAR#builtin-graphql-scalars)
+- selectValue: [`String`](API-Scalar#builtin-graphql-scalars)
 > The value of the currently selected option, if present
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowSelectOption
+
 > The set of possible select option types. Currently just one is available, but in the future we anticipate
 > Title, Name and Company-entity option types, so using a Union for extensibility.
+
 ### Possible Types
 - [`UIWorkflowLocalizedStringInputOption`](API-Object#uiworkflowlocalizedstringinputoption)
 
@@ -12515,7 +13166,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowSubject
+
 > The set of possible workflow subjects
+
 ### Possible Types
 - [`Company`](API-Object#company)
 - [`Name`](API-Object#name)
@@ -12525,7 +13178,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UIWorkflowTextAreaFormElement
+
 > Represents a text area input form element in the UI workflow.
+
 ### Fields
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12533,20 +13188,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the text input
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display above the text input
 - textAreaConstraints: [`TextAreaFieldConstraints`](API-Object#textareafieldconstraints)
 > Optional validation constraints for the text area input
-- textAreaValue: [`String`](API-SCALAR#builtin-graphql-scalars)
+- textAreaValue: [`String`](API-Scalar#builtin-graphql-scalars)
 > The current text area value, if present
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowTextFormElement
+
 > Represents a text input form element in the UI workflow.
+
 ### Fields
 - feedback: [`[UIWorkflowFeedbackElement]`](API-Object#uiworkflowfeedbackelement)
 > Optional ordered and bound list of feedback messages associated with this form element (typically 0 or 1 entries).
@@ -12554,24 +13211,26 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Clients must respect the order the feedback is returned in.
 - helpLink: [`HelpLink`](API-Object#helplink)
 > Optional help link providing additional guidance
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the text input
 - label: [`LocalizedMarkdown!`](API-Object#localizedmarkdown)
 > The label text to display above the text input
 - textConstraints: [`TextFieldConstraints`](API-Object#textfieldconstraints)
 > Optional validation constraints for the text input
-- textValue: [`String`](API-SCALAR#builtin-graphql-scalars)
+- textValue: [`String`](API-Scalar#builtin-graphql-scalars)
 > The current text value, if present
 
 [Return to Top](#objects)
 
 
 ## UIWorkflowTitleRatingElement
+
 > Represents an element in the form to let a customer rate the title specified.
 > Clients are expected to use their idiomatic title rating control and to make calls to update the customer's
 > rating on-demand rather than treat this as part of a larger workflow form submission.
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique identifier for the rating element
 - title: [`Title!`](API-Object#title)
 > The title being rated
@@ -12580,6 +13239,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UpdateUserProfileFeedback
+
 ### Fields
 - validationFeedback: [`ValidationFeedback`](API-Object#validationfeedback)
 > Validation feedback on a user's profile update.
@@ -12589,24 +13249,26 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## User
+
 > User Type available only for authenticated users
 > Includes private info.
 > Also includes public info in profile field.
 > Includes optional ProStatus and StaffStatus fields.
+
 ### Fields
-- displayName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- displayName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > User's first name, or nickname if no first name was provided
 - feedbackGiven: [`FeedbackGiven!`](API-Object#feedbackgiven)
 > Returns whether the user has given feedback for that particular feature
-- fullName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- fullName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > User's full name, or empty string if no name provided
 - interests: [`UserInterestsConnection!`](API-Object-Connection#userinterestsconnection)
 > Returns the current user's list of interests. Currently only 50 interests can be stored.
-- isAmazonAccount: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAmazonAccount: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Returns if account is Amazon Account Pool (AAP) account or already converted to AAP account.
 - linkedAuthProviders: [`[LinkedAuthProvider!]!`](API-Object#linkedauthprovider)
 > Returns the linked providers available for the authenticated customer.
-- preferredLanguage: [`String`](API-SCALAR#builtin-graphql-scalars)
+- preferredLanguage: [`String`](API-Scalar#builtin-graphql-scalars)
 > A setting of the users preferred language, composed of ISO 369-1 code dash ISO 3166-1/UN M.49 code
 > or null if no such preferred language is defined.
 - preferredStreamingProviders: [`UserPreferredStreamingProvidersOutput!`](API-Object#userpreferredstreamingprovidersoutput)
@@ -12623,13 +13285,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## UserConsentOutput
+
 ### Fields
 - consent: [`Consent`](API-Object#consent)
 > Detailed consent information.
@@ -12642,10 +13299,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## UserLinkedAuthProviderStatusesOutput
+
 ### Fields
 - providers: [`[AuthProviderStatus!]!`](API-Object#authproviderstatus)
 
@@ -12653,11 +13308,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserNotification
+
 > Entity type of a single notification in the Notification Center.
+
 ### Fields
 - header: [`LocalizedString!`](API-Object#localizedstring)
 > Header text of the notification. Could be the notification type like Now Streaming, New Trailer.
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > Unique id of the notification returned from Notification Service.
 - image: [`MediaServiceImage`](API-Object#mediaserviceimage)
 > Attached image of the notification. Returns null if it does not have an image (e.g., system notification).
@@ -12673,24 +13330,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## UserPreferredStreamingProvidersOutput
+
 ### Fields
 - streamingProviders: [`WatchProviderConnection!`](API-Object-Connection#watchproviderconnection)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Returns the total number of streaming providers stored
 
 [Return to Top](#objects)
 
 
 ## UserProfile
+
 > User type
 > Extends external type.
+
 ### Fields
 - bio: [`UserProfileBio`](API-Object#userprofilebio)
 > The user's profile biography
@@ -12723,7 +13377,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-customer-id, x-imdb-detected-country, x-imdb-user-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- userId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- userId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: contributor
@@ -12746,6 +13400,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserProfileBio
+
 ### Fields
 - status: [`UserProfileBioUpdateStatus`](API-Object#userprofilebioupdatestatus)
 > The status of any PENDING or REJECTED updates to a user's profile bio when a user is viewing their own profile.
@@ -12761,6 +13416,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserProfileBioUpdateStatus
+
 ### Fields
 - lastUpdated: [`DateTime`](API-Scalar#datetime)
 > A UTC timestamp of when the user profile bio update status was most recently updated
@@ -12777,6 +13433,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserProfileImage
+
 ### Fields
 - image: [`Image`](API-Object#image)
 > When a user is viewing someone else's profile this will return the live published profile image aka the most
@@ -12792,6 +13449,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserProfileImageUpdateStatus
+
 ### Fields
 - lastUpdated: [`DateTime`](API-Scalar#datetime)
 > A UTC timestamp of when the user profile image update status was most recently updated
@@ -12808,15 +13466,13 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## UserProfileUsername
+
 ### Fields
 - status: [`UserProfileUsernameUpdateStatus`](API-Object#userprofileusernameupdatestatus)
 > The status of any PENDING or REJECTED updates to a user's profile bio when a user is viewing their own profile.
 > This will return null if a user is not logged in OR if a logged in user is viewing someone else's profile.
-- text: [`String`](API-SCALAR#builtin-graphql-scalars)
+- text: [`String`](API-Scalar#builtin-graphql-scalars)
 > When a user is viewing someone else's profile this will return the live published username aka the most recently
 > ACCEPTED update.
 > 
@@ -12829,10 +13485,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserProfileUsernameUpdateStatus
+
 ### Fields
 - lastUpdated: [`DateTime`](API-Scalar#datetime)
 > A UTC timestamp of when the user profile username update status was most recently updated
-- modifiedItem: [`String`](API-SCALAR#builtin-graphql-scalars)
+- modifiedItem: [`String`](API-Scalar#builtin-graphql-scalars)
 > The user profile username submitted for update.
 > 
 > This field will always be returned as part of the mutation response as well as when the updateStatus is PENDING.
@@ -12845,9 +13502,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## UserReaction
+
 > Defines a reaction made by a user
+
 ### Fields
-- entityId: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- entityId: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The entity id that the user reacted upon, e.g. a viconst
 - lastUpdated: [`DateTime!`](API-Scalar#datetime)
 > Timestamp of when the user last performed this reaction on an entity
@@ -12857,13 +13516,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
-[Return to Top](#objects)
-
-
 ## ValidationFeedback
+
 ### Fields
 - message: [`LocalizedMarkdown`](API-Object#localizedmarkdown)
 > Localized message of validation feedback, providing further detail for the user
@@ -12877,7 +13531,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ValidationFeedbackContent
+
 > Represents the localized feedback content to be displayed to the customer within a given feedback dialog/alert
+
 ### Fields
 - helpLink: [`HelpLink`](API-Object#helplink)
 > An optional help link, to provide additional guidance to customers on how to deal with this specific feedback.
@@ -12892,8 +13548,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## ValidationFeedbackGroup
+
 > Represents multiple validation feedback messages of the same status/severity level.
 > Enables clients to more easily aggregate/group a list of related messages under the same message dialog/alert.
+
 ### Fields
 - feedbackItems: [`[ValidationFeedbackContent!]!`](API-Object#validationfeedbackcontent)
 > Bounded, ordered list of feedback messages sharing the same status, to show the customer.
@@ -12905,13 +13563,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VanityUrl
+
 ### Fields
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
 - name: [`Name!`](API-Object#name)
 > The name page associated with this vanity URL
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The full vanity URL, e.g. https://imdb.me/abc
-- urlPath: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- urlPath: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The path of the vanity URL excluding the leading slash.
 > For example, if full vanity URL is 'https://imdb.me/abc', then 'urlPath' will be 'abc'.
 
@@ -12919,8 +13578,10 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## Video
+
 > Video type
 > Extends external type.
+
 ### Fields
 - appAdURL: [`URL`](API-Scalar#url)
 > Fetches the ad URL for a video ad on app clients
@@ -12968,7 +13629,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-detected-country, x-imdb-adsystem-overrides, x-imdb-user-language, x-imdb-client-name
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-community-and-video
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: adsProvider
@@ -12976,7 +13637,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-sessionid, x-imdb-adsystem-overrides, x-imdb-client-ip, x-imdb-client-name, x-imdb-client-version, x-imdb-consent-info, x-imdb-detected-country, x-imdb-user-language, user-agent
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-adtech-public
-- isMature: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isMature: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether this video contains content inappropriate for more sensitive viewers
 > 
 > ---------------------
@@ -13173,14 +13834,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## VideoContentType
+
 ### Fields
 - displayName: [`LocalizedString!`](API-Object#localizedstring)
 > A localized version of the content type for display purposes
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The ID of the content type. This should not be hard-coded, and should always be fetched at runtime.
 > These IDs may change over time
 
@@ -13188,24 +13847,27 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoDimensions
+
 ### Fields
 - appearance: [`VideoAppearance!`](API-ENUM#videoappearance)
 > The bucketed classification of the video's aspect ratio, either VERTICAL HORIZONTAL or SQUARE
 > This value is primarily meant for logging metadata, and as such these buckets are subject to change
 > and should not be assumed to apply to any particular aspect ratio
-- aspectRatio: [`Float!`](API-SCALAR#builtin-graphql-scalars)
+- aspectRatio: [`Float!`](API-Scalar#builtin-graphql-scalars)
 > The aspect ratio of the video expressed as a value X where X:1 is the aspect ratio
-- height: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- height: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The height of the source uploaded video file in pixels. Note that individual encodings may have smaller values due to scaling
-- width: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- width: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The width of the source uploaded video file in pixels. Note that individual encodings may have smaller values due to scaling
 
 [Return to Top](#objects)
 
 
 ## VideoFacets
+
 > Response facets are impacted by the VideosQueryFilter. All types, nameConstraints, and titleConstraints filter options
 > will be included in the facet results, even if just set to a count of 0
+
 ### Fields
 - names: [`[VideoNameFacet]`](API-Object#videonamefacet)
 > Video names with counts of how many videos are of that name, sorted by their counts in descending order
@@ -13218,8 +13880,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoMedia
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > IMDb viconst
 - name: [`LocalizedString!`](API-Object#localizedstring)
 - primaryImage: [`MediaServiceImage`](API-Object#mediaserviceimage)
@@ -13229,39 +13892,39 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoNameFacet
+
 > Provides information on how many videos in a gallery match the specified video name
+
 ### Fields
 - name: [`Name!`](API-Object#name)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## VideoProviderType
+
 ### Fields
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > The ID representing the Video source provider type. eg: 'amzn1.imdb.video.providertype.staff'
 
 [Return to Top](#objects)
 
 
 ## VideoRecommendationsAdItem
+
 > Clients are to request the corresponding ad data. See VideoRecommendationsAdType documentation for corresponding queries.
 > Any other metadata for ads in this context goes here
+
 ### Fields
 - adType: [`VideoRecommendationsAdType!`](API-ENUM#videorecommendationsadtype)
-- transitionDelay: [`Float`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- transitionDelay: [`Float`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## VideoRecommendationsItem
+
 ### Possible Types
 - [`VideoRecommendationsAdItem`](API-Object#videorecommendationsaditem)
 - [`VideoRecommendationsVideoItem`](API-Object#videorecommendationsvideoitem)
@@ -13270,10 +13933,12 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoRecommendationsVideoItem
+
 > The video to be displayed to customers
 > Any other metadata for the video in this context goes here
 > 
 > 'video' will be null when we try to return a video that is unavailable (e.g. availability block, geo-block)
+
 ### Fields
 - video: [`Video`](API-Object#video)
 
@@ -13281,18 +13946,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoRuntime
+
 > Types
+
 ### Fields
 - unit: [`TimeUnit!`](API-ENUM#timeunit)
-- value: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- value: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## VideoTimedTextTrack
+
 > Represents a single VideoTimedTextTrack that can be used to display text that is synced with a video's audio during
 > video playback. Contains a URL, language, and a descriptive displayName. For a given video language (ex. en-US) pairing
 > only a single VideoTimedTextTrack will be returned, based on accessibility criteria defined by business.
+
 ### Fields
 - displayName: [`LocalizedString!`](API-Object#localizedstring)
 > A short description of the VideoTimedTextTrack experience suitable for displaying to the customer to set
@@ -13300,7 +13969,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > VideoTimedTextTrack. (Ex. `English` for `en-US`, `Française` for`fr-FR`)
 - language: [`Language!`](API-Scalar#language)
 > The language for a VideoTimedTextTrack
-- refTagFragment: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTagFragment: [`String!`](API-Scalar#builtin-graphql-scalars)
 > A fragment to include in ref markers that references this VideoTimedTextTrack, for example 'cc-es-SP'.
 > The length of this string will not exceed 11 characters.
 - type: [`VideoTimedTextTrackType!`](API-ENUM#videotimedtexttracktype)
@@ -13313,21 +13982,22 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoTitleFacet
+
 > Provides information on how many videos in a gallery match the specified video title
+
 ### Fields
 - title: [`Title!`](API-Object#title)
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
-
-[Return to Top](#objects)
-
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## VideoTypeFacet
+
 > Provides information on how many videos in a gallery match the specified video type
+
 ### Fields
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 - type: [`VideoContentType!`](API-Object#videocontenttype)
 > Video Type information including display label
 
@@ -13335,6 +14005,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## VideoTypeWithVideos
+
 ### Fields
 - videoType: [`VideoContentType!`](API-Object#videocontenttype)
 > The video type common for all of the associated videos
@@ -13344,23 +14015,21 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## WatchOption
+
 ### Fields
 - description: [`LocalizedString`](API-Object#localizedstring)
 > Description of the watch option with more details.
 - link: [`URL!`](API-Scalar#url)
 > Returns a link that navigates either to the content or a landing page for the content.
-- promoted: [`Boolean`](API-SCALAR#builtin-graphql-scalars)
+- promoted: [`Boolean`](API-Scalar#builtin-graphql-scalars)
 > Returns true if the watch option's provider is promoted. False or null means that it is not promoted
 > Promoted provider feature is no longer supported by the Ads team - https://sim.amazon.com/issues/W2W-170. The field will always return false.
 - provider: [`WatchProvider!`](API-Object#watchprovider)
 > Provider of the watch option
 - providerName: [`LocalizedString!`](API-Object#localizedstring)
 > The name of the provider for the watch option.
-- providerRefTagFragment: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- providerRefTagFragment: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The provider suffix that can be added to the refTag attached to the link
 - shortDescription: [`LocalizedString`](API-Object#localizedstring)
 > Description of the watch option with shortened details.
@@ -13374,10 +14043,8 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## WatchProvider
+
 ### Fields
 - description: [`LocalizedString`](API-Object#localizedstring)
 > Description of the watch option with more details.
@@ -13389,7 +14056,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-client-version, x-imdb-detected-country, x-imdb-detected-time-zone, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-- id: [`ID!`](API-SCALAR#builtin-graphql-scalars)
+- id: [`ID!`](API-Scalar#builtin-graphql-scalars)
 > ---------------------
 > Graphlet Details:
 > - Name: identity
@@ -13397,7 +14064,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-amzn-transitive-authentication-token, x-imdb-customer-id, x-amzn-customer-id, x-auth-session-customer-id, x-amzn-sessionid, x-imdb-client-ip, x-imdb-client-name, x-imdb-detected-country, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-trust
-- isPopular: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPopular: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates whether the provider is a popular one in the client's region
 > 
 > ---------------------
@@ -13407,7 +14074,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-client-version, x-imdb-detected-country, x-imdb-detected-time-zone, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-- isSupported: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isSupported: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Indicates whether the watch provider is supported for the client's location and platform
 > 
 > ---------------------
@@ -13437,7 +14104,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > - Affected by headers: x-imdb-client-name, x-imdb-client-version, x-imdb-detected-country, x-imdb-detected-time-zone, x-imdb-user-language
 > - Cache TTL: Varies. Reach out to graphlet owner
 > - Slack Channel: #imdb-coverage-tech
-- refTagFragment: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- refTagFragment: [`String!`](API-Scalar#builtin-graphql-scalars)
 > Fragment to include in ref markers that reference this WatchProvider, for example 'netflix'
 > 
 > ---------------------
@@ -13462,7 +14129,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WatchProviderLogos
+
 > Types
+
 ### Fields
 - icon: [`MediaServiceImage`](API-Object#mediaserviceimage)
 > Square image. Ex. It may be used in front of providers in the WatchOptions dialog
@@ -13473,10 +14142,11 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WatchedStatus
+
 ### Fields
 - firstWatched: [`DateTime`](API-Scalar#datetime)
 > The time the first watch signal was received.
-- isWatched: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isWatched: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether this title has been watched before.
 - remainingWatchedSourceTypes: [`[TitleWatchedSourceType]`](API-ENUM#titlewatchedsourcetype)
 > Lists all the sources of the remaining watch signals.
@@ -13485,71 +14155,75 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WatchlistStatistics
+
 ### Fields
 - displayableCount: [`LocalizedDisplayableCount`](API-Object#localizeddisplayablecount)
 > Displayable Count of total number of users who have added the title to their watchlist
-- totalCount: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- totalCount: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The total number of users who have added the title to their watchlist
 
 [Return to Top](#objects)
 
 
 ## WebAdCreativeInfo
+
 > AdCreativeInfo with additional web-specific fields.
 > This should be merged with the AdSlot type used for apps in future schema consolidation.
+
 ### Fields
-- aaxAdType: [`String`](API-SCALAR#builtin-graphql-scalars)
+- aaxAdType: [`String`](API-Scalar#builtin-graphql-scalars)
 > Type of ad product, provided if ad contains creative from Amazon Ad Exchange
 - adProductType: [`AdProductType`](API-Object#adproducttype)
 > Ad product type information, provided if ad contains creative
-- creativeId: [`String`](API-SCALAR#builtin-graphql-scalars)
+- creativeId: [`String`](API-Scalar#builtin-graphql-scalars)
 > ID of the creative, provided if ad contains creative
-- isEligibleFor3pAd: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isEligibleFor3pAd: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag that determines if the ad slot is eligible to run 3p auction
-- isEligibleForRefresh: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isEligibleForRefresh: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag that determines if the slot is eligible for automatic ad refresh
-- isPremium: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isPremium: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag used to communicate if the ad returned is premium
 - size: [`CreativeSize!`](API-Object#creativesize)
 > Height and width of the returned creative
-- slotMarkup: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- slotMarkup: [`String!`](API-Scalar#builtin-graphql-scalars)
 > HTML markup for the slot containing the ad creative
 
 [Return to Top](#objects)
 
 
 ## WebAdSlot
+
 > AdSlot with additional web-specific fields.
 > This should be merged with the AdSlot type used for apps in future schema consolidation.
+
 ### Fields
 - adFeedbackUrl: [`URL`](API-Scalar#url)
 > Ad feedback URL to be linked in the sponsored label of the ad.
 > This will be null for ad slots not containing a creative, such as the SIS pixel or placeholders.
 - creativeInfo: [`WebAdCreativeInfo!`](API-Object#webadcreativeinfo)
 > The creative metadata and slotsMarkup returned for the given ad slot
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the ad slot
 
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## WebAdsConfigOutput
+
 > Output from the webAdsConfig operation containing all information needed to request ads
+
 ### Fields
 - apsSlotInfoMap: [`[WebApsSlotInfo!]!`](API-Object#webapsslotinfo)
 > APS slot information for Amazon Publisher Services integration
-- areSlotsEnabled: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- areSlotsEnabled: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag indicating if ads slots are enabled on the page.
 > This can be false if ads are blocked by targeting, not allowed on a specific page,
 > or if the BigRedButton is used to disable display ads.
-- hasPremiumAd: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- hasPremiumAd: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag indicating if the page has premium ads
-- headerMarkup: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- headerMarkup: [`String!`](API-Scalar#builtin-graphql-scalars)
 > HTML markup to be included in the head of the document
-- isAdRefreshEnabled: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAdRefreshEnabled: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag indicating if ad refresh is enabled
 - plaidOverrides: [`[PlaidOverride!]!`](API-Object#plaidoverride)
 > PLAID overrides for the page
@@ -13561,15 +14235,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 [Return to Top](#objects)
 
 
-[Return to Top](#objects)
-
-
 ## WebAdsOutput
+
 > Output for the webAds query
+
 ### Fields
-- hasPremiumAd: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- hasPremiumAd: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag indicating if any premium ads are present
-- isRefreshRequest: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isRefreshRequest: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Flag indicating if request was for automatic ad refresh.
 > The resolver will set this as true if refreshableSlots input was populated.
 - responsiveResizingDisabledSlots: [`[WebResponsiveResizingDisabledSlot!]!`](API-Object#webresponsiveresizingdisabledslot)
@@ -13581,55 +14254,65 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WebApsSlotInfo
+
 > Information about an APS slot for Amazon Publisher Services integration
+
 ### Fields
 - apsSlot: [`ApsSlot!`](API-Object#apsslot)
 > Identifiers for the ad slot
 - apsSlotParams: [`[ApsSlotParam!]!`](API-Object#apsslotparam)
 > Parameters for the ad slot
-- slotName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- slotName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the ad slot
 
 [Return to Top](#objects)
 
 
 ## WebResponsiveResizingDisabledBreakpoint
+
 > Viewport breakpoint with disabled flag
+
 ### Fields
-- breakpoint: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- breakpoint: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The width in pixels of the breakpoint
-- isDisabled: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isDisabled: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether responsive resizing is disabled for this breakpoint
 
 [Return to Top](#objects)
 
 
 ## WebResponsiveResizingDisabledSlot
+
 > Slot with responsive resizing disabled
+
 ### Fields
 - breakpoints: [`[WebResponsiveResizingDisabledBreakpoint!]!`](API-Object#webresponsiveresizingdisabledbreakpoint)
 > The breakpoints for which responsive resizing is disabled
-- name: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- name: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the slot
 
 [Return to Top](#objects)
 
 
 ## WebResponsiveSlotSize
+
 > Mapping between slot names and their size configurations for different viewport breakpoints
+
 ### Fields
 - breakpoints: [`[WebViewportBreakpointSlotSize!]!`](API-Object#webviewportbreakpointslotsize)
 > List of viewport breakpoints and corresponding ad sizes
-- slotName: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- slotName: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The name of the ad slot
 
 [Return to Top](#objects)
 
 
 ## WebViewportBreakpointSlotSize
+
 > Viewport breakpoint configuration for responsive ad sizing
+
 ### Fields
-- breakpoint: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- breakpoint: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > The maximum window width to serve this ad size
 - slotSize: [`CreativeSize!`](API-Object#creativesize)
 > The ad size for this breakpoint (e.g. 728x90)
@@ -13638,14 +14321,16 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WebsiteLink
+
 ### Fields
-- label: [`String`](API-SCALAR#builtin-graphql-scalars)
-- url: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- label: [`String`](API-Scalar#builtin-graphql-scalars)
+- url: [`String!`](API-Scalar#builtin-graphql-scalars)
 
 [Return to Top](#objects)
 
 
 ## WebviewVideoPlayer
+
 ### Fields
 - audioLanguage: [`Language!`](API-Scalar#language)
 > Audio language of the video.
@@ -13653,7 +14338,7 @@ These may have fields, arguments, or a collection of other types. If they have `
 > Language of the burned-in captions. Returns null if there is no burned-in captions.
 - description: [`LocalizedString`](API-Object#localizedstring)
 > Description of the video.
-- webviewUrl: [`String!`](API-SCALAR#builtin-graphql-scalars)
+- webviewUrl: [`String!`](API-Scalar#builtin-graphql-scalars)
 > The customized webview Url.
 > Client's info, which is got from the header, will be used to customize this Url
 > to contain client-related params.
@@ -13662,8 +14347,9 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WorkAuthorizationCountries
+
 ### Fields
-- total: [`Int!`](API-SCALAR#builtin-graphql-scalars)
+- total: [`Int!`](API-Scalar#builtin-graphql-scalars)
 > Total number of work authorization items for the person
 - workAuthorizations: [`[WorkAuthorizationInCountry!]!`](API-Object#workauthorizationincountry)
 > The work authorization items matching input arguments (e.g. 'limit')
@@ -13672,16 +14358,18 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## WorkAuthorizationInCountry
+
 ### Fields
 - country: [`LocalizedDisplayableCountry!`](API-Object#localizeddisplayablecountry)
 > A country
-- isAuthorized: [`Boolean!`](API-SCALAR#builtin-graphql-scalars)
+- isAuthorized: [`Boolean!`](API-Scalar#builtin-graphql-scalars)
 > Whether authorized to work in this country
 
 [Return to Top](#objects)
 
 
 ## YearDisplayableProperty
+
 ### Fields
 - value: [`Markdown!`](API-Object#markdown)
 
@@ -13689,13 +14377,14 @@ These may have fields, arguments, or a collection of other types. If they have `
 
 
 ## YearRange
+
 > A range of years
+
 ### Fields
-- endYear: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- endYear: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The end year
-- year: [`Int`](API-SCALAR#builtin-graphql-scalars)
+- year: [`Int`](API-Scalar#builtin-graphql-scalars)
 > The start year
 
 [Return to Top](#objects)
-
 
